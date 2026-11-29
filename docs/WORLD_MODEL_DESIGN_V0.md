@@ -116,7 +116,7 @@ The order I would run them in:
 2. **CGMacros action exam.** Predict the glucose response to a logged meal, with and without the meal as an input, shared against personal. First pass done; results are in Exam 1 below.
 3. **NHANES collapse map.** How much of each lab value is explained by demographics, then cheap examination measures, then wrist motion. First pass done; results are in Exam 2 below.
 4. **LifeSnaps learning curves.** The real-data version of Simulation 0's second experiment. First pass done; results are in Exam 3 below.
-5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set. Not run yet: Pulse has no ready-made Python package, and a full build from source with its data generation takes about three hours on a two-core machine.
+5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set. First run done; results are in Simulation 1 below.
 
 ## Simulation 0
 
@@ -381,6 +381,39 @@ Directions the harness should be able to host next, each as a new kind of world,
 - **A proposer.** The critic and the ledger tell a person or a language model where a piece is missing. They write it, the known-answer test checks it, the harness judges it. [Dream-RSI](https://github.com/zhengkid/Dream-RSI) (Google DeepMind and others, September 2026) scores new search strategies against recorded history without rerunning; the ledger is kept so the same can be done here.
 
 Limits: the loop finds only pieces someone has written. The invented worlds are simple and their effects strong, so passing them is necessary, not sufficient. Forecasts are one day ahead on squared error; uncertainty is checked afterwards and not yet optimised. The real-data run has 33 people.
+
+## Simulation 1: virtual volunteers in Pulse
+
+In a mechanistic simulator, three minutes of easy exercise turned a wearable from nearly blind to the body behind it into a fair estimator of it. The simulator could not test the harder question of holism, because its people have no individuality beyond the handful of numbers they are built from.
+
+[Pulse](https://pulse.kitware.com/) is an open physiology engine from Kitware. Forty virtual healthy adults were drawn across its allowed ranges of sex, age, height, weight, body fat and resting heart rate, blood pressure and breathing rate. Each followed the same protocol: rest, an easy load for three minutes, recovery, a harder load for three minutes, recovery. Sensor noise was added at wearable levels (2 beats per minute per heart rate reading, 5 mmHg per cuff reading). Every result is leave-one-volunteer-out, and skill is the share of error removed compared with guessing the average of the others. Code and results: [`research/sim1_pulse/`](../research/sim1_pulse/).
+
+The table shows how well quantities a wearable cannot measure were estimated from wearable signals alone, and for comparison from a four-item questionnaire (sex, age, height, weight).
+
+| Hidden quantity | Rest only | Rest + easy load | Rest + both loads | Questionnaire only |
+| --- | --- | --- | --- | --- |
+| Resting stroke volume | 0.61 | 0.86 | 0.90 | 0.06 |
+| Resting cardiac output | 0.46 | 0.79 | 0.86 | 0.59 |
+| Basal metabolic rate | 0.18 | 0.88 | 0.89 | 0.99 |
+| Total lung capacity | -0.06 | 0.72 | 0.86 | 1.00 |
+| Blood volume | 0.12 | 0.64 | 0.60 | 1.00 |
+| Lean body mass | 0.12 | 0.54 | 0.56 | 0.91 |
+| Body fat fraction | -0.04 | 0.02 | 0.10 | 0.30 |
+| Age | -0.02 | 0.03 | 0.02 | asked |
+
+- **A load reveals the body.** From resting signals alone, body size and metabolism were close to invisible. One easy load lifted metabolic rate from 0.18 to 0.88 and lung capacity from -0.06 to 0.72, with nothing asked of the person.
+- **The questionnaire is hard to beat here, and that is the simulator's doing.** Pulse computes metabolic rate, blood volume and lung capacity from sex, age, height and weight by formula, so four questions recover them almost exactly. Real bodies are not formulas. Stroke volume and cardiac output are not derived that way, and there the loads helped most: with questionnaire, rest and both loads together they reached 0.91 and 0.92.
+- **One system's response reveals another's when a trait is hidden.** With nothing known about the person, the heart's response to the harder load predicted the fall in oxygen saturation (-0.03 to 0.80), the rise in breathing rate (0.73 to 0.91) and the change in skin temperature (0.19 to 0.59). Once the questionnaire was known it added nothing, because body size is the only trait the systems share in Pulse and the questionnaire gives it away.
+- **Responses carry over between loads.** The easy-load response alone predicted the heart rate rise under the harder load with skill 0.73 and the breathing rise with 0.86.
+- **Responses add ways to differ.** Resting features showed one independent axis of difference between people. With responses included there were four. With 40 people this count is rough.
+- **Body fat and age stayed hidden** by every route.
+
+What this does and does not show:
+
+- It supports the hypothesis from the harness section in one respect: responses to a known load carry far more about a person than resting values. It supports the hardware idea that a short protocol can be worth as much as an extra sensor.
+- It cannot test holism in people. Pulse's volunteers have no fitness level, no illness and no change over time. The only hidden trait is body size. The Phase 1 daily load is where that test happens.
+- The numbers are Pulse's, not human. Pulse accepts healthy adults only: ages 18 to 65, resting heart rate 60 to 100, blood pressure up to 120/80.
+- A fifth of the volunteers reached their maximum heart rate in the harder load. The next run should scale the load to body size.
 
 ## How we will know it is right
 
