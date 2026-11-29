@@ -113,8 +113,8 @@ Six public datasets and two open simulators are enough to test most of the open 
 The order I would run them in:
 
 1. **Extend Simulation 0** with delays, missing streams and responses that depend on the starting state. It costs nothing and tests the analysis code before real data arrives.
-2. **CGMacros action exam.** Predict the glucose response to a logged meal, with and without the meal as an input, shared against personal. This is the first real test of the world-model idea.
-3. **NHANES collapse map.** How much of each lab value is explained by demographics, then cheap examination measures, then wrist motion.
+2. **CGMacros action exam.** Predict the glucose response to a logged meal, with and without the meal as an input, shared against personal. First pass done; results are in Exam 1 below.
+3. **NHANES collapse map.** How much of each lab value is explained by demographics, then cheap examination measures, then wrist motion. First pass done; results are in Exam 2 below.
 4. **LifeSnaps learning curves.** The real-data version of Simulation 0's second experiment.
 5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set.
 
@@ -157,6 +157,99 @@ What this suggests for the design, to be re-tested on real data:
 - **Start shared.** With a month of data, a personal model is worse than the person's own average, and only the shared model helps.
 - **Personalise later.** When people differ a lot, shared-then-personal is best from 84 days on, and its lead grows with time.
 - **Do not expect slow axes from Phase 1 alone.**
+
+## Letting the model choose the hardware
+
+Yes: once the model can be trusted, a sensor's worth is the uncertainty it removes from the hidden state per rupee, and that can be worked out even for a sensor we have not built.
+
+- **Rank what exists.** Run the model's filter with a subset of streams and measure how much of each state axis is still unknown. Add the stream that removes the most uncertainty per unit of cost, and repeat. The sequence is the cost frontier from the Phase 1 plan.
+- **Price a sensor before building it.** Describe a hypothetical sensor by which axes it would see and how noisy it would be. The model returns how much uncertainty it would remove.
+- **Weight by what matters.** Uncertainty on an axis counts only if a decision or a clinic exam depends on that axis.
+
+A third experiment in Simulation 0 shows the method in the toy world. Costs are invented: 1 for a self-report question, 2 for a consumer stream, 10 for a reference device.
+
+| Streams the model picked | Cost so far | Uncertainty left (1.00 = knows nothing) |
+| --- | --- | --- |
+| None | 0 | 1.00 |
+| 2 self-report questions | 2 | 0.65 |
+| Those, plus 2 consumer streams | 6 | 0.38 |
+| Those, plus 4 more consumer streams | 14 | 0.26 |
+| All 14 streams, including reference devices | 57 | 0.11 |
+
+Asked to price one new sensor on top of the first four streams, the model valued a sensor for the medium axis most (0.38 to 0.32) and one for the slow axis least (0.38 to 0.36).
+
+Two cautions:
+
+- **The ranking is only as good as the model.** It is meaningful only after the model passes the exams below.
+- **Finding an axis and tracking it are different problems.** The slow axis was the hardest to discover in 12 weeks, yet the cheapest to track once known, because noise averages out over many days. Slow states need less sensor quality than fast ones.
+
+## Exam 1: CGMacros, first pass
+
+On 1,464 logged meals from 44 people, knowing the meal improved prediction of the glucose response, a personal baseline mattered more than any other single addition, and the watch added almost nothing for this target.
+
+The target is the mean glucose rise over the two hours after a meal (average 20.8 mg/dL, standard deviation 28.8). Meal contents are the participants' own estimates. Code and full numbers: [`research/exam1_cgmacros/`](../research/exam1_cgmacros/).
+
+**Does the action help?** For a person the model has never seen, adding the logged meal to the pre-meal glucose state raised R² from 0.12 to 0.20. The correlation between predicted and actual rise inside each person went from 0.31 to 0.47.
+
+**Shared or personal?** Each person's first 60% of meals (about 20) were available to learn from; the rest were the exam. Skill of zero means no better than that person's own average rise.
+
+| Model | Skill on 605 exam meals |
+| --- | --- |
+| Shared model, nothing personal | 0.02 |
+| Shared model plus a personal offset | 0.24 |
+| Shared model plus the person's running glucose baseline | 0.35 |
+| The same, with a personal slope | 0.41 |
+| Fully personal model | 0.41 |
+
+A shared model given a personal baseline matched a fully personal one, and the baseline needs no labelled meals, only wearing the sensor. Real data also corrected the toy world: a personal model was competitive after about 20 meals, so people differ in this response more than Simulation 0 assumed.
+
+**What is each data source worth?** For a new person:
+
+| Data used | R² | Correlation inside each person |
+| --- | --- | --- |
+| Watch only | 0.01 | 0.20 |
+| Meal log only | 0.13 | 0.42 |
+| Meal log + watch | 0.13 | 0.43 |
+| Meal log + one clinic visit | 0.17 | 0.42 |
+| Meal log + glucose sensor before the meal | 0.20 | 0.47 |
+| Everything | 0.32 | 0.59 |
+
+This is the hardware question answered on real data for one target: for glucose response the watch is worth little, and the sources are worth more together than apart.
+
+Three more findings:
+
+- **The response depends on the starting state.** Letting inputs interact raised R² from 0.32 to 0.37.
+- **Delay varies by occasion more than by person.** Glucose peaked a median 57 minutes after a meal (middle half 36 to 92). The spread within one person was 32 minutes, against 15 between people.
+- **Two sensors agree on change far better than on level.** The two glucose sensors on the same person differed by 35 mg/dL on average. After removing each person's constant offset the gap was 13, and their meal rises differed by 11. Neither sensor is ground truth here.
+
+Limits: one dataset from the United States, ten days per person, self-estimated meals, and a non-commercial licence.
+
+## Exam 2: NHANES collapse map, first pass
+
+Across 8,192 adults, a week of wrist motion added little to any of 53 lab values beyond age, sex and body measurements, and the routine panel collapsed to roughly 20 independent dimensions, not a handful.
+
+Each number is the share of a lab's variation explained on held-out people (R²). The steps add information in order of cost: demographics, then a scale, tape measure and blood-pressure cuff, then a week of hourly wrist-motion summaries. Code and the full 53-lab table: [`research/exam2_nhanes/`](../research/exam2_nhanes/).
+
+| Lab value | Demographics | + scale, tape, cuff | + wrist motion |
+| --- | --- | --- | --- |
+| Fasting insulin | -0.02 | 0.32 | 0.34 |
+| HDL cholesterol | 0.10 | 0.24 | 0.25 |
+| HbA1c | 0.11 | 0.20 | 0.20 |
+| Fasting triglycerides | 0.06 | 0.18 | 0.18 |
+| White cells | 0.02 | 0.12 | 0.12 |
+| Albumin | 0.18 | 0.25 | 0.27 |
+| Vitamin D | 0.19 | 0.21 | 0.23 |
+| Creatine kinase | 0.27 | 0.28 | 0.31 |
+| Haemoglobin | 0.38 | 0.40 | 0.40 |
+| Potassium | 0.06 | 0.05 | 0.05 |
+
+What it says:
+
+- **Motion adds little between people.** The largest gain from motion on top of the other two steps was 0.03, for creatine kinase. Run-to-run noise is about 0.01 to 0.02, so most gains are indistinguishable from zero.
+- **Cheap examination measures add far more.** A scale, tape and cuff took fasting insulin from nothing to 0.32 and HDL from 0.10 to 0.24. They belong on the measurement ladder as their own rung, below any watch.
+- **The number of labs collapses only partly.** Of 46 routine labs, 15 are almost fully predictable from the others, mostly through arithmetic links such as haemoglobin and haematocrit. But 18 are less than half predictable, and it takes 20 components to hold 80% of the panel's variation.
+
+This is the hardest setting for the idea, not a verdict on it: differences between people, levels not responses, motion without any pulse signal, hourly summaries, and one week. It says where not to look first. Within-person change, responses to challenges and pulse signals are the settings the earlier hypotheses bet on, and they need Phase 1 or the other public datasets.
 
 ## How we will know it is right
 

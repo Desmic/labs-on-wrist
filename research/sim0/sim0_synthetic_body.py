@@ -136,7 +136,53 @@ def exp_predict(rng, reps=15, n_people=8):
             print(f"  {days:4d}  {het:.1f}   {out[0]:9.2f}  {out[1]:8.2f}  {out[2]:16.2f}  {out[3]:14.2f}  {out[4]:19.2f}")
 
 
+def remaining_uncertainty(C, noise, picked):
+    """Run the model's own filter with only the picked streams and return, per axis,
+    the share of that axis's natural variation the model still cannot pin down."""
+    prior = (Q ** 2) / (1 - AR ** 2)
+    if not picked:
+        return np.ones(K)
+    H, R = C[picked], np.diag(noise[picked] ** 2)
+    A, P = np.diag(AR), np.diag(prior)
+    for _ in range(600):                                   # iterate to the steady state
+        Pp = A @ P @ A.T + np.diag(Q ** 2)
+        G = Pp @ H.T @ np.linalg.inv(H @ Pp @ H.T + R)
+        P = (np.eye(K) - G @ H) @ Pp
+    return np.diag(P) / prior
+
+
+def exp_sensor_value(rng):
+    """Experiment 3: let the model choose the hardware."""
+    print("\nEXPERIMENT 3: which streams are worth their cost? (uncertainty left, 1.00 = knows nothing)")
+    C, noise = make_sensors(rng)
+    tier = ["reference"] * 4 + ["consumer"] * 7 + ["self-report"] * 3
+    cost = np.array([10.0] * 4 + [2.0] * 7 + [1.0] * 3)   # invented prices: reference gear is dear
+    axes = ["fast", "medium", "illness", "slow"]
+    sees = ["+".join(a for a, w in zip(axes, C[m]) if w > 0) for m in range(M)]
+    picked, spent = [], 0.0
+    print("  step  added stream            sees             cost  spent   fast  medium illness  slow   mean")
+    for step in range(1, 9):
+        now = remaining_uncertainty(C, noise, picked).mean()
+        gain = [(now - remaining_uncertainty(C, noise, picked + [m]).mean()) / cost[m] if m not in picked else -1
+                for m in range(M)]
+        best = int(np.argmax(gain))
+        picked.append(best); spent += cost[best]
+        u = remaining_uncertainty(C, noise, picked)
+        print(f"  {step:4d}  #{best:02d} {tier[best]:12s}  {sees[best]:15s} {cost[best]:5.0f}  {spent:5.0f}   "
+              + "  ".join(f"{x:5.2f}" for x in u) + f"  {u.mean():5.2f}")
+    full = remaining_uncertainty(C, noise, list(range(M)))
+    print(f"  all 14 streams (cost {cost.sum():.0f}):" + " " * 28 + "  ".join(f"{x:5.2f}" for x in full) + f"  {full.mean():5.2f}")
+    print("  What if we built one new sensor? Value of a hypothetical stream that sees one axis (noise 0.5),")
+    print("  added to the first four streams picked above:")
+    base = remaining_uncertainty(C, noise, picked[:4]).mean()
+    for k in range(K):
+        C2 = np.vstack([C, np.eye(K)[k]]); n2 = np.r_[noise, 0.5]
+        u = remaining_uncertainty(C2, n2, picked[:4] + [M]).mean()
+        print(f"    new sensor for the {axes[k]:7s} axis: mean uncertainty {base:.2f} -> {u:.2f}")
+
+
 if __name__ == "__main__":
     rng = np.random.default_rng(7)
     exp_axes(rng)
     exp_predict(rng)
+    exp_sensor_value(np.random.default_rng(3))

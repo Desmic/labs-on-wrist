@@ -1,0 +1,89 @@
+{
+  "meals_used": 1464,
+  "people": 44,
+  "rise_mean": 20.8,
+  "rise_sd": 28.8,
+  "A": {
+    "state only": {
+      "r2": 0.119,
+      "within_person_r": 0.309
+    },
+    "state + meal": {
+      "r2": 0.2,
+      "within_person_r": 0.469
+    }
+  },
+  "B": {
+    "state only": {
+      "shared": -0.06,
+      "shared_offset": 0.196,
+      "shared_baseline": 0.304,
+      "shared_baseline_calibrated": 0.336,
+      "personal": 0.37,
+      "people": 44,
+      "exam_meals": 605
+    },
+    "state + meal": {
+      "shared": 0.023,
+      "shared_offset": 0.241,
+      "shared_baseline": 0.349,
+      "shared_baseline_calibrated": 0.405,
+      "personal": 0.407,
+      "people": 44,
+      "exam_meals": 605
+    }
+  },
+  "C": {
+    "meal log only": {
+      "r2": 0.126,
+      "within_person_r": 0.417
+    },
+    "watch only": {
+      "r2": 0.013,
+      "within_person_r": 0.198
+    },
+    "meal log + watch": {
+      "r2": 0.127,
+      "within_person_r": 0.43
+    },
+    "meal log + clinic visit": {
+      "r2": 0.165,
+      "within_person_r": 0.423
+    },
+    "meal log + watch + clinic visit": {
+      "r2": 0.168,
+      "within_person_r": 0.438
+    },
+    "meal log + glucose sensor": {
+      "r2": 0.2,
+      "within_person_r": 0.469
+    },
+    "everything": {
+      "r2": 0.315,
+      "within_person_r": 0.592
+    }
+  },
+  "D": {
+    "additive_r2": 0.315,
+    "interacting_r2": 0.37
+  },
+  "E": {
+    "median": 57.0,
+    "q25": 36.0,
+    "q75": 92.0,
+    "sd_between_people": 14.9,
+    "sd_within_person": 32.3
+  },
+  "F": {
+    "paired_readings": 41991,
+    "mean_bias": -31.9,
+    "sd_of_difference": 24.4,
+    "sd_of_personal_bias": 16.4,
+    "sd_after_removing_personal_bias": 18.4,
+    "level_mean_abs_diff": 34.8,
+    "level_mean_abs_diff_after_personal_bias": 13.2,
+    "level_correlation": 0.829,
+    "meal_rise_correlation": 0.841,
+    "meal_rise_mean_abs_diff": 11.3
+  }
+}
