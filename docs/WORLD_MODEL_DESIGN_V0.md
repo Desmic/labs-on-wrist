@@ -116,7 +116,7 @@ The order I would run them in:
 2. **CGMacros action exam.** Predict the glucose response to a logged meal, with and without the meal as an input, shared against personal. First pass done; results are in Exam 1 below.
 3. **NHANES collapse map.** How much of each lab value is explained by demographics, then cheap examination measures, then wrist motion. First pass done; results are in Exam 2 below.
 4. **LifeSnaps learning curves.** The real-data version of Simulation 0's second experiment. First pass done; results are in Exam 3 below.
-5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set.
+5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set. Not run yet: Pulse has no ready-made Python package, and a full build from source with its data generation takes about three hours on a two-core machine.
 
 ## Simulation 0
 
