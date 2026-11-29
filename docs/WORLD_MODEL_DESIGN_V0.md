@@ -102,7 +102,7 @@ Six public datasets and two open simulators are enough to test most of the open 
 | Resource | Access today | What it holds | Question it answers for us |
 | --- | --- | --- | --- |
 | [NHANES 2011-2014](https://www.physionet.org/content/minute-level-step-count-nhanes/1.0.2/) | Public, no application | 14,693 people with a week of 80 Hz wrist motion, plus lab tests and examinations | Between people: which labs are partly visible from motion, and how many axes separate people |
-| [LifeSnaps](https://zenodo.org/record/6826682) | Zenodo; check the access terms of the current version | 71 people, over 4 months, Fitbit Sense data with surveys and mood check-ins | Within a person: learning curves, shared against personal, self-report as data |
+| [LifeSnaps](https://zenodo.org/record/6826682) | Zenodo, open access, CC BY 4.0, 615 MB | 71 people, over 4 months, Fitbit Sense data with surveys and mood check-ins | Within a person: learning curves, shared against personal, self-report as data |
 | [CGMacros](https://physionet.org/content/cgmacros/1.0.0) | Open on PhysioNet; non-commercial share-alike licence | 45 people, 10 days, two glucose sensors, meals of known composition, Fitbit | Action and response: a logged action with a measured effect and delay |
 | [VitalDB](https://physionet.org/content/vitaldb/1.0.0/) | Open, no agreement | 6,388 surgeries with high-resolution vital signs, drugs given and lab results | Action-conditioned dynamics at fine time resolution |
 | [AI-READI](https://fairhub.io/datasets/2) | Public part under a licence; use limited to type 2 diabetes research | Over 1,000 people with a Garmin watch, glucose sensor, ECG, retinal imaging and labs | Any-subset inputs and cross-type collapse, if our use fits its terms |
@@ -115,7 +115,7 @@ The order I would run them in:
 1. **Extend Simulation 0** with delays, missing streams and responses that depend on the starting state. It costs nothing and tests the analysis code before real data arrives.
 2. **CGMacros action exam.** Predict the glucose response to a logged meal, with and without the meal as an input, shared against personal. First pass done; results are in Exam 1 below.
 3. **NHANES collapse map.** How much of each lab value is explained by demographics, then cheap examination measures, then wrist motion. First pass done; results are in Exam 2 below.
-4. **LifeSnaps learning curves.** The real-data version of Simulation 0's second experiment.
+4. **LifeSnaps learning curves.** The real-data version of Simulation 0's second experiment. First pass done; results are in Exam 3 below.
 5. **Virtual volunteers in Pulse.** Run the stand test and step test on simulated people and check that the state estimator recovers the parameters we set.
 
 ## Simulation 0
@@ -250,6 +250,54 @@ What it says:
 - **The number of labs collapses only partly.** Of 46 routine labs, 15 are almost fully predictable from the others, mostly through arithmetic links such as haemoglobin and haematocrit. But 18 are less than half predictable, and it takes 20 components to hold 80% of the panel's variation.
 
 This is the hardest setting for the idea, not a verdict on it: differences between people, levels not responses, motion without any pulse signal, hourly summaries, and one week. It says where not to look first. Within-person change, responses to challenges and pulse signals are the settings the earlier hypotheses bet on, and they need Phase 1 or the other public datasets.
+
+## Exam 3: LifeSnaps within-person test, first pass
+
+Inside one person, a consumer watch's daily summaries move in about three independent directions. A shared model with a personal baseline predicts tonight's sleeping heart rate and heart rate variability modestly, and the watch does not know how the person says they feel.
+
+[LifeSnaps](https://zenodo.org/records/7229547) followed 71 volunteers wearing a Fitbit Sense for two to three months each, with mood check-ins on the phone. This exam uses Fitbit's daily summaries: 4,708 person-days, of which about 2,440 nights have sleeping heart rate and heart rate variability. Exam 2 compared people with each other; this one follows each person over time. Code and full results: [`research/exam3_lifesnaps/`](../research/exam3_lifesnaps/).
+
+The first table separates who a person is from how their day went. The second column is the share of a stream's variation that lies between people. The last three ask how well the average of a person's first days matches their average after day 28, as a correlation across people.
+
+| Stream | Share between people | First day | First 7 days | First 28 days |
+| --- | --- | --- | --- | --- |
+| Heart rate variability, asleep | 0.76 | 0.87 | 0.93 | 0.96 |
+| Heart rate, asleep | 0.66 | 0.80 | 0.89 | 0.92 |
+| Skin temperature, asleep | 0.53 | 0.61 | 0.83 | 0.91 |
+| Steps | 0.31 | 0.48 | 0.73 | 0.87 |
+| Minutes asleep | 0.26 | 0.46 | 0.75 | 0.88 |
+
+The second table is the forecast. The model sees last night and today, and predicts tonight. It learns on the first 60% of each person's nights and is examined on the last 40%. Skill is the share of error removed compared with predicting the person's own average; 0 is no better than the average. Ranges are 95% intervals from resampling people.
+
+| Predicting tonight's | From last night | + today's motion | + today's daytime heart rate | Personal model alone |
+| --- | --- | --- | --- | --- |
+| Heart rate, asleep | 0.17 | 0.19 | 0.22 (0.14 to 0.30) | 0.10 |
+| Heart rate variability | 0.14 | 0.15 | 0.17 (0.06 to 0.25) | 0.12 |
+| Breathing rate | 0.04 | 0.04 | 0.04 | -0.04 |
+| Skin temperature | 0.04 | 0.04 | 0.04 | -0.07 |
+| Minutes asleep | 0.00 | 0.01 | 0.01 | -0.06 |
+
+Fitbit's resting heart rate is left out as a target because Fitbit smooths it across days: repeating yesterday's value already scores 0.77.
+
+What it says:
+
+- **Three directions, found slowly.** Across 12 streams on 2,223 complete days from 36 people, day-to-day change has three directions that stand above chance: how active the day was (29% of the variation), heart rate and its variability during sleep (22%), and how long the person slept (13%). In one person's data alone the count was 1.5 after 14 days, 2.2 after 28 and 2.6 after 56. Simulation 0 showed the same slow climb.
+- **A personal baseline arrives fast for heart measures.** For a new person, the error in predicting sleeping heart rate fell from 9.4 beats per minute with the population average to 5.8 with their own first week, and to 4.9 with the shared model on top. Three more weeks brought it only to 4.8. Sleep length and steps need two to four weeks.
+- **Shared dynamics beat personal dynamics at this length.** A model fitted to one person's first 28 days alone reached 5.3 beats per minute, worse than the shared model with a one-week baseline. This matches Simulation 0 and differs from Exam 1, where each person supplied dozens of meals with a strong, fast response. Baselines personalise in days. Slopes need months, or designed challenges.
+- **What the body did today matters more than how much it moved.** Steps and activity minutes added little to the forecast. Daytime heart rate, taken from 09:00 to 21:00 so that no sleeping hour leaks in, added more. Shuffling each person's daytime streams across days removed the effect, as it should.
+- **Motion cannot stand in for a pulse sensor.** From motion and sleep length alone, day-to-day change in sleeping heart rate was 0.03 predictable and heart rate variability 0.01. Adding heart rate recovered 0.41 of the change in variability, 0.50 on a log scale and 0.55 with a slope fitted per person.
+- **Skin temperature stands apart.** It was 0.02 predictable from all other streams. Either it carries information nothing else has, or it is mostly noise. This dataset cannot tell which; the reference thermometer in Phase 1 can.
+- **The watch does not know how the person feels.** Predicting whether someone reported feeling tired, rested, tense or happy that day, from the same day's and previous night's summaries, scored 0.51 to 0.56 where 0.50 is guessing. Adding mood to the forecast changed nothing. Self-report is its own stream and has to be asked for.
+- **Response as a personal trait is not settled.** How strongly a person's night reacts to the day's load was only partly repeatable between odd and even days: correlations from 0.03 to 0.56 across eight pairings, in about 33 people. Everyday data is too uncontrolled to answer this. The standard daily load in Phase 1 is the proper test.
+
+What changes in the design:
+
+- The first dynamics model is shared, with a personal baseline per stream. Personal slopes are added only where months of data or designed challenges support them.
+- The calibration layer works on a log scale for heart rate variability.
+- Daytime heart rate enters as an input next to the logged actions.
+- On hardware, a motion-only band is ruled out for tracking change within a person. A pulse sensor is the minimum, and skin temperature is the first extra sensor to validate.
+
+Limits: these are Fitbit's processed summaries from one device, not raw signals. Only about half the days include night heart data, and people who wear a watch to bed may differ from those who do not. Mood comes from brief check-ins summarised per day. Nothing was randomised, so "adds to the forecast" does not mean "causes". The ceilings are low: about a fifth of night-to-night change was predictable at best. The rest is noise, unmeasured causes such as food, alcohol and illness, or signal that daily summaries discard.
 
 ## How we will know it is right
 
