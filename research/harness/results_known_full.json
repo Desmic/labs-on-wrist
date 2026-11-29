@@ -1,0 +1,614 @@
+{
+ "size": {
+  "P": 60,
+  "T": 240
+ },
+ "worlds": {
+  "W0 nothing but noise": {
+   "planted": [],
+   "must_not_grow": [
+    "own memory",
+    "coupling",
+    "action",
+    "delayed action",
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.024,
+     "axes_needed": 0,
+     "critic_leftover": -0.012,
+     "coverage_80": 0.796,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 22.2
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.0315,
+     "axes_needed": 0,
+     "critic_leftover": -0.0108,
+     "coverage_80": 0.792,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 20.9
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.0252,
+     "axes_needed": 0,
+     "critic_leftover": -0.0115,
+     "coverage_80": 0.798,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 20.1
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.0289,
+     "axes_needed": 0,
+     "critic_leftover": -0.01,
+     "coverage_80": 0.797,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 18.9
+    }
+   ]
+  },
+  "W1 separate streams": {
+   "planted": [
+    "own memory"
+   ],
+   "must_not_grow": [
+    "coupling",
+    "action",
+    "delayed action",
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "ar1"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2952,
+     "exam_skill_seen_people": 0.2909,
+     "exam_skill_new_people": 0.2843,
+     "exam_skill_free_form": 0.2729,
+     "axes_needed": 8,
+     "critic_leftover": -0.0059,
+     "coverage_80": 0.792,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 20.8
+    },
+    {
+     "champion": [
+      "ar1"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2383,
+     "exam_skill_seen_people": 0.2406,
+     "exam_skill_new_people": 0.2453,
+     "exam_skill_free_form": 0.2171,
+     "axes_needed": 8,
+     "critic_leftover": -0.0079,
+     "coverage_80": 0.794,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 20.5
+    },
+    {
+     "champion": [
+      "ar1"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2976,
+     "exam_skill_seen_people": 0.3079,
+     "exam_skill_new_people": 0.3126,
+     "exam_skill_free_form": 0.288,
+     "axes_needed": 8,
+     "critic_leftover": -0.0037,
+     "coverage_80": 0.793,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 22.5
+    },
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.3164,
+     "exam_skill_seen_people": 0.3336,
+     "exam_skill_new_people": 0.3145,
+     "exam_skill_free_form": 0.315,
+     "axes_needed": 8,
+     "critic_leftover": -0.008,
+     "coverage_80": 0.792,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 23.5
+    }
+   ]
+  },
+  "W2 coupled, actions": {
+   "planted": [
+    "coupling",
+    "action"
+   ],
+   "must_not_grow": [
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.4089,
+     "exam_skill_seen_people": 0.4182,
+     "exam_skill_new_people": 0.347,
+     "exam_skill_free_form": 0.3896,
+     "axes_needed": 2,
+     "critic_leftover": -0.0074,
+     "coverage_80": 0.791,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 27.9
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.421,
+     "exam_skill_seen_people": 0.4403,
+     "exam_skill_new_people": 0.4295,
+     "exam_skill_free_form": 0.4175,
+     "axes_needed": 2,
+     "critic_leftover": -0.0083,
+     "coverage_80": 0.792,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 18.9
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.5098,
+     "exam_skill_seen_people": 0.4862,
+     "exam_skill_new_people": 0.4788,
+     "exam_skill_free_form": 0.4631,
+     "axes_needed": 2,
+     "critic_leftover": -0.0087,
+     "coverage_80": 0.789,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 17.4
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.5752,
+     "exam_skill_seen_people": 0.5657,
+     "exam_skill_new_people": 0.5838,
+     "exam_skill_free_form": 0.5474,
+     "axes_needed": 2,
+     "critic_leftover": -0.0054,
+     "coverage_80": 0.79,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 17.6
+    }
+   ]
+  },
+  "W3 + slow, delay, weekly": {
+   "planted": [
+    "coupling",
+    "action",
+    "delayed action",
+    "weekly rhythm"
+   ],
+   "must_not_grow": [
+    "state-dependent response",
+    "nonlinear",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "week",
+      "act",
+      "act_lag2",
+      "ar1",
+      "ema3",
+      "act_ema7"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.8464,
+     "exam_skill_seen_people": 0.8563,
+     "exam_skill_new_people": 0.8903,
+     "exam_skill_free_form": 0.8299,
+     "axes_needed": 6,
+     "critic_leftover": 0.0053,
+     "coverage_80": 0.789,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 32.0
+    },
+    {
+     "champion": [
+      "cross1",
+      "act_lag2",
+      "act",
+      "week",
+      "ema3",
+      "ar1",
+      "act_ema7"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.6823,
+     "exam_skill_seen_people": 0.7153,
+     "exam_skill_new_people": 0.7102,
+     "exam_skill_free_form": 0.6688,
+     "axes_needed": 7,
+     "critic_leftover": -0.0005,
+     "coverage_80": 0.789,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 41.1
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "act_lag2",
+      "week",
+      "ema3",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.6854,
+     "exam_skill_seen_people": 0.6841,
+     "exam_skill_new_people": 0.721,
+     "exam_skill_free_form": 0.6459,
+     "axes_needed": 6,
+     "critic_leftover": 0.0023,
+     "coverage_80": 0.793,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 31.7
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "act_lag2",
+      "week",
+      "ar1",
+      "cross_ema7",
+      "ema3"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.6826,
+     "exam_skill_seen_people": 0.7003,
+     "exam_skill_new_people": 0.7439,
+     "exam_skill_free_form": 0.6691,
+     "axes_needed": 6,
+     "critic_leftover": -0.0026,
+     "coverage_80": 0.786,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 33.2
+    }
+   ]
+  },
+  "W4 + state-dependent, personal": {
+   "planted": [
+    "coupling",
+    "action",
+    "state-dependent response",
+    "personal slopes"
+   ],
+   "must_not_grow": [
+    "nonlinear",
+    "weekly rhythm"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "ar1",
+      "inter"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.4439,
+     "exam_skill_seen_people": 0.4385,
+     "exam_skill_new_people": 0.5004,
+     "exam_skill_free_form": 0.3377,
+     "axes_needed": 2,
+     "critic_leftover": -0.0035,
+     "coverage_80": 0.758,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 112.2
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "inter",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.5119,
+     "exam_skill_seen_people": 0.4697,
+     "exam_skill_new_people": 0.4484,
+     "exam_skill_free_form": 0.3409,
+     "axes_needed": 2,
+     "critic_leftover": -0.0025,
+     "coverage_80": 0.752,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 109.5
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "inter",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.5821,
+     "exam_skill_seen_people": 0.5398,
+     "exam_skill_new_people": 0.5429,
+     "exam_skill_free_form": 0.4406,
+     "axes_needed": 2,
+     "critic_leftover": -0.0034,
+     "coverage_80": 0.753,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 111.1
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "inter",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.5866,
+     "exam_skill_seen_people": 0.5744,
+     "exam_skill_new_people": 0.659,
+     "exam_skill_free_form": 0.4569,
+     "axes_needed": 2,
+     "critic_leftover": -0.0033,
+     "coverage_80": 0.761,
+     "leaks_found": [],
+     "people": [
+      45,
+      15
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 114.7
+    }
+   ]
+  }
+ }
+}

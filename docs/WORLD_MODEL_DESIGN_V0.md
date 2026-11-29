@@ -299,6 +299,89 @@ What changes in the design:
 
 Limits: these are Fitbit's processed summaries from one device, not raw signals. Only about half the days include night heart data, and people who wear a watch to bed may differ from those who do not. Mood comes from brief check-ins summarised per day. Nothing was randomised, so "adds to the forecast" does not mean "causes". The ceilings are low: about a fifth of night-to-night change was predictable at best. The rest is noise, unmeasured causes such as food, alcohol and illness, or signal that daily summaries discard.
 
+## Growing the architecture: the harness
+
+Nobody knows the right architecture for a whole-person model, and it may not exist yet. So the harness does not pick one. It starts from the emptiest model, adds one piece at a time, keeps a piece only if forecasts improve on data the loop did not fit, and stops when nothing predictable is left in the errors. In invented worlds with a known answer it found every planted mechanism and no others. On real nights it converged on a small model with no coupling between streams.
+
+Code and results: [`research/harness/`](../research/harness/).
+
+How one run works:
+
+1. **Start empty.** Each person is their own average. Every stream is forecast one day ahead from the past and from what the person did.
+2. **Offer every piece.** A piece is one small mechanism: a stream's own memory, coupling to other streams, an action, a delayed action, a response that depends on the current state, a curve, a weekly rhythm, personal slopes. There are 14 pieces in 8 families so far.
+3. **Keep the best piece that pays.** Weights are fitted on the first half of each person's days. The piece is judged on the next quarter. It must add at least 0.002 of skill and stay ahead in 90% of resamples of people.
+4. **Repeat, then prune.** When no piece pays, pairs are tried once. Then any piece whose removal costs nothing is removed.
+5. **Call the critic.** A flexible model tries to predict the remaining errors from everything on the bench. Near zero means nothing visible is left. Above zero means a piece is missing and has to be invented.
+6. **Sit the exam.** The last quarter of days, and a quarter of people the loop never saw, are used once.
+
+The rules come from recent work on systems that improve themselves. [RRSI](https://arxiv.org/abs/2609.24972) (Google Research, September 2026) showed that a loop which proposes and selects on the same finite set keeps improving on that set while results elsewhere stall, and that the cure is to constrain both what is proposed and what is accepted. The table shows what was taken from it and what was added.
+
+| Rule in RRSI | Here |
+| --- | --- |
+| Evolve on one set, report on held-out and unrelated sets | Three splits in time, plus hidden people |
+| Noise floor measured from repeated runs | A gain must survive resampling of people |
+| Extra cost must be paid for by gain | Rent: 0.002 of skill per piece |
+| Prune components with no measured gain | Pruning pass after growth |
+| Ledger of every edit, rejected ones included | Ledger of every attempt |
+| Reserve room for untried components on a stall | Pairs of near misses on a stall |
+| Screen candidates for leaked benchmark content | Leak check: scramble the future, earlier features must not change |
+| Not in RRSI | Known-answer worlds, the critic, a placebo for the personal piece, and repeating the run with different hidden people |
+
+### Test 1: worlds with a known answer
+
+Five invented worlds, each with different mechanisms planted. "Full size" is 60 people for 240 days. "LifeSnaps size" is 33 people for 70 days with 40% of readings missing. Each cell is planted mechanisms found, then unplanted mechanisms wrongly grown.
+
+| World | Planted | Full size, 4 runs | LifeSnaps size, 6 runs |
+| --- | --- | --- | --- |
+| Noise only | Nothing | none to find; 0 of 32 wrong | none to find; 2 of 48 wrong |
+| Separate streams | Own memory | 4 of 4; 0 of 28 wrong | 6 of 6; 0 of 42 wrong |
+| Coupled streams, actions | Coupling, action | 8 of 8; 0 of 16 wrong | 12 of 12; 0 of 24 wrong |
+| Adds a slow axis, a two-day delay, a weekly rhythm | Coupling, action, delayed action, weekly rhythm | 16 of 16; 0 of 12 wrong | 24 of 24; 0 of 18 wrong |
+| Adds a state-dependent response and personal responses | Coupling, action, state-dependent response, personal slopes | 16 of 16; 0 of 8 wrong | 18 of 24; 0 of 12 wrong |
+
+- **At full size the harness was exact:** 44 of 44 planted mechanisms found, 0 of 96 unplanted ones grown.
+- **At LifeSnaps size it was mostly right, with known blind spots.** It missed the state-dependent response in 4 of 6 runs and personal slopes in 2 of 6. Its two wrong pieces came in one noise-only run, each barely above the rent (0.0026 and 0.0021).
+- **The grown model beat the free-form one everywhere.** Boosted trees given the whole bench scored lower on the exam in every world, and far lower at LifeSnaps size (0.18 against 0.33 in the last world).
+- **The test caught a fault in the harness.** An early version grew "personal slopes" where none were planted. The cause was a per-person constant that belonged in the baseline. It is now part of the baseline and the false growth is gone.
+
+### Test 2: LifeSnaps nights
+
+Six streams from the night, seven from the day before, 33 people with at least 40 nights of heart data. The loop was run six times, each time hiding a different quarter of the people.
+
+| Family of pieces | Grown in |
+| --- | --- |
+| Own memory | 6 of 6 runs |
+| Action | 5 of 6 |
+| Weekly rhythm | 1 of 6 |
+| Coupling, delayed action, state-dependent response, nonlinear, personal slopes | 0 of 6 |
+
+| Model | Exam skill |
+| --- | --- |
+| Grown model, people it learned from | 0.076 |
+| Grown model, people it never saw | 0.059 |
+| Memory of similar past days | 0.035 |
+| Free-form boosted trees | -0.007 |
+| "Tonight will be like last night" | -0.49 |
+
+- **The converged model is small:** each stream's own recent past plus what the person did that day. By stream, exam skill was 0.22 for sleeping heart rate, 0.15 for heart rate variability, 0.04 for skin temperature and about zero for the rest.
+- **No coupling.** Once a stream's own past is known, last night's other streams added nothing (between -0.007 and 0.000 when offered). The known-answer test says coupling of the planted strength would have been found at this size, so this is informative. The absence of personal slopes and state-dependent responses is not, because the harness often misses those at this size.
+- **The critic found nothing left** (-0.03), and 80% intervals held 82% of exam nights.
+- **Selection flatters.** Skill on the selection days was 0.112 against 0.076 on the exam. The exam is the number to trust.
+
+### Where this points
+
+Daily summaries from one watch do not show a whole person. They show separate streams with short memories. Exam 1 showed the opposite picture for meals: a strong, fast, personal response. A working hypothesis follows, to be tested and not assumed: **the holistic part of a person lives in how they respond to known loads, and in links between those responses across body systems, more than in day-to-day values.** If so, the model's state is mostly a small set of personal response parameters that drift slowly, and good hardware is a sensor plus a short standard protocol.
+
+Directions the harness should be able to host next, each as a new kind of world, piece or species:
+
+- **Event worlds.** Forecast the response to a known load from a person's earlier responses. Meals in CGMacros, exercise in the Pulse simulator, the daily protocol in Phase 1. The test for holism is whether one system's response parameters predict another's.
+- **A model trained on simulated bodies that personalises by reading.** One network sees many simulated people and learns to infer any person from their history, with no per-person training. The simulator is grown until a critic cannot tell simulated people from real ones. A sensor that does not exist yet can be simulated and priced. This needs a graphics processor.
+- **Memory.** Already a species. It loses now and should gain as data grows.
+- **A model that asks.** It chooses the next measurement by how much uncertainty it removes per rupee.
+- **A proposer.** The critic and the ledger tell a person or a language model where a piece is missing. They write it, the known-answer test checks it, the harness judges it. [Dream-RSI](https://github.com/zhengkid/Dream-RSI) (Google DeepMind and others, September 2026) scores new search strategies against recorded history without rerunning; the ledger is kept so the same can be done here.
+
+Limits: the loop finds only pieces someone has written. The invented worlds are simple and their effects strong, so passing them is necessary, not sufficient. Forecasts are one day ahead on squared error; uncertainty is checked afterwards and not yet optimised. The real-data run has 33 people.
+
 ## How we will know it is right
 
 The model earns trust by passing seven exams, each with a threshold written down before the data is opened.
@@ -337,6 +420,8 @@ Checked on 29 November 2026. Preprints are marked; treat their numbers as provis
 - [PaPaGei open PPG foundation model](https://github.com/Nokia-Bell-Labs/papagei-foundation-model)
 - [NHANES 2011-2014 wrist accelerometry on PhysioNet](https://www.physionet.org/content/minute-level-step-count-nhanes/1.0.2/)
 - [LifeSnaps](https://zenodo.org/record/6826682)
+- [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972)
+- [Dream-RSI](https://github.com/zhengkid/Dream-RSI)
 - [CGMacros](https://physionet.org/content/cgmacros/1.0.0)
 - [VitalDB](https://physionet.org/content/vitaldb/1.0.0/)
 - [AI-READI](https://fairhub.io/datasets/2)
