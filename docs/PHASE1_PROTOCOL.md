@@ -114,7 +114,7 @@ Every stream lands in one time-aligned record per person, raw where the device a
 
 - **One clock:** phone time is the reference. Each session starts with three firm taps of the device-wearing hand on a table, which shows up in every accelerometer and aligns the devices.
 - **Raw first:** keep raw waveforms wherever a device gives them and summaries otherwise. Nothing is overwritten.
-- **One record shape:** each observation carries a person code, device, body site, start and end time, sampling rate, unit and a quality flag.
+- **One record shape:** each observation carries a person code, device, body site, start and end time, sampling rate, unit and a quality flag. It also carries a trust tier: clinician-confirmed, medical-grade instrument, calibrated consumer device, uncalibrated device, self-report or model estimate.
 - **Events are data:** meals, sleep, illness, medication timing, challenge tests and travel are timestamped events. A later model has to know what happened to the body, not only what the body showed.
 - **Missing is recorded:** non-wear, skipped steps and dead batteries are logged, so gaps are known gaps.
 - **Identity kept apart:** people appear as codes. The key linking codes to names stays offline with one person.
