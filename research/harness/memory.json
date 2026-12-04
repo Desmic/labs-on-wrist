@@ -1,0 +1,549 @@
+{
+ "entries": [
+  {
+   "root_cause": "Recent history of the same signal carries over into its next value",
+   "attempts": [
+    {
+     "family": "own memory",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 1.0,
+      "grown": true,
+      "mean_gain_when_offered": 0.0199,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "carry-over",
+     "rationale": "Personal level should take what a running average of past responses offers",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "carry-over",
+     "rationale": "Nothing in Pulse beyond the state already given as context",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Other signals or body systems carry information about this one",
+   "attempts": [
+    {
+     "family": "coupling",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0026,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "coupling",
+     "rationale": "Three channels come from one glucose curve, so little left once own history is in",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "coupling",
+     "rationale": "Simulation 1: once the questionnaire is known, other systems add nothing",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "The response depends on what the person did and how much (the load)",
+   "attempts": [
+    {
+     "family": "action",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.83,
+      "grown": true,
+      "mean_gain_when_offered": 0.0296,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "load",
+     "rationale": "Exam 1: the logged meal lifted new-person R2 from 0.12 to 0.20",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "load",
+     "rationale": "Simulation 1: heart rate rise tripled between the easy and the harder load",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "The response is not a straight line in the size of the load",
+   "attempts": [
+    {
+     "family": "nonlinear",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0268,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "load curve",
+     "rationale": "Plausible in physiology, but 44 people and 6 load columns leave little power",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "load curve",
+     "rationale": "Only 4 learning events per person",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "The response depends on the state the body is in when the load arrives",
+   "attempts": [
+    {
+     "family": "state-dependent response",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0132,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "context",
+     "rationale": "Pre-meal glucose level and trend were the strongest inputs in Exam 1",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "state-dependent response",
+     "rationale": "Exam 1 saw gains from interactions with trees, but 54 product columns is too many at this size",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "context",
+     "rationale": "Loads that start before recovery is complete should give a smaller rise",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "state-dependent response",
+     "rationale": "Too few events",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "A load acts with a delay or accumulates over days",
+   "attempts": [
+    {
+     "family": "delayed action",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0058,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "The day of the week matters",
+   "attempts": [
+    {
+     "family": "weekly rhythm",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.17,
+      "grown": false,
+      "mean_gain_when_offered": -0.0012,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "People differ in how strongly they respond to the same load",
+   "attempts": [
+    {
+     "family": "personal slopes",
+     "rationale": "offered by harness v0 before this memory existed",
+     "predicted": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.001,
+      "people": 33,
+      "note": "33 people, daily summaries from one watch"
+     },
+     "prediction_held": null,
+     "provenance": {
+      "world": "LifeSnaps nights",
+      "harness": "v0",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "personal gain",
+     "rationale": "Exam 1 saw a gain from a personal slope, but with about 12 meals to fit on and a placebo to beat, expect not",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "personal gain",
+     "rationale": "Same reason, and 4 learning events",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Who the person is on paper predicts the level of their response",
+   "attempts": [
+    {
+     "family": "traits",
+     "rationale": "Clinic values helped new people in Exam 1, but a personal level learned from 16 meals should absorb them",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "traits",
+     "rationale": "Simulation 1: a questionnaire and resting vitals predicted responses with skill 0.87 to 0.94",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Who the person is on paper predicts how strongly they respond",
+   "attempts": [
+    {
+     "family": "traits change response",
+     "rationale": "No evidence yet; 36 product columns",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "traits change response",
+     "rationale": "The load is now scaled to lean mass, which should remove most of this",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "People differ in the level of their response",
+   "attempts": [
+    {
+     "family": "personal level",
+     "rationale": "Exam 1: a personal offset lifted skill from 0.02 to 0.24. Expect two shared traits to be enough: one for glucose, one for heart",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "personal level",
+     "rationale": "The sharp one: Pulse people have no individuality beyond their stated traits, so no personal level should be needed",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Some people are less predictable than others",
+   "attempts": [
+    {
+     "family": "noise by person",
+     "rationale": "Glucose responses vary far more in people with diabetes than without",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "noise by person",
+     "rationale": "Sensor noise is the same for everyone",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Bigger loads give less predictable responses",
+   "attempts": [
+    {
+     "family": "noise by load",
+     "rationale": "Bigger meals should give wider spread",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "noise by load",
+     "rationale": "Sensor noise does not depend on load",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  }
+ ]
+}
