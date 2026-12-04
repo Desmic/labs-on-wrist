@@ -27,12 +27,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.5,
+      "grown": false,
+      "mean_gain_when_offered": 0.0258,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -78,12 +85,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": 0.0384,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -129,12 +143,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.67,
+      "grown": true,
+      "mean_gain_when_offered": 0.0224,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -180,12 +201,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0019,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -231,12 +259,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 1.0,
+      "grown": true,
+      "mean_gain_when_offered": 0.1126,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -245,12 +280,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0047,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -356,12 +398,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": 0.0019,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -389,12 +438,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 1.0,
+      "grown": true,
+      "mean_gain_when_offered": 0.0669,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -422,12 +478,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": 0.0007,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -455,12 +518,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 1.0,
+      "grown": true,
+      "mean_gain_when_offered": 0.0749,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -488,16 +558,51 @@
      "predicted": {
       "grown": true
      },
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": 0.0221,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": false,
+     "provenance": {
+      "world": "CGMacros meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "noise by person",
+     "rationale": "Sensor noise is the same for everyone",
+     "predicted": {
+      "grown": false
+     },
      "observed": null,
      "prediction_held": null,
      "provenance": {
-      "world": "CGMacros meals",
+      "world": "Pulse volunteers, eight loads",
       "harness": "v1",
       "predicted_on": "2026-12-04"
      }
     },
     {
-     "family": "noise by person",
+     "family": "noise by traits",
+     "rationale": "Per-person spread from 5 calibration meals was too noisy to pay; clinic values such as HbA1c should carry the same information more stably",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals, round 2",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "noise by traits",
      "rationale": "Sensor noise is the same for everyone",
      "predicted": {
       "grown": false
@@ -521,17 +626,57 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.0,
+      "grown": false,
+      "mean_gain_when_offered": -0.0071,
+      "people": 44,
+      "note": "round 1: 44 people, 1,464 meals, four response channels"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "CGMacros meals",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
      "family": "noise by load",
      "rationale": "Sensor noise does not depend on load",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "Pulse volunteers, eight loads",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "The shared part is not additive: load, state and traits combine in ways the named pieces cannot express",
+   "attempts": [
+    {
+     "family": "free-form remainder",
+     "rationale": "The critic's leftover was 0.10 on CGMacros while every named interaction piece was turned down; boosted trees on what the named pieces leave should pay",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals, round 2",
+      "harness": "v1",
+      "predicted_on": "2026-12-04"
+     }
+    },
+    {
+     "family": "free-form remainder",
+     "rationale": "Pulse is nonlinear, but with 4 learning events per person there is too little to fit trees on",
      "predicted": {
       "grown": false
      },

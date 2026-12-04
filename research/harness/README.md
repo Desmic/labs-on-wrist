@@ -1,6 +1,8 @@
-# Growth harness v0
+# Growth harness
 
 Nobody knows the right architecture for a whole-person health model, so this does not pick one. It starts from the emptiest model (each person is their own average), adds one piece at a time, keeps a piece only if forecasts improve on data the loop did not fit, and stops when a separate critic finds nothing predictable left in the errors. The write-up is in [`docs/WORLD_MODEL_DESIGN_V0.md`](../../docs/WORLD_MODEL_DESIGN_V0.md).
+
+There are two versions side by side. **v0** (`harness.py`) forecasts daily values one day ahead. **v1** (`events.py`) forecasts a person's response to a known load, scores forecasts on honest uncertainty, and keeps a memory of what was tried.
 
 ## Files
 
@@ -12,7 +14,12 @@ Nobody knows the right architecture for a whole-person health model, so this doe
 | `run_known.py` | Does the harness grow what was planted, and nothing else? |
 | `run_lifesnaps.py` | Grow on real data, six times, each time hiding a different quarter of the people |
 | `report.py` | Prints the known-answer scoreboard |
-| `results_*.json` | Aggregate results from the first runs (29 November 2026). No individual records. |
+| `events.py` | v1: the event harness. Pieces for load, state, traits, carry-over, personal level and gain, and the spread of the forecast |
+| `worlds_events.py` | Six invented event worlds with a known answer, and loaders for CGMacros meals and Pulse volunteers |
+| `run_events.py` | Runs v1 on the known-answer worlds, CGMacros or Pulse |
+| `memory.py`, `memory.json` | What was tried, why, what was predicted beforehand and what happened, carried from world to world |
+| `run_memory_test.py` | Does the memory help the harness read a small dataset? |
+| `results_*.json` | Aggregate results (v0: 29 November 2026; v1: 4 December 2026). No individual records. |
 
 ## Run
 
@@ -40,6 +47,20 @@ LifeSnaps download steps are in [`../exam3_lifesnaps/`](../exam3_lifesnaps/).
 9. **Repeat.** On real data the loop is run several times with different hidden people. A family of pieces counts as part of the converged model only if it is grown in at least two thirds of the runs.
 
 Rules 1 to 5, 7 and 8 are adapted from RRSI (Google Research, 2026), which showed that a search loop reusing one finite set to propose and select overfits that set, and that constraining both the proposals and the acceptance fixes much of it. The placebo, the repeat rule, the known-answer worlds and the critic are additions for this problem.
+
+## What v1 adds
+
+- **Events.** The unit is one load and the response to it. The empty model is the population average, so the harness can say what "being this person" is worth and what can stand in for it.
+- **Honest uncertainty.** Every forecast is a mean and a spread, scored with the Gaussian log score in nats. Spreads are estimated on events held back from fitting, so a flexible piece cannot look sharper than it is. Rent is 0.002 nats per forecast.
+- **Personal level in three forms.** One number per person per response channel, or one or two traits shared across channels. If a shared trait is enough, one body system's responses inform another's.
+- **Memory.** After "Self-Improvement Memory Enables Continual Recursive Self-Improvement" (Google, November 2026). Entries are grouped by a hypothesis about what the model lacks. Each attempt records the piece, the reason, the outcome predicted before the run, the outcome observed, and the world. Predictions are committed to git before the run they are about.
+
+```bash
+python3 -I run_events.py known results_events_known_full.json 4 full
+python3 -I run_events.py cgmacros /path/to/CGMacros results_events_cgmacros.json 6
+python3 -I run_events.py pulse /path/to/volunteers_events results_events_pulse.json 6
+python3 -I memory.py                      # the record, with predictions judged
+```
 
 ## Add a piece or a species
 
