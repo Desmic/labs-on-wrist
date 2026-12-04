@@ -49,6 +49,9 @@ PIECES = {
     "personal_gain":   ("personal gain", ["load"], "gain"),
     "var_person":      ("noise by person", [], "spread"),
     "var_load":        ("noise by load", [], "spread"),
+    # round 2, proposed after the critic found structure left on CGMacros (see memory.json)
+    "var_traits":      ("noise by traits", [], "spread"),
+    "remainder":       ("free-form remainder", [], "remainder"),
 }
 FAMILIES = sorted({v[0] for v in PIECES.values()})
 LEVEL_ORDER = ["level_rank1", "level_rank2", "level_full"]
@@ -151,12 +154,26 @@ class EventArena:
                 mu[:, j] = RidgeCV(alphas=ALPHAS).fit(X[rows], self.Z[rows, j]).predict(X)
             else:
                 mu[:, j] = self.Z[rows, j].mean()
+        if "remainder" in comps:
+            mu += self.remainder(mu, fit)
         level = [c for c in LEVEL_ORDER if c in comps]
         if level:
             mu += self.level(level[-1], mu, fit)[self.pidx]
         if "personal_gain" in comps:
             mu += self.gain(mu, fit, placebo)
         return mu
+
+    def remainder(self, mu, fit):
+        """Boosted trees on what the named shared pieces leave. A last resort: it says that load, state
+        and traits combine in some way the named pieces cannot express, without saying how."""
+        out = np.zeros((self.n, self.R))
+        for j in range(self.R):
+            rows = fit & self.obs[:, j] & self.A
+            X = self.bank(j)
+            m = HistGradientBoostingRegressor(max_iter=100, learning_rate=0.05, max_depth=3, min_samples_leaf=20,
+                                              random_state=0).fit(X[rows], self.Z[rows, j] - mu[rows, j])
+            out[:, j] = m.predict(X)
+        return out
 
     def level(self, kind, mu, fit, shrink=2.0):
         """Each person's average leftover per channel, shrunk toward zero; optionally squeezed
@@ -221,13 +238,14 @@ class EventArena:
         base = np.maximum(base, 1e-3)
         q = (r / base) ** 2                                   # squared error in units of the usual spread
         mult = np.ones((self.n, self.R))
-        if "var_load" in comps and self.B["load"].shape[1]:
-            rows = calA.any(axis=1)
-            tgt = np.log(np.where(calA, q, np.nan) + 0.05)
-            m = Ridge(alpha=10.0).fit(self.B["load"][rows], np.nanmean(tgt[rows], axis=1))
-            f = np.exp(m.predict(self.B["load"]))
-            f = f / np.mean(f[rows])
-            mult *= f[:, None]
+        for piece, block in (("var_load", "load"), ("var_traits", "traits")):
+            if piece in comps and self.B[block].shape[1]:
+                rows = calA.any(axis=1)
+                tgt = np.log(np.where(calA, q, np.nan) + 0.05)
+                m = Ridge(alpha=10.0).fit(self.B[block][rows], np.nanmean(tgt[rows], axis=1))
+                f = np.exp(m.predict(self.B[block]))
+                f = f / np.mean(f[rows])
+                mult *= f[:, None]
         if "var_person" in comps:
             num = np.zeros(self.P)
             den = np.zeros(self.P)
@@ -279,7 +297,7 @@ class EventArena:
             cur = self.forecast(champion)
             trials = []
             for name, (_, needs, kind) in PIECES.items():
-                if name in champion or any(n not in champion for n in needs):
+                if name in champion or any(n not in champion for n in needs) or kind == "remainder":
                     continue
                 cand = self.forecast(champion + [name])
                 gain, prob = self.compare(cand, cur, self.S, A)
@@ -293,6 +311,14 @@ class EventArena:
                 self.ledger.append({"round": rnd, "move": "add", "pieces": [name], "gain": round(gain, 4),
                                     "prob": round(prob, 3), "accepted": False})
             admissible = [t for t in trials if t[2]]
+            if not admissible and "remainder" not in champion:
+                # no named piece pays: only now is the free-form remainder offered
+                gain, prob = self.compare(self.forecast(champion + ["remainder"]), cur, self.S, A)
+                ok = gain >= MIN_GAIN and prob >= self.need("remainder")
+                self.ledger.append({"round": rnd, "move": "add", "pieces": ["remainder"], "gain": round(gain, 4),
+                                    "prob": round(prob, 3), "accepted": False})
+                if ok:
+                    admissible.append((gain, prob, ok, ["remainder"]))
             if not admissible:
                 near = sorted(trials, key=lambda t: -t[0])[:5]
                 for i in range(len(near)):

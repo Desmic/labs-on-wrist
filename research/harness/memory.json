@@ -593,12 +593,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.67,
+      "grown": true,
+      "mean_gain_when_offered": 0.0117,
+      "people": 44,
+      "note": "round 2: exam gain +0.0127 nats for people the loop learned from, -0.0204 for new people; selection gain +0.0351; critic leftover 0.0983 to -0.0252"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals, round 2",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {
@@ -666,12 +673,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.67,
+      "grown": true,
+      "mean_gain_when_offered": 0.0288,
+      "people": 44,
+      "note": "round 2: exam gain +0.0127 nats for people the loop learned from, -0.0204 for new people; selection gain +0.0351; critic leftover 0.0983 to -0.0252"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals, round 2",
       "harness": "v1",
-      "predicted_on": "2026-12-04"
+      "predicted_on": "2026-12-04",
+      "recorded_on": "2026-12-04"
      }
     },
     {

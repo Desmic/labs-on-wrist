@@ -12,7 +12,8 @@ import sys
 import numpy as np
 
 ALL = ["load", "load curve", "context", "state-dependent response", "traits", "traits change response",
-       "carry-over", "coupling", "personal level", "personal gain", "noise by person", "noise by load"]
+       "carry-over", "coupling", "personal level", "personal gain", "noise by person", "noise by load",
+       "noise by traits", "free-form remainder"]
 
 
 def never(*allowed):

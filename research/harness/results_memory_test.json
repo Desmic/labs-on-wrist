@@ -1,0 +1,1656 @@
+{
+ "size": {
+  "P": 32,
+  "E": 8
+ },
+ "seeds": 8,
+ "worlds": {
+  "E0 noise only": {
+   "wrong_memory_from": "E3 separate personal levels, noisy people",
+   "results": {
+    "cold": [
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [],
+      "false_growth": [
+       "context"
+      ],
+      "exam_nats": 0.0098
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "carry_own"
+      ],
+      "missed": [],
+      "false_growth": [
+       "carry-over"
+      ],
+      "exam_nats": 0.0255
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [],
+      "false_growth": [
+       "context"
+      ],
+      "exam_nats": 0.0098
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [],
+      "false_growth": [
+       "context"
+      ],
+      "exam_nats": 0.0098
+     },
+     {
+      "champion": [],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "load",
+       "carry_cross"
+      ],
+      "missed": [],
+      "false_growth": [
+       "load",
+       "coupling"
+      ],
+      "exam_nats": -0.0032
+     }
+    ]
+   }
+  },
+  "E1 dose only": {
+   "wrong_memory_from": "E4 one shared personal trait, personal gain",
+   "results": {
+    "cold": [
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0863
+     },
+     {
+      "champion": [],
+      "missed": [
+       "load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.225
+     },
+     {
+      "champion": [
+       "load",
+       "var_traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by traits"
+      ],
+      "exam_nats": 0.2209
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1413
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0633
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2863
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1388
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0863
+     },
+     {
+      "champion": [],
+      "missed": [
+       "load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.225
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2216
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1413
+     },
+     {
+      "champion": [
+       "load",
+       "traits_x_load"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits change response"
+      ],
+      "exam_nats": 0.0764
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2863
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1388
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.0863
+     },
+     {
+      "champion": [],
+      "missed": [
+       "load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.225
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2216
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1413
+     },
+     {
+      "champion": [
+       "load",
+       "traits_x_load"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits change response"
+      ],
+      "exam_nats": 0.0764
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2863
+     },
+     {
+      "champion": [
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1388
+     }
+    ]
+   }
+  },
+  "E2 curve, context, state-dependent, noise grows with load": {
+   "wrong_memory_from": "E5 carry-over, traits change response",
+   "results": {
+    "cold": [
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [
+       "load",
+       "load curve",
+       "state-dependent response",
+       "noise by load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0695
+     },
+     {
+      "champion": [
+       "load",
+       "var_load",
+       "load_curve",
+       "context",
+       "load_x_context"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3367
+     },
+     {
+      "champion": [
+       "remainder",
+       "var_load"
+      ],
+      "missed": [
+       "load",
+       "load curve",
+       "context",
+       "state-dependent response"
+      ],
+      "false_growth": [
+       "free-form remainder"
+      ],
+      "exam_nats": 0.3662
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context",
+       "load_curve",
+       "carry_own"
+      ],
+      "missed": [],
+      "false_growth": [
+       "carry-over"
+      ],
+      "exam_nats": 0.4022
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4241
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load",
+       "load_x_context",
+       "load_curve"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2503
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2351
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context"
+      ],
+      "missed": [
+       "load curve"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.357
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [
+       "load",
+       "load curve",
+       "state-dependent response",
+       "noise by load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0695
+     },
+     {
+      "champion": [
+       "load",
+       "var_load",
+       "load_curve",
+       "context",
+       "load_x_context"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3367
+     },
+     {
+      "champion": [
+       "load",
+       "var_load",
+       "load_curve"
+      ],
+      "missed": [
+       "context",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3224
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context",
+       "load_curve",
+       "carry_own"
+      ],
+      "missed": [],
+      "false_growth": [
+       "carry-over"
+      ],
+      "exam_nats": 0.4022
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4241
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load",
+       "load_x_context"
+      ],
+      "missed": [
+       "load curve"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.315
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2351
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context"
+      ],
+      "missed": [
+       "load curve"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.357
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [
+       "context"
+      ],
+      "missed": [
+       "load",
+       "load curve",
+       "state-dependent response",
+       "noise by load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0695
+     },
+     {
+      "champion": [
+       "load",
+       "var_load",
+       "load_curve",
+       "context",
+       "load_x_context"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3367
+     },
+     {
+      "champion": [
+       "load",
+       "var_load",
+       "load_curve"
+      ],
+      "missed": [
+       "context",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3224
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context",
+       "load_curve",
+       "carry_own"
+      ],
+      "missed": [],
+      "false_growth": [
+       "carry-over"
+      ],
+      "exam_nats": 0.4022
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4241
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load",
+       "load_x_context",
+       "load_curve"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.2503
+     },
+     {
+      "champion": [
+       "context",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "load curve",
+       "state-dependent response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2351
+     },
+     {
+      "champion": [
+       "load",
+       "context",
+       "var_load",
+       "load_x_context"
+      ],
+      "missed": [
+       "load curve"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.357
+     }
+    ]
+   }
+  },
+  "E3 separate personal levels, noisy people": {
+   "wrong_memory_from": "E0 noise only",
+   "results": {
+    "cold": [
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3055
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits"
+      ],
+      "exam_nats": 0.3621
+     },
+     {
+      "champion": [
+       "load",
+       "var_person"
+      ],
+      "missed": [
+       "personal level"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.135
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "var_traits",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits",
+       "noise by traits"
+      ],
+      "exam_nats": 0.5255
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load"
+      ],
+      "missed": [
+       "personal level",
+       "noise by person"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.1615
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "noise by person"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.2744
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3076
+     },
+     {
+      "champion": [
+       "level_full",
+       "var_person",
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3195
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3055
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits"
+      ],
+      "exam_nats": 0.3621
+     },
+     {
+      "champion": [
+       "load",
+       "var_person",
+       "level_full",
+       "load_curve",
+       "carry_cross"
+      ],
+      "missed": [],
+      "false_growth": [
+       "load curve",
+       "coupling"
+      ],
+      "exam_nats": 0.335
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "var_traits",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits",
+       "noise by traits"
+      ],
+      "exam_nats": 0.5255
+     },
+     {
+      "champion": [
+       "load",
+       "level_full"
+      ],
+      "missed": [
+       "noise by person"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.1495
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "noise by person"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.2744
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "var_traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by traits"
+      ],
+      "exam_nats": 0.3239
+     },
+     {
+      "champion": [
+       "level_full",
+       "var_person",
+       "load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3195
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.3055
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits"
+      ],
+      "exam_nats": 0.3621
+     },
+     {
+      "champion": [
+       "load",
+       "var_person",
+       "remainder",
+       "load_curve"
+      ],
+      "missed": [
+       "personal level"
+      ],
+      "false_growth": [
+       "load curve",
+       "free-form remainder"
+      ],
+      "exam_nats": 0.2122
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "var_traits",
+       "traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "traits",
+       "noise by traits"
+      ],
+      "exam_nats": 0.5255
+     },
+     {
+      "champion": [
+       "level_full",
+       "load"
+      ],
+      "missed": [
+       "noise by person"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.1495
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_load"
+      ],
+      "missed": [
+       "noise by person"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.2744
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "var_person",
+       "var_traits"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by traits"
+      ],
+      "exam_nats": 0.3239
+     },
+     {
+      "champion": [
+       "level_full",
+       "var_person"
+      ],
+      "missed": [
+       "load"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2691
+     }
+    ]
+   }
+  },
+  "E4 one shared personal trait, personal gain": {
+   "wrong_memory_from": "E1 dose only",
+   "results": {
+    "cold": [
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2156
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "load",
+       "level_rank2"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3685
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2733
+     },
+     {
+      "champion": [
+       "load",
+       "level_rank1",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.403
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "level_rank1",
+       "var_load"
+      ],
+      "missed": [
+       "load",
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.3535
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load",
+       "carry_cross",
+       "var_load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.2631
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "carry_cross"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4343
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4078
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2156
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "load",
+       "level_rank2"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3685
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2733
+     },
+     {
+      "champion": [
+       "load",
+       "level_rank1",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.403
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "level_rank1"
+      ],
+      "missed": [
+       "load",
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3512
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load",
+       "carry_cross",
+       "var_load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by load"
+      ],
+      "exam_nats": 0.2631
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "carry_cross"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4343
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4078
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2156
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "load",
+       "level_rank2"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3685
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2733
+     },
+     {
+      "champion": [
+       "load",
+       "level_rank1",
+       "var_person"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.403
+     },
+     {
+      "champion": [
+       "carry_cross",
+       "level_rank1"
+      ],
+      "missed": [
+       "load",
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3512
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2628
+     },
+     {
+      "champion": [
+       "level_full",
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4029
+     },
+     {
+      "champion": [
+       "level_rank1",
+       "load"
+      ],
+      "missed": [
+       "personal gain"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.4078
+     }
+    ]
+   }
+  },
+  "E5 carry-over, traits change response": {
+   "wrong_memory_from": "E2 curve, context, state-dependent, noise grows with load",
+   "results": {
+    "cold": [
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "load_curve"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [
+       "load curve"
+      ],
+      "exam_nats": 0.0818
+     },
+     {
+      "champion": [
+       "carry_own"
+      ],
+      "missed": [
+       "load",
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0787
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2356
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3444
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "traits_x_load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2161
+     },
+     {
+      "champion": [
+       "carry_own",
+       "var_traits"
+      ],
+      "missed": [
+       "load",
+       "traits change response"
+      ],
+      "false_growth": [
+       "noise by traits"
+      ],
+      "exam_nats": 0.0945
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.502
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2558
+     }
+    ],
+    "right memory": [
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "load_curve"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [
+       "load curve"
+      ],
+      "exam_nats": 0.0818
+     },
+     {
+      "champion": [
+       "carry_own"
+      ],
+      "missed": [
+       "load",
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0787
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2356
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3444
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "traits_x_load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2161
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load",
+       "traits_x_load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1209
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.502
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2558
+     }
+    ],
+    "wrong memory": [
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "load_curve"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [
+       "load curve"
+      ],
+      "exam_nats": 0.0818
+     },
+     {
+      "champion": [
+       "carry_own"
+      ],
+      "missed": [
+       "load",
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.0787
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2356
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.3444
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own",
+       "traits_x_load",
+       "var_person"
+      ],
+      "missed": [],
+      "false_growth": [
+       "noise by person"
+      ],
+      "exam_nats": 0.2161
+     },
+     {
+      "champion": [
+       "carry_own",
+       "load",
+       "traits_x_load"
+      ],
+      "missed": [],
+      "false_growth": [],
+      "exam_nats": 0.1209
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.502
+     },
+     {
+      "champion": [
+       "load",
+       "carry_own"
+      ],
+      "missed": [
+       "traits change response"
+      ],
+      "false_growth": [],
+      "exam_nats": 0.2558
+     }
+    ]
+   }
+  }
+ },
+ "totals": {
+  "cold": {
+   "missed": "36 of 120",
+   "false_growth": "16 of 512",
+   "mean_exam_nats": 0.2199
+  },
+  "right memory": {
+   "missed": "31 of 120",
+   "false_growth": "15 of 512",
+   "mean_exam_nats": 0.2249
+  },
+  "wrong memory": {
+   "missed": "32 of 120",
+   "false_growth": "16 of 512",
+   "mean_exam_nats": 0.2192
+  }
+ }
+}

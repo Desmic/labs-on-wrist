@@ -9,6 +9,7 @@ This is a simulator. Links between body systems exist here only as its authors w
 | File | What it does |
 | --- | --- |
 | `volunteers.py` | Draws the volunteers, runs the protocol in Pulse, writes one file per volunteer |
+| `volunteers_events.py` | Eight loads per volunteer, scaled to lean mass, for the event harness. Started, not yet finished: 7 of 32 volunteers |
 | `analyse.py` | Leave-one-volunteer-out analysis with wearable-level sensor noise |
 | `results.json` | Aggregate results from the first run (29 November 2026) |
 

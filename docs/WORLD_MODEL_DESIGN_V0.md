@@ -415,6 +415,94 @@ What this does and does not show:
 - The numbers are Pulse's, not human. Pulse accepts healthy adults only: ages 18 to 65, resting heart rate 60 to 100, blood pressure up to 120/80.
 - A fifth of the volunteers reached their maximum heart rate in the harder load. The next run should scale the load to body size.
 
+## Harness v1: responses, honest uncertainty and a memory
+
+The second version of the harness forecasts a person's response to a known load and is scored on honest uncertainty. On invented worlds it found 59 of 60 planted mechanisms and grew none of 256 unplanted ones. On real meals it converged on four things: the state before the meal, who the person is on paper, a personal level, and the meal itself. Its critic then found something missing, two new pieces were proposed with predictions written first, and both were accepted, with a mixed result on the exam.
+
+Code and results: [`research/harness/`](../research/harness/).
+
+What changed from v0:
+
+- **Events.** The unit is one load and the response to it. The empty model is the population average, so the harness can say what being this particular person is worth.
+- **Honest uncertainty.** Every forecast is a mean and a spread, scored in nats with the Gaussian log score. A nat is a unit of information; a gain of 0.25 nats is roughly what removing 40% of squared error gives. Spreads are estimated on events held back from fitting, so a flexible piece cannot look sharper than it is.
+- **Personal level in three forms.** One number per person per response channel, or one or two traits shared across channels. If shared traits are enough, one body system's responses inform another's.
+- **A memory.** Described next.
+
+### The memory
+
+[Self-Improvement Memory](https://arxiv.org/abs/2611.18856) (Google, November 2026) studies how to keep improving a harness after the benchmark or the model changes. Its answer is a structured record for whoever does the improving. Entries are grouped by a hypothesis about a root cause. Each attempt stores the change, the reason, the outcome predicted before evaluation, the outcome observed, and where it happened. The record moves to the next setting with the harness, and there it outperformed carrying the harness alone.
+
+The harness now keeps the same record. The "benchmarks" are worlds: LifeSnaps nights, CGMacros meals, Pulse volunteers, later Phase 1. A root cause is a hypothesis about what the model lacks, such as "people differ in how strongly they respond". There are 14 hypotheses and 36 attempts so far. Predictions are committed to the repository before the run they are about, outcomes are filled in from results files, and failures stay in.
+
+### Test 1: worlds with a known answer
+
+Six invented event worlds with different mechanisms planted, at three data sizes.
+
+| Size | Planted mechanisms found | Unplanted ones wrongly grown |
+| --- | --- | --- |
+| 60 people, 40 events each | 59 of 60 | 0 of 256 |
+| 44 people, 33 events each (CGMacros size) | 74 of 75 | 4 of 320 |
+| 32 people, 8 events each | 56 of 75 | 7 of 320 |
+
+- **It tells a shared trait from separate levels.** Where one trait shared by all channels was planted, it chose "one shared trait". Where separate levels were planted, it chose one number per channel.
+- **Eight events per person is too few.** At that size it missed a quarter of what was planted, including personal gain in every run.
+- **Every added piece is another chance of a false alarm.** Adding two pieces in round 2 raised wrong growth at CGMacros size from 2 of 260 to 4 of 320.
+
+### Test 2: CGMacros meals
+
+44 people, 1,464 meals, four response channels: mean glucose rise over two hours, peak rise, time to peak, and heart rate change. Six runs, each hiding a different quarter of the people. Round 1 is the harness as first written. Round 2 adds the two pieces proposed after the critic's finding.
+
+| Family of pieces | Round 1 | Round 2 |
+| --- | --- | --- |
+| State before the meal | 6 of 6 | 6 of 6 |
+| Who the person is on paper (clinic values, age, sex) | 6 of 6 | 6 of 6 |
+| Personal level | 6 of 6 | 6 of 6 |
+| The meal | 4 of 6 | 4 of 6 |
+| Carry-over from earlier responses | 3 of 6 | 2 of 6 |
+| Free-form remainder (new) | not offered | 4 of 6 |
+| Spread depends on who the person is (new) | not offered | 4 of 6 |
+| Curve in the load, spread by person | 0 of 6 | 1 of 6 each |
+| State-dependent response, personal gain, coupling, spread by load | 0 of 6 | 0 of 6 |
+
+| Score | Round 1 | Round 2 |
+| --- | --- | --- |
+| Exam, people it learned from | 0.237 nats (skill 0.38) | 0.249 nats (skill 0.39) |
+| Exam, people it never saw | 0.251 nats (skill 0.39) | 0.231 nats (skill 0.36) |
+| Selection days | 0.272 nats | 0.307 nats |
+| Free-form boosted trees alone, exam | 0.211 nats (skill 0.34) | same |
+| Critic's leftover | 0.10 | -0.03 |
+| 80% intervals held | 85% | 85% |
+
+- **Most of the forecast needs none of the person's own meals.** With no personal level, the state before the meal and the person's traits on paper already scored 0.185 nats, about four fifths of the full 0.237. People the loop never saw were forecast as well as those it learned from.
+- **The meal is the weakest of the four.** It added about 0.02 nats, against 0.10 to 0.12 for the state before the meal. Two caveats: glucose rise and heart rate change are both measured from a starting level, so part of what "state" earns is regression to the mean; and meal logs are rough.
+- **Glucose and heart responses share part of a personal trait.** With no personal level the exam score was 0.185 nats, with one trait shared by all four channels 0.213, with two 0.227, and with one number per channel 0.237. One shared trait recovers about half of what a personal level is worth. This is the first real-data sign for the hypothesis that holism lives in links between responses. It is small and from 44 people.
+- **Round 2 is a mixed result.** Both new pieces passed the rules and the critic's leftover fell to zero. On the exam they added 0.013 nats for people the loop learned from and cost 0.020 for new people, while the selection score rose by 0.035. Selection flatters, as before. The memory records the pieces as accepted with that note, and they stay on probation.
+- **The intervals are too wide.** 80% intervals held 85% of exam meals. Estimating spreads on held-back events is safe but cautious.
+- **11 of 14 predictions held.** I was wrong about traits (I expected the personal level to absorb them) and about spread varying by person and by load.
+
+### Test 3: does the memory help read a small dataset?
+
+The paper's claim was tested in a simple form. A large invented study fills the memory, and a small study of the same kind of world (32 people, 8 events) follows. Families the large study grew need less evidence in the small one (80% of resamples instead of 90%), and families it never grew need more (95%). A control uses the memory of a different kind of world.
+
+| Condition | Planted mechanisms missed | Wrongly grown | Mean exam score |
+| --- | --- | --- | --- |
+| Cold start | 36 of 120 | 16 of 512 | 0.220 nats |
+| Right memory | 31 of 120 | 15 of 512 | 0.225 nats |
+| Wrong memory | 32 of 120 | 16 of 512 | 0.219 nats |
+
+The right memory helped a little and the wrong memory did no harm, but the gap between them is within noise for 48 runs. In this form the claim is not shown. The likely reason is that our loop already offers every piece every round, so the memory cannot change what gets tried, only how strict the test is. In the paper the memory steers a proposer that writes new changes. That is where it worked here too: round 2's pieces came from the critic and the record, with predictions that held.
+
+### What this says
+
+- The first event model is: state before the load, traits on paper, a personal level, the load. Personal gain and state-dependent responses are not supported at 44 people; the known-answer test found personal gain of the planted strength in 4 of 5 runs at this size.
+- Spread should depend on who the person is.
+- Traits on paper matter more than expected. Phase 1 should record them carefully for every volunteer.
+- The improvement loop is closed: critic, hypothesis, prediction, piece, known-answer test, run, memory.
+
+Not done: the Pulse world with eight loads per volunteer. Only 7 of 32 volunteers finished before it was stopped, because this two-core machine could not run it beside the other tests in reasonable time. Its predictions are already committed. The known-answer test also says eight events per person is too few, so that world should be rerun with more loads per volunteer.
+
+Limits: one real dataset of 44 people over ten days. Responses are assumed Gaussian, which glucose peaks are not. The free-form remainder says something is missing without saying what.
+
 ## How we will know it is right
 
 The model earns trust by passing seven exams, each with a threshold written down before the data is opened.
@@ -455,6 +543,7 @@ Checked on 29 November 2026. Preprints are marked; treat their numbers as provis
 - [LifeSnaps](https://zenodo.org/record/6826682)
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972)
 - [Dream-RSI](https://github.com/zhengkid/Dream-RSI)
+- [Self-Improvement Memory Enables Continual Recursive Self-Improvement](https://arxiv.org/abs/2611.18856)
 - [CGMacros](https://physionet.org/content/cgmacros/1.0.0)
 - [VitalDB](https://physionet.org/content/vitaldb/1.0.0/)
 - [AI-READI](https://fairhub.io/datasets/2)
