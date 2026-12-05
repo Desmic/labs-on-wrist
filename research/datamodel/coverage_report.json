@@ -1,0 +1,180 @@
+{
+ "cgmacros": {
+  "people": 45,
+  "observations": 2580115,
+  "by_kind": {
+   "measured": 1927801,
+   "derived": 652224,
+   "reported": 90
+  },
+  "by_source_grade": {
+   "clinical": 1317185,
+   "consumer": 1262390,
+   "reference": 450,
+   "self-report": 90
+  },
+  "streams": 15,
+  "streams_in_vocabulary": 15,
+  "timed_observations": 2579575,
+  "untimed_observations": 540,
+  "events": {
+   "meal": 1706
+  },
+  "median_recorded_days_per_person": {
+   "energy_active": 10.19,
+   "glucose_interstitial": 20.19,
+   "heart_rate": 9.96
+  },
+  "time_basis": {
+   "local": 2579575,
+   "relative": 540
+  },
+  "observations_with_a_quality_value": 0,
+  "problems": [
+   {
+    "table": "observation",
+    "problem": "cholesterol_ldl: value outside 5 to 500",
+    "count": 1
+   }
+  ]
+ },
+ "lifesnaps": {
+  "people": 71,
+  "observations": 61457,
+  "by_kind": {
+   "derived": 45427,
+   "reported": 16030
+  },
+  "by_source_grade": {
+   "consumer": 45427,
+   "self-report": 16030
+  },
+  "streams": 19,
+  "streams_in_vocabulary": 19,
+  "timed_observations": 61457,
+  "untimed_observations": 0,
+  "events": {},
+  "median_recorded_days_per_person": {
+   "energy_total": 64.0,
+   "heart_rate": 64.0,
+   "heart_rate_resting": 64.0,
+   "heart_rate_sleeping": 58.0,
+   "hrv_rmssd": 58.0,
+   "minutes_sedentary": 64.0,
+   "minutes_very_active": 64.0,
+   "mood.alert": 40.0,
+   "mood.happy": 40.0,
+   "mood.neutral": 40.0,
+   "mood.rested_relaxed": 40.0,
+   "mood.sad": 40.0,
+   "mood.tense_anxious": 40.0,
+   "mood.tired": 40.0,
+   "respiratory_rate": 58.0,
+   "skin_temperature": 57.0,
+   "sleep_duration": 58.0,
+   "sleep_efficiency": 58.0,
+   "steps": 64.0
+  },
+  "time_basis": {
+   "local": 61457
+  },
+  "observations_with_a_quality_value": 0,
+  "problems": [
+   {
+    "table": "observation",
+    "problem": "respiratory_rate: value outside 4 to 70",
+    "count": 1
+   }
+  ]
+ },
+ "nhanes": {
+  "people": 11329,
+  "observations": 594154,
+  "by_kind": {
+   "measured": 560739,
+   "reported": 22658,
+   "derived": 10757
+  },
+  "by_source_grade": {
+   "reference": 571496,
+   "self-report": 22658
+  },
+  "streams": 61,
+  "streams_in_vocabulary": 15,
+  "timed_observations": 0,
+  "untimed_observations": 594154,
+  "events": {},
+  "median_recorded_days_per_person": {},
+  "time_basis": {
+   "relative": 594154
+  },
+  "observations_with_a_quality_value": 0,
+  "problems": [
+   {
+    "table": "observation",
+    "problem": "unit missing",
+    "count": 458288
+   },
+   {
+    "table": "observation",
+    "problem": "body_mass_index: value outside 10 to 80",
+    "count": 3
+   },
+   {
+    "table": "observation",
+    "problem": "cholesterol_total: value outside 50 to 700",
+    "count": 1
+   },
+   {
+    "table": "observation",
+    "problem": "diastolic_pressure: value outside 30 to 160",
+    "count": 13
+   }
+  ]
+ },
+ "pulse": {
+  "people": 40,
+  "observations": 89960,
+  "by_kind": {
+   "simulated": 89960
+  },
+  "by_source_grade": {
+   "simulated": 89960
+  },
+  "streams": 16,
+  "streams_in_vocabulary": 16,
+  "timed_observations": 89760,
+  "untimed_observations": 200,
+  "events": {
+   "exercise": 80
+  },
+  "median_recorded_days_per_person": {
+   "cardiac_output": 0.01,
+   "core_temperature": 0.01,
+   "diastolic_pressure": 0.01,
+   "event:exercise": 0.01,
+   "heart_rate": 0.01,
+   "metabolic_rate": 0.01,
+   "oxygen_consumption": 0.01,
+   "oxygen_saturation": 0.01,
+   "respiratory_rate": 0.01,
+   "skin_temperature": 0.01,
+   "stroke_volume": 0.01,
+   "systolic_pressure": 0.01
+  },
+  "time_basis": {
+   "simulated": 89960
+  },
+  "observations_with_a_quality_value": 0,
+  "problems": []
+ },
+ "all": {
+  "people": 11485,
+  "observations": 3325686,
+  "events": 1786,
+  "coverage_rows": 6636,
+  "sources": 13,
+  "streams": 89,
+  "vocabulary_size": 38
+ }
+}

@@ -1,0 +1,780 @@
+{
+ "dataset": {
+  "people": 71,
+  "person_days": 4708,
+  "days_per_stream": {
+   "nremhr": 2444,
+   "rmssd": 2445,
+   "full_sleep_breathing_rate": 2417,
+   "nightly_temperature": 3346,
+   "minutesAsleep": 3484,
+   "sleep_efficiency": 3485,
+   "sleep_deep_ratio": 3294,
+   "sleep_rem_ratio": 3294,
+   "resting_hr": 4422,
+   "bpm": 4644,
+   "calories": 4685,
+   "steps": 4685,
+   "very_active_minutes": 4685,
+   "moderately_active_minutes": 4685,
+   "lightly_active_minutes": 4685,
+   "sedentary_minutes": 4685
+  }
+ },
+ "A_variance_split": {
+  "nremhr": {
+   "people": 39,
+   "days": 2423,
+   "share_between_people": 0.66,
+   "sd_between": 6.85,
+   "sd_within": 4.9,
+   "day_to_day_carryover": 0.3
+  },
+  "rmssd": {
+   "people": 38,
+   "days": 2409,
+   "share_between_people": 0.76,
+   "sd_between": 18.71,
+   "sd_within": 10.4,
+   "day_to_day_carryover": 0.28
+  },
+  "full_sleep_breathing_rate": {
+   "people": 39,
+   "days": 2383,
+   "share_between_people": 0.78,
+   "sd_between": 2.32,
+   "sd_within": 1.24,
+   "day_to_day_carryover": 0.22
+  },
+  "nightly_temperature": {
+   "people": 54,
+   "days": 3271,
+   "share_between_people": 0.53,
+   "sd_between": 0.58,
+   "sd_within": 0.55,
+   "day_to_day_carryover": 0.22
+  },
+  "minutesAsleep": {
+   "people": 55,
+   "days": 3399,
+   "share_between_people": 0.26,
+   "sd_between": 45.97,
+   "sd_within": 77.68,
+   "day_to_day_carryover": -0.03
+  },
+  "sleep_efficiency": {
+   "people": 55,
+   "days": 3400,
+   "share_between_people": 0.8,
+   "sd_between": 5.82,
+   "sd_within": 2.91,
+   "day_to_day_carryover": 0.07
+  },
+  "sleep_deep_ratio": {
+   "people": 54,
+   "days": 3218,
+   "share_between_people": 0.02,
+   "sd_between": 0.04,
+   "sd_within": 0.32,
+   "day_to_day_carryover": -0.03
+  },
+  "sleep_rem_ratio": {
+   "people": 54,
+   "days": 3218,
+   "share_between_people": 0.02,
+   "sd_between": 0.06,
+   "sd_within": 0.39,
+   "day_to_day_carryover": -0.02
+  },
+  "resting_hr": {
+   "people": 65,
+   "days": 4372,
+   "share_between_people": 0.87,
+   "sd_between": 6.77,
+   "sd_within": 2.66,
+   "day_to_day_carryover": 0.85
+  },
+  "bpm": {
+   "people": 66,
+   "days": 4602,
+   "share_between_people": 0.48,
+   "sd_between": 6.54,
+   "sd_within": 6.74,
+   "day_to_day_carryover": 0.22
+  },
+  "calories": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.6,
+   "sd_between": 544.31,
+   "sd_within": 442.59,
+   "day_to_day_carryover": 0.12
+  },
+  "steps": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.31,
+   "sd_between": 3048.52,
+   "sd_within": 4543.99,
+   "day_to_day_carryover": 0.12
+  },
+  "very_active_minutes": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.27,
+   "sd_between": 16.39,
+   "sd_within": 27.25,
+   "day_to_day_carryover": 0.04
+  },
+  "moderately_active_minutes": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.26,
+   "sd_between": 13.69,
+   "sd_within": 23.19,
+   "day_to_day_carryover": 0.05
+  },
+  "lightly_active_minutes": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.4,
+   "sd_between": 60.58,
+   "sd_within": 73.87,
+   "day_to_day_carryover": 0.18
+  },
+  "sedentary_minutes": {
+   "people": 66,
+   "days": 4643,
+   "share_between_people": 0.43,
+   "sd_between": 175.33,
+   "sd_within": 203.32,
+   "day_to_day_carryover": 0.13
+  }
+ },
+ "A_baseline_days": {
+  "resting_hr": {
+   "people": 52,
+   "r_1d": 0.84,
+   "err_1d": 4.58,
+   "r_3d": 0.86,
+   "err_3d": 4.16,
+   "r_7d": 0.88,
+   "err_7d": 3.83,
+   "r_14d": 0.89,
+   "err_14d": 3.41,
+   "r_28d": 0.93,
+   "err_28d": 2.65
+  },
+  "nremhr": {
+   "people": 31,
+   "r_1d": 0.8,
+   "err_1d": 6.13,
+   "r_3d": 0.88,
+   "err_3d": 4.07,
+   "r_7d": 0.89,
+   "err_7d": 3.54,
+   "r_14d": 0.89,
+   "err_14d": 3.4,
+   "r_28d": 0.92,
+   "err_28d": 2.89
+  },
+  "rmssd": {
+   "people": 31,
+   "r_1d": 0.87,
+   "err_1d": 10.52,
+   "r_3d": 0.93,
+   "err_3d": 7.82,
+   "r_7d": 0.93,
+   "err_7d": 7.83,
+   "r_14d": 0.95,
+   "err_14d": 6.57,
+   "r_28d": 0.96,
+   "err_28d": 5.23
+  },
+  "nightly_temperature": {
+   "people": 42,
+   "r_1d": 0.61,
+   "err_1d": 0.61,
+   "r_3d": 0.75,
+   "err_3d": 0.45,
+   "r_7d": 0.83,
+   "err_7d": 0.35,
+   "r_14d": 0.87,
+   "err_14d": 0.28,
+   "r_28d": 0.91,
+   "err_28d": 0.23
+  },
+  "minutesAsleep": {
+   "people": 44,
+   "r_1d": 0.46,
+   "err_1d": 58.54,
+   "r_3d": 0.63,
+   "err_3d": 43.43,
+   "r_7d": 0.75,
+   "err_7d": 31.81,
+   "r_14d": 0.85,
+   "err_14d": 25.43,
+   "r_28d": 0.88,
+   "err_28d": 20.51
+  },
+  "steps": {
+   "people": 56,
+   "r_1d": 0.48,
+   "err_1d": 5015.67,
+   "r_3d": 0.72,
+   "err_3d": 2801.2,
+   "r_7d": 0.73,
+   "err_7d": 2493.46,
+   "r_14d": 0.8,
+   "err_14d": 2121.24,
+   "r_28d": 0.87,
+   "err_28d": 1742.89
+  }
+ },
+ "B_axes": {
+  "people": 36,
+  "days": 2223,
+  "streams": 12,
+  "axes_pooled": 3,
+  "variance_share": [
+   0.291,
+   0.217,
+   0.126,
+   0.083,
+   0.076,
+   0.06
+  ],
+  "axes_for_80pct": 6,
+  "loadings": {
+   "axis_1": {
+    "calories": 0.44,
+    "bpm": 0.44,
+    "steps": 0.41,
+    "very_active_minutes": 0.36,
+    "nremhr": 0.29
+   },
+   "axis_2": {
+    "nremhr": 0.44,
+    "rmssd": -0.42,
+    "resting_hr": 0.39,
+    "full_sleep_breathing_rate": 0.31,
+    "sedentary_minutes": 0.3
+   },
+   "axis_3": {
+    "minutesAsleep": 0.71,
+    "sedentary_minutes": -0.49,
+    "sleep_efficiency": -0.39,
+    "very_active_minutes": -0.16,
+    "full_sleep_breathing_rate": 0.13
+   }
+  },
+  "per_person_by_days": {
+   "14": {
+    "people": 21,
+    "mean_axes": 1.52
+   },
+   "28": {
+    "people": 21,
+    "mean_axes": 2.19
+   },
+   "56": {
+    "people": 21,
+    "mean_axes": 2.62
+   }
+  }
+ },
+ "C_forecast": {
+  "nremhr": {
+   "people": 36,
+   "exam_nights": 936,
+   "sd_within_exam": 5.48,
+   "yesterday": -0.105,
+   "shared_state": 0.169,
+   "shared_actions_only": 0.121,
+   "shared_state_motion": 0.193,
+   "shared_state_actions": [
+    0.222,
+    0.137,
+    0.299
+   ],
+   "shared_state_actions_mood": 0.22,
+   "personal_state_actions": 0.097,
+   "shared_then_personal": 0.167,
+   "largest_effects": {
+    "a_day_bpm": 1.345,
+    "s_resting_hr": 0.774,
+    "a_weekend_next": 0.603,
+    "a_calories": 0.437,
+    "s_nremhr": 0.299
+   },
+   "mood_nights": {
+    "n": 430,
+    "without_mood": 0.298,
+    "with_mood": 0.293
+   }
+  },
+  "rmssd": {
+   "people": 36,
+   "exam_nights": 938,
+   "sd_within_exam": 11.58,
+   "yesterday": -0.086,
+   "shared_state": 0.14,
+   "shared_actions_only": 0.064,
+   "shared_state_motion": 0.145,
+   "shared_state_actions": [
+    0.166,
+    0.062,
+    0.252
+   ],
+   "shared_state_actions_mood": 0.161,
+   "personal_state_actions": 0.117,
+   "shared_then_personal": 0.187,
+   "largest_effects": {
+    "a_day_bpm": -1.812,
+    "s_rmssd": 1.448,
+    "s_resting_hr": -1.159,
+    "a_weekend_next": -0.662,
+    "s_sleep_efficiency": 0.546
+   },
+   "mood_nights": {
+    "n": 432,
+    "without_mood": 0.139,
+    "with_mood": 0.136
+   }
+  },
+  "full_sleep_breathing_rate": {
+   "people": 36,
+   "exam_nights": 919,
+   "sd_within_exam": 1.22,
+   "yesterday": -0.536,
+   "shared_state": 0.039,
+   "shared_actions_only": -0.006,
+   "shared_state_motion": 0.041,
+   "shared_state_actions": [
+    0.037,
+    -0.004,
+    0.077
+   ],
+   "shared_state_actions_mood": 0.036,
+   "personal_state_actions": -0.041,
+   "shared_then_personal": 0.003,
+   "largest_effects": {
+    "s_full_sleep_breathing_rate": 0.161,
+    "a_day_bpm": 0.122,
+    "a_weekend_next": 0.089,
+    "s_rmssd": 0.085,
+    "s_sleep_rem_ratio": -0.059
+   },
+   "mood_nights": {
+    "n": 427,
+    "without_mood": 0.095,
+    "with_mood": 0.084
+   }
+  },
+  "nightly_temperature": {
+   "people": 48,
+   "exam_nights": 1248,
+   "sd_within_exam": 0.59,
+   "yesterday": -0.438,
+   "shared_state": 0.04,
+   "shared_actions_only": 0.0,
+   "shared_state_motion": 0.038,
+   "shared_state_actions": [
+    0.038,
+    0.009,
+    0.07
+   ],
+   "shared_state_actions_mood": 0.036,
+   "personal_state_actions": -0.066,
+   "shared_then_personal": -0.017,
+   "largest_effects": {
+    "s_nightly_temperature": 0.06,
+    "s_resting_hr": 0.039,
+    "a_very_active_minutes": -0.024,
+    "s_sleep_rem_ratio": -0.019,
+    "s_rmssd": 0.019
+   },
+   "mood_nights": {
+    "n": 617,
+    "without_mood": 0.039,
+    "with_mood": 0.026
+   }
+  },
+  "minutesAsleep": {
+   "people": 50,
+   "exam_nights": 1308,
+   "sd_within_exam": 82.77,
+   "yesterday": -0.772,
+   "shared_state": 0.002,
+   "shared_actions_only": 0.001,
+   "shared_state_motion": 0.008,
+   "shared_state_actions": [
+    0.008,
+    0.0,
+    0.014
+   ],
+   "shared_state_actions_mood": 0.005,
+   "personal_state_actions": -0.064,
+   "shared_then_personal": -0.041,
+   "largest_effects": {
+    "s_sleep_efficiency": -2.021,
+    "s_sleep_deep_ratio": -1.672,
+    "a_weekend_next": 1.609,
+    "a_very_active_minutes": 1.455,
+    "s_minutesAsleep": -1.332
+   },
+   "mood_nights": {
+    "n": 625,
+    "without_mood": -0.002,
+    "with_mood": -0.005
+   }
+  },
+  "resting_hr": {
+   "people": 59,
+   "exam_nights": 1667,
+   "sd_within_exam": 3.18,
+   "yesterday": 0.773,
+   "shared_state": 0.776,
+   "shared_actions_only": 0.164,
+   "shared_state_motion": 0.778,
+   "shared_state_actions": [
+    0.784,
+    0.745,
+    0.817
+   ],
+   "shared_state_actions_mood": 0.784,
+   "personal_state_actions": 0.678,
+   "shared_then_personal": 0.782,
+   "largest_effects": {
+    "s_resting_hr": 1.986,
+    "a_day_bpm": 0.405,
+    "a_very_active_minutes": -0.259,
+    "a_calories": 0.234,
+    "a_lightly_active_minutes": -0.171
+   },
+   "mood_nights": {
+    "n": 691,
+    "without_mood": 0.829,
+    "with_mood": 0.829
+   }
+  }
+ },
+ "D_new_person": {
+  "resting_hr": {
+   "people": 52,
+   "population_mean": 7.5,
+   "yesterday": 1.69,
+   "personal_mean_1d": 5.21,
+   "shared_plus_baseline_1d": 4.3,
+   "personal_mean_3d": 4.84,
+   "shared_plus_baseline_3d": 2.08,
+   "personal_mean_7d": 4.64,
+   "shared_plus_baseline_7d": 2.0,
+   "personal_mean_14d": 4.26,
+   "shared_plus_baseline_14d": 1.9,
+   "personal_mean_28d": 3.69,
+   "shared_plus_baseline_28d": 1.67,
+   "personal_model_14d": 3.26,
+   "personal_model_28d": 2.19
+  },
+  "nremhr": {
+   "people": 31,
+   "population_mean": 9.44,
+   "yesterday": 5.76,
+   "personal_mean_1d": 7.77,
+   "shared_plus_baseline_1d": 7.26,
+   "personal_mean_3d": 6.51,
+   "shared_plus_baseline_3d": 5.44,
+   "personal_mean_7d": 5.83,
+   "shared_plus_baseline_7d": 4.86,
+   "personal_mean_14d": 5.78,
+   "shared_plus_baseline_14d": 4.82,
+   "personal_mean_28d": 5.62,
+   "shared_plus_baseline_28d": 4.78,
+   "personal_model_14d": 7.94,
+   "personal_model_28d": 5.33
+  },
+  "rmssd": {
+   "people": 31,
+   "population_mean": 20.43,
+   "yesterday": 12.02,
+   "personal_mean_1d": 15.39,
+   "shared_plus_baseline_1d": 14.99,
+   "personal_mean_3d": 13.26,
+   "shared_plus_baseline_3d": 11.55,
+   "personal_mean_7d": 13.01,
+   "shared_plus_baseline_7d": 11.15,
+   "personal_mean_14d": 12.34,
+   "shared_plus_baseline_14d": 10.77,
+   "personal_mean_28d": 11.75,
+   "shared_plus_baseline_28d": 10.44,
+   "personal_model_14d": 12.27,
+   "personal_model_28d": 12.1
+  },
+  "minutesAsleep": {
+   "people": 44,
+   "population_mean": 90.16,
+   "yesterday": 108.24,
+   "personal_mean_1d": 95.59,
+   "shared_plus_baseline_1d": 96.3,
+   "personal_mean_3d": 88.73,
+   "shared_plus_baseline_3d": 88.77,
+   "personal_mean_7d": 83.22,
+   "shared_plus_baseline_7d": 82.86,
+   "personal_mean_14d": 81.83,
+   "shared_plus_baseline_14d": 81.2,
+   "personal_mean_28d": 80.62,
+   "shared_plus_baseline_28d": 79.99,
+   "personal_model_14d": 91.84,
+   "personal_model_28d": 85.48
+  }
+ },
+ "E_stand_in": {
+  "from_all_other_streams": {
+   "nremhr": {
+    "r2": 0.634,
+    "days": 2423
+   },
+   "rmssd": {
+    "r2": 0.41,
+    "days": 2409
+   },
+   "full_sleep_breathing_rate": {
+    "r2": 0.193,
+    "days": 2383
+   },
+   "nightly_temperature": {
+    "r2": 0.024,
+    "days": 3271
+   },
+   "minutesAsleep": {
+    "r2": 0.559,
+    "days": 3399
+   },
+   "sleep_efficiency": {
+    "r2": 0.025,
+    "days": 3400
+   },
+   "sleep_deep_ratio": {
+    "r2": 0.289,
+    "days": 3218
+   },
+   "sleep_rem_ratio": {
+    "r2": 0.297,
+    "days": 3218
+   },
+   "resting_hr": {
+    "r2": 0.313,
+    "days": 4372
+   },
+   "bpm": {
+    "r2": 0.402,
+    "days": 4602
+   },
+   "calories": {
+    "r2": 0.834,
+    "days": 4643
+   },
+   "steps": {
+    "r2": 0.758,
+    "days": 4643
+   },
+   "very_active_minutes": {
+    "r2": 0.732,
+    "days": 4643
+   },
+   "moderately_active_minutes": {
+    "r2": 0.448,
+    "days": 4643
+   },
+   "lightly_active_minutes": {
+    "r2": 0.688,
+    "days": 4643
+   },
+   "sedentary_minutes": {
+    "r2": 0.452,
+    "days": 4643
+   }
+  },
+  "ladder": {
+   "motion_band": {
+    "nremhr": 0.028,
+    "resting_hr": 0.001,
+    "bpm": 0.314,
+    "calories": 0.83,
+    "rmssd": 0.011,
+    "full_sleep_breathing_rate": 0.005,
+    "sleep_deep_ratio": 0.265,
+    "sleep_rem_ratio": 0.282,
+    "nightly_temperature": -0.002
+   },
+   "plus_heart_rate": {
+    "rmssd": 0.412,
+    "full_sleep_breathing_rate": 0.181,
+    "sleep_deep_ratio": 0.274,
+    "sleep_rem_ratio": 0.28,
+    "nightly_temperature": 0.013
+   },
+   "plus_beat_timing": {
+    "nightly_temperature": 0.024
+   }
+  },
+  "within_person_pairs": {
+   "resting_hr~nremhr": {
+    "people": 39,
+    "median_r": 0.66,
+    "iqr": [
+     0.6,
+     0.7
+    ]
+   },
+   "nremhr~rmssd": {
+    "people": 38,
+    "median_r": -0.82,
+    "iqr": [
+     -0.87,
+     -0.68
+    ]
+   },
+   "nremhr~nightly_temperature": {
+    "people": 38,
+    "median_r": 0.19,
+    "iqr": [
+     0.08,
+     0.27
+    ]
+   },
+   "steps~calories": {
+    "people": 66,
+    "median_r": 0.91,
+    "iqr": [
+     0.88,
+     0.93
+    ]
+   },
+   "bpm~steps": {
+    "people": 66,
+    "median_r": 0.43,
+    "iqr": [
+     0.24,
+     0.58
+    ]
+   }
+  }
+ },
+ "F_self_report": {
+  "people": 43,
+  "days": 2136,
+  "labels": {
+   "TIRED": {
+    "share_of_days": 0.4,
+    "last_night_only": {
+     "within_person_auc": 0.526,
+     "people": 39,
+     "share_above_half": 0.54
+    },
+    "night_and_day": {
+     "within_person_auc": 0.523,
+     "people": 39,
+     "share_above_half": 0.51
+    }
+   },
+   "RESTED/RELAXED": {
+    "share_of_days": 0.39,
+    "last_night_only": {
+     "within_person_auc": 0.527,
+     "people": 36,
+     "share_above_half": 0.58
+    },
+    "night_and_day": {
+     "within_person_auc": 0.537,
+     "people": 36,
+     "share_above_half": 0.56
+    }
+   },
+   "TENSE/ANXIOUS": {
+    "share_of_days": 0.22,
+    "last_night_only": {
+     "within_person_auc": 0.506,
+     "people": 34,
+     "share_above_half": 0.56
+    },
+    "night_and_day": {
+     "within_person_auc": 0.531,
+     "people": 34,
+     "share_above_half": 0.62
+    }
+   },
+   "HAPPY": {
+    "share_of_days": 0.28,
+    "last_night_only": {
+     "within_person_auc": 0.538,
+     "people": 31,
+     "share_above_half": 0.68
+    },
+    "night_and_day": {
+     "within_person_auc": 0.557,
+     "people": 31,
+     "share_above_half": 0.74
+    }
+   }
+  }
+ },
+ "G_checks": {
+  "shuffled_actions": {
+   "nremhr": {
+    "shared_state": 0.169,
+    "shared_actions_only": 0.011
+   },
+   "rmssd": {
+    "shared_state": 0.14,
+    "shared_actions_only": 0.0
+   }
+  },
+  "rmssd_from_nremhr": {
+   "people": 36,
+   "raw": {
+    "shared_slope_skill": 0.435,
+    "personal_slope_skill": 0.506
+   },
+   "log": {
+    "shared_slope_skill": 0.503,
+    "personal_slope_skill": 0.551
+   }
+  },
+  "response_split_half": {
+   "calories->nremhr": {
+    "people": 33,
+    "r": 0.4
+   },
+   "calories->rmssd": {
+    "people": 33,
+    "r": 0.16
+   },
+   "steps->nremhr": {
+    "people": 33,
+    "r": 0.37
+   },
+   "steps->rmssd": {
+    "people": 33,
+    "r": 0.07
+   },
+   "day_bpm->nremhr": {
+    "people": 32,
+    "r": 0.23
+   },
+   "day_bpm->rmssd": {
+    "people": 32,
+    "r": 0.54
+   },
+   "very_active_minutes->nremhr": {
+    "people": 33,
+    "r": 0.56
+   },
+   "very_active_minutes->rmssd": {
+    "people": 33,
+    "r": 0.03
+   }
+  }
+ }
+}

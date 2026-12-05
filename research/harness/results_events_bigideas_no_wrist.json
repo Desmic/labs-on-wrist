@@ -1,0 +1,6556 @@
+{
+ "people": 15,
+ "events": 500,
+ "channels": [
+  "glucose rise (2 h mean)",
+  "glucose peak",
+  "time to peak"
+ ],
+ "runs": [
+  {
+   "champion": [
+    "tails",
+    "remainder",
+    "level_rank1"
+   ],
+   "families": [
+    "free-form remainder",
+    "heavy tails",
+    "personal level"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.1716,
+    "skill": 0.227,
+    "forecasts": 258
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1097,
+    "skill": 0.1696,
+    "forecasts": 243
+   },
+   "exam_new_people": {
+    "nats_gained": 0.2226,
+    "skill": 0.2996,
+    "forecasts": 117
+   },
+   "exam_free_form": {
+    "nats_gained": 0.0611,
+    "skill": 0.1266,
+    "forecasts": 243
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.238,
+    "glucose peak": 0.315,
+    "time to peak": -0.205
+   },
+   "coverage_80": 0.798,
+   "coverage_50": 0.473,
+   "coverage_95": 0.926,
+   "tail_weight": [
+    3.0,
+    4.0,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00166,
+     "gain_max": 0.00346,
+     "gain_median": -0.00044
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.01258,
+     "gain_max": 0.01489,
+     "gain_median": 0.0003
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.002,
+    "person-level pieces": 0.01258
+   },
+   "critic_leftover": -0.3521,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.163,
+     "exam": 0.0929
+    },
+    "one shared trait": {
+     "select": 0.1716,
+     "exam": 0.1097
+    },
+    "two shared traits": {
+     "select": 0.1698,
+     "exam": 0.1077
+    },
+    "one number per channel": {
+     "select": 0.1698,
+     "exam": 0.1077
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0381,
+     "prob": 0.988,
+     "accepted": true
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0289,
+     "prob": 0.74,
+     "accepted": false
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.0042,
+     "prob": 0.74,
+     "accepted": false
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": 0.0041,
+     "prob": 0.74,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": -0.0012,
+     "prob": 0.323,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0073,
+     "prob": 0.965,
+     "accepted": true
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": 0.0279,
+     "prob": 0.943,
+     "accepted": false
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0256,
+     "prob": 0.943,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": -0.0003,
+     "prob": 0.468,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0349,
+     "prob": 0.995,
+     "accepted": true
+    },
+    "load curve": {
+     "piece": "load_curve",
+     "gain": -0.0302,
+     "prob": 0.06,
+     "accepted": false
+    },
+    "state-dependent response": {
+     "piece": "load_x_context",
+     "gain": 0.0016,
+     "prob": 0.537,
+     "accepted": false
+    },
+    "traits change response": {
+     "piece": "traits_x_load",
+     "gain": 0.0013,
+     "prob": 0.552,
+     "accepted": false
+    },
+    "personal gain": {
+     "piece": "personal_gain",
+     "gain": 0.0236,
+     "prob": 0.995,
+     "accepted": true
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": 0.0901,
+     "prob": 1.0,
+     "accepted": true
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0381,
+     "prob": 0.988,
+     "accepted": true
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0198,
+     "prob": 0.655,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0017,
+     "prob": 0.693,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.002,
+     "prob": 0.618,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0012,
+     "prob": 0.323,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0106,
+     "prob": 0.875,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0025,
+     "prob": 0.645,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0006,
+     "prob": 0.482,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0279,
+     "prob": 0.943,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0256,
+     "prob": 0.943,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0202,
+     "prob": 0.14,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0262,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0302,
+     "prob": 0.06,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0262,
+     "prob": 0.708,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0108,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0015,
+     "prob": 0.693,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0081,
+     "prob": 0.075,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0041,
+     "prob": 0.74,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0076,
+     "prob": 0.16,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0076,
+     "prob": 0.965,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0031,
+     "prob": 0.285,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.004,
+     "prob": 0.217,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0432,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0185,
+     "prob": 0.995,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0203,
+     "prob": 0.845,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0166,
+     "prob": 0.877,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0003,
+     "prob": 0.468,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0349,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0344,
+     "prob": 0.045,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0261,
+     "prob": 0.725,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0167,
+     "prob": 0.083,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0015,
+     "prob": 0.667,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0195,
+     "prob": 0.005,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0023,
+     "prob": 0.605,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0114,
+     "prob": 0.087,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0048,
+     "prob": 0.838,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0061,
+     "prob": 0.065,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0082,
+     "prob": 0.03,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0509,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0236,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0107,
+     "prob": 0.237,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0098,
+     "prob": 0.772,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0078,
+     "prob": 0.21,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0521,
+     "prob": 0.01,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0289,
+     "prob": 0.74,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0107,
+     "prob": 0.193,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0045,
+     "prob": 0.107,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0132,
+     "prob": 0.11,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0003,
+     "prob": 0.51,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0103,
+     "prob": 0.13,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.007,
+     "prob": 0.15,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0178,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0213,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0086,
+     "prob": 0.307,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0025,
+     "prob": 0.43,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.002,
+     "prob": 0.407,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0901,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0602,
+     "prob": 0.003,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0396,
+     "prob": 0.077,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0016,
+     "prob": 0.537,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0019,
+     "prob": 0.593,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0011,
+     "prob": 0.557,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0059,
+     "prob": 0.333,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.027,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0073,
+     "prob": 0.965,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0043,
+     "prob": 0.81,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0045,
+     "prob": 0.818,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0178,
+     "prob": 0.172,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0045,
+     "prob": 0.43,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0074,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0629,
+     "prob": 0.01,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0412,
+     "prob": 0.105,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0004,
+     "prob": 0.487,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0042,
+     "prob": 0.74,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0013,
+     "prob": 0.552,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.005,
+     "prob": 0.415,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0243,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.003,
+     "prob": 0.135,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0028,
+     "prob": 0.185,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.017,
+     "prob": 0.185,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0004,
+     "prob": 0.482,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0079,
+     "prob": 0.087,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits",
+      "traits_x_load"
+     ],
+     "gain": -0.0026,
+     "prob": 0.42,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits",
+      "var_load"
+     ],
+     "gain": 0.0021,
+     "prob": 0.642,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits",
+      "load_x_context"
+     ],
+     "gain": -0.0095,
+     "prob": 0.255,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits",
+      "level_full"
+     ],
+     "gain": 0.0014,
+     "prob": 0.61,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "var_load"
+     ],
+     "gain": -0.0057,
+     "prob": 0.333,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "load_x_context"
+     ],
+     "gain": 0.0001,
+     "prob": 0.505,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "level_full"
+     ],
+     "gain": -0.0019,
+     "prob": 0.443,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_load",
+      "load_x_context"
+     ],
+     "gain": -0.0029,
+     "prob": 0.422,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_load",
+      "level_full"
+     ],
+     "gain": -0.0031,
+     "prob": 0.375,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "load_x_context",
+      "level_full"
+     ],
+     "gain": -0.0004,
+     "prob": 0.5,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0608,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0053,
+     "prob": 0.877,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0171,
+     "prob": 0.75,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0468,
+     "prob": 0.993,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.1355,
+     "prob": 0.998,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0086,
+     "prob": 0.968,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "champion": [
+    "remainder",
+    "level_rank1",
+    "tails"
+   ],
+   "families": [
+    "free-form remainder",
+    "heavy tails",
+    "personal level"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.0956,
+    "skill": 0.0954,
+    "forecasts": 267
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1362,
+    "skill": 0.207,
+    "forecasts": 255
+   },
+   "exam_new_people": {
+    "nats_gained": 0.1587,
+    "skill": 0.2421,
+    "forecasts": 105
+   },
+   "exam_free_form": {
+    "nats_gained": 0.0946,
+    "skill": 0.1717,
+    "forecasts": 255
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.347,
+    "glucose peak": 0.211,
+    "time to peak": 0.049
+   },
+   "coverage_80": 0.8,
+   "coverage_50": 0.463,
+   "coverage_95": 0.965,
+   "tail_weight": [
+    4.0,
+    7.0,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00163,
+     "gain_max": 0.00311,
+     "gain_median": -0.00131
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00198,
+     "gain_max": 0.00238,
+     "gain_median": -0.00016
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.002,
+    "person-level pieces": 0.002
+   },
+   "critic_leftover": -0.2721,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.0849,
+     "exam": 0.1374
+    },
+    "one shared trait": {
+     "select": 0.0956,
+     "exam": 0.1362
+    },
+    "two shared traits": {
+     "select": 0.0932,
+     "exam": 0.1368
+    },
+    "one number per channel": {
+     "select": 0.0936,
+     "exam": 0.136
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0131,
+     "prob": 0.853,
+     "accepted": false
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0335,
+     "prob": 0.78,
+     "accepted": false
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.0003,
+     "prob": 0.71,
+     "accepted": false
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": -0.0004,
+     "prob": 0.365,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": 0.0004,
+     "prob": 0.515,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0119,
+     "prob": 0.998,
+     "accepted": true
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": 0.0272,
+     "prob": 0.948,
+     "accepted": true
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0062,
+     "prob": 0.662,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": 0.005,
+     "prob": 0.777,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0102,
+     "prob": 0.978,
+     "accepted": true
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": 0.055,
+     "prob": 0.935,
+     "accepted": true
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0131,
+     "prob": 0.853,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0272,
+     "prob": 0.802,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0001,
+     "prob": 0.198,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0004,
+     "prob": 0.365,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0017,
+     "prob": 0.255,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0011,
+     "prob": 0.555,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0083,
+     "prob": 0.138,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0079,
+     "prob": 0.133,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0272,
+     "prob": 0.948,
+     "accepted": true
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0062,
+     "prob": 0.662,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.005,
+     "prob": 0.777,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0085,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0083,
+     "prob": 0.787,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0335,
+     "prob": 0.78,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0003,
+     "prob": 0.71,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0006,
+     "prob": 0.3,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0028,
+     "prob": 0.188,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0043,
+     "prob": 0.662,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.006,
+     "prob": 0.258,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0056,
+     "prob": 0.307,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0019,
+     "prob": 0.578,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0008,
+     "prob": 0.315,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.055,
+     "prob": 0.935,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": -0.0265,
+     "prob": 0.025,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0144,
+     "prob": 0.307,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0031,
+     "prob": 0.19,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.009,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0004,
+     "prob": 0.515,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0119,
+     "prob": 0.998,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0084,
+     "prob": 0.938,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0085,
+     "prob": 0.945,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0245,
+     "prob": 0.062,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0008,
+     "prob": 0.278,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0102,
+     "prob": 0.963,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": -0.0268,
+     "prob": 0.022,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0112,
+     "prob": 0.412,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0023,
+     "prob": 0.228,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0102,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0,
+     "prob": 0.525,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0035,
+     "prob": 0.12,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0034,
+     "prob": 0.13,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0258,
+     "prob": 0.035,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0008,
+     "prob": 0.328,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0102,
+     "prob": 0.978,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": -0.0153,
+     "prob": 0.105,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0119,
+     "prob": 0.38,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0023,
+     "prob": 0.21,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0114,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0004,
+     "prob": 0.47,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.003,
+     "prob": 0.195,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0023,
+     "prob": 0.258,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.026,
+     "prob": 0.058,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0011,
+     "prob": 0.255,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "var_traits"
+     ],
+     "gain": -0.0018,
+     "prob": 0.335,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "level_full"
+     ],
+     "gain": -0.0005,
+     "prob": 0.49,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "traits"
+     ],
+     "gain": 0.0002,
+     "prob": 0.522,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "level_rank2"
+     ],
+     "gain": -0.0009,
+     "prob": 0.455,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "level_full"
+     ],
+     "gain": -0.0036,
+     "prob": 0.168,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "traits"
+     ],
+     "gain": -0.0036,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "level_rank2"
+     ],
+     "gain": -0.0044,
+     "prob": 0.102,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "level_full",
+      "traits"
+     ],
+     "gain": -0.0061,
+     "prob": 0.07,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "level_full",
+      "level_rank2"
+     ],
+     "gain": -0.0023,
+     "prob": 0.245,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "traits",
+      "level_rank2"
+     ],
+     "gain": -0.0062,
+     "prob": 0.085,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0088,
+     "prob": 0.752,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0812,
+     "prob": 0.993,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0107,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0234,
+     "prob": 1.0,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "champion": [
+    "load",
+    "tails",
+    "personal_gain",
+    "remainder"
+   ],
+   "families": [
+    "free-form remainder",
+    "heavy tails",
+    "load",
+    "personal gain"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.1807,
+    "skill": 0.2381,
+    "forecasts": 285
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1974,
+    "skill": 0.2899,
+    "forecasts": 270
+   },
+   "exam_new_people": {
+    "nats_gained": 0.1019,
+    "skill": 0.0444,
+    "forecasts": 90
+   },
+   "exam_free_form": {
+    "nats_gained": 0.1801,
+    "skill": 0.3095,
+    "forecasts": 270
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.42,
+    "glucose peak": 0.315,
+    "time to peak": 0.026
+   },
+   "coverage_80": 0.807,
+   "coverage_50": 0.485,
+   "coverage_95": 0.944,
+   "tail_weight": [
+    4.0,
+    4.0,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00232,
+     "gain_max": 0.00652,
+     "gain_median": -0.00034
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.0039,
+     "gain_max": 0.00608,
+     "gain_median": 0.00058
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.00232,
+    "person-level pieces": 0.0039
+   },
+   "critic_leftover": -0.2191,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.1807,
+     "exam": 0.1974
+    },
+    "one shared trait": {
+     "select": 0.1766,
+     "exam": 0.1997
+    },
+    "two shared traits": {
+     "select": 0.17,
+     "exam": 0.1998
+    },
+    "one number per channel": {
+     "select": 0.1728,
+     "exam": 0.204
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0349,
+     "prob": 0.955,
+     "accepted": true
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0217,
+     "prob": 0.743,
+     "accepted": false
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.0049,
+     "prob": 0.95,
+     "accepted": false
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": 0.0012,
+     "prob": 0.598,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": 0.0042,
+     "prob": 0.708,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0112,
+     "prob": 0.988,
+     "accepted": false
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": -0.0082,
+     "prob": 0.425,
+     "accepted": false
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0159,
+     "prob": 0.922,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": 0.0023,
+     "prob": 0.667,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0256,
+     "prob": 0.948,
+     "accepted": true
+    },
+    "load curve": {
+     "piece": "load_curve",
+     "gain": 0.0073,
+     "prob": 0.797,
+     "accepted": false
+    },
+    "state-dependent response": {
+     "piece": "load_x_context",
+     "gain": 0.0018,
+     "prob": 0.588,
+     "accepted": false
+    },
+    "traits change response": {
+     "piece": "traits_x_load",
+     "gain": 0.0103,
+     "prob": 0.863,
+     "accepted": false
+    },
+    "personal gain": {
+     "piece": "personal_gain",
+     "gain": 0.0228,
+     "prob": 0.995,
+     "accepted": true
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": 0.0974,
+     "prob": 1.0,
+     "accepted": true
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0349,
+     "prob": 0.955,
+     "accepted": true
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0058,
+     "prob": 0.603,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0032,
+     "prob": 0.858,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0012,
+     "prob": 0.598,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0032,
+     "prob": 0.845,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0112,
+     "prob": 0.988,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0052,
+     "prob": 0.792,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0029,
+     "prob": 0.665,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0082,
+     "prob": 0.425,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0159,
+     "prob": 0.922,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0023,
+     "prob": 0.667,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0227,
+     "prob": 0.99,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0112,
+     "prob": 0.135,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0217,
+     "prob": 0.743,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0003,
+     "prob": 0.557,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0049,
+     "prob": 0.95,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0144,
+     "prob": 0.035,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0049,
+     "prob": 0.025,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0042,
+     "prob": 0.708,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0053,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.002,
+     "prob": 0.307,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0027,
+     "prob": 0.3,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0345,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.014,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0121,
+     "prob": 0.35,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0133,
+     "prob": 0.94,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0007,
+     "prob": 0.527,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0256,
+     "prob": 0.948,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0088,
+     "prob": 0.233,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0022,
+     "prob": 0.562,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0018,
+     "prob": 0.588,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0042,
+     "prob": 0.79,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0219,
+     "prob": 0.005,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0093,
+     "prob": 0.05,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0018,
+     "prob": 0.598,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0061,
+     "prob": 0.86,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0021,
+     "prob": 0.435,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0051,
+     "prob": 0.27,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0463,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0228,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0327,
+     "prob": 0.077,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0146,
+     "prob": 0.983,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0002,
+     "prob": 0.505,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0156,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0025,
+     "prob": 0.515,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0066,
+     "prob": 0.372,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.003,
+     "prob": 0.693,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.024,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0078,
+     "prob": 0.077,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0006,
+     "prob": 0.542,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.005,
+     "prob": 0.203,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0166,
+     "prob": 0.025,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0197,
+     "prob": 0.005,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0355,
+     "prob": 0.037,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0027,
+     "prob": 0.64,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0027,
+     "prob": 0.345,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0974,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": 0.0073,
+     "prob": 0.797,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0196,
+     "prob": 0.31,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0061,
+     "prob": 0.242,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0059,
+     "prob": 0.152,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0103,
+     "prob": 0.863,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0092,
+     "prob": 0.122,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0015,
+     "prob": 0.432,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0041,
+     "prob": 0.158,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0108,
+     "prob": 0.015,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0079,
+     "prob": 0.062,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0133,
+     "prob": 0.107,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0082,
+     "prob": 0.245,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0006,
+     "prob": 0.595,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "load_curve"
+     ],
+     "gain": 0.01,
+     "prob": 0.845,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "var_traits"
+     ],
+     "gain": 0.0155,
+     "prob": 0.94,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "carry_cross"
+     ],
+     "gain": 0.0034,
+     "prob": 0.66,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "level_rank1"
+     ],
+     "gain": 0.0047,
+     "prob": 0.642,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "load_curve",
+      "var_traits"
+     ],
+     "gain": 0.0137,
+     "prob": 0.853,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "load_curve",
+      "carry_cross"
+     ],
+     "gain": -0.0045,
+     "prob": 0.345,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "load_curve",
+      "level_rank1"
+     ],
+     "gain": 0.0056,
+     "prob": 0.713,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "carry_cross"
+     ],
+     "gain": -0.0,
+     "prob": 0.482,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "level_rank1"
+     ],
+     "gain": -0.0032,
+     "prob": 0.233,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "level_rank1"
+     ],
+     "gain": -0.0025,
+     "prob": 0.352,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0527,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0084,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0974,
+     "prob": 1.0,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "champion": [
+    "load",
+    "personal_gain",
+    "load_curve",
+    "context",
+    "traits"
+   ],
+   "families": [
+    "context",
+    "load",
+    "load curve",
+    "personal gain",
+    "traits"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.1411,
+    "skill": 0.2176,
+    "forecasts": 288
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1631,
+    "skill": 0.2801,
+    "forecasts": 270
+   },
+   "exam_new_people": {
+    "nats_gained": 0.1045,
+    "skill": 0.2285,
+    "forecasts": 90
+   },
+   "exam_free_form": {
+    "nats_gained": 0.167,
+    "skill": 0.2732,
+    "forecasts": 270
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.399,
+    "glucose peak": 0.32,
+    "time to peak": 0.081
+   },
+   "coverage_80": 0.807,
+   "coverage_50": 0.5,
+   "coverage_95": 0.944,
+   "tail_weight": [
+    null,
+    null,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00065,
+     "gain_max": 0.00161,
+     "gain_median": -0.0007
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.01009,
+     "gain_max": 0.01631,
+     "gain_median": 0.00167
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.002,
+    "person-level pieces": 0.01009
+   },
+   "critic_leftover": -0.0657,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.1411,
+     "exam": 0.1631
+    },
+    "one shared trait": {
+     "select": 0.1345,
+     "exam": 0.1567
+    },
+    "two shared traits": {
+     "select": 0.1297,
+     "exam": 0.1539
+    },
+    "one number per channel": {
+     "select": 0.1306,
+     "exam": 0.1649
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0271,
+     "prob": 0.998,
+     "accepted": true
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0836,
+     "prob": 1.0,
+     "accepted": true
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.0118,
+     "prob": 0.958,
+     "accepted": true
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": 0.0007,
+     "prob": 0.613,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": 0.0021,
+     "prob": 0.547,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0069,
+     "prob": 0.892,
+     "accepted": false
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": -0.0145,
+     "prob": 0.305,
+     "accepted": false
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0026,
+     "prob": 0.693,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": 0.0024,
+     "prob": 0.752,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0178,
+     "prob": 0.797,
+     "accepted": false
+    },
+    "load curve": {
+     "piece": "load_curve",
+     "gain": 0.0093,
+     "prob": 0.975,
+     "accepted": true
+    },
+    "state-dependent response": {
+     "piece": "load_x_context",
+     "gain": -0.0114,
+     "prob": 0.133,
+     "accepted": false
+    },
+    "traits change response": {
+     "piece": "traits_x_load",
+     "gain": 0.0015,
+     "prob": 0.66,
+     "accepted": false
+    },
+    "personal gain": {
+     "piece": "personal_gain",
+     "gain": 0.0093,
+     "prob": 0.995,
+     "accepted": true
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": -0.0092,
+     "prob": 0.34,
+     "accepted": false
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0271,
+     "prob": 0.998,
+     "accepted": true
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0246,
+     "prob": 0.66,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.002,
+     "prob": 0.858,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0021,
+     "prob": 0.282,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0002,
+     "prob": 0.495,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0069,
+     "prob": 0.892,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0059,
+     "prob": 0.868,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0062,
+     "prob": 0.767,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0399,
+     "prob": 0.147,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0007,
+     "prob": 0.555,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0008,
+     "prob": 0.468,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0143,
+     "prob": 0.88,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0082,
+     "prob": 0.09,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0463,
+     "prob": 0.85,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0114,
+     "prob": 0.133,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0075,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0093,
+     "prob": 0.102,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0031,
+     "prob": 0.107,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0016,
+     "prob": 0.57,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0006,
+     "prob": 0.703,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0001,
+     "prob": 0.555,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0016,
+     "prob": 0.65,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0344,
+     "prob": 0.998,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0093,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0348,
+     "prob": 0.172,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0014,
+     "prob": 0.6,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0004,
+     "prob": 0.502,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0129,
+     "prob": 0.693,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": 0.0093,
+     "prob": 0.975,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0444,
+     "prob": 0.85,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.012,
+     "prob": 0.077,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0078,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0015,
+     "prob": 0.66,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0007,
+     "prob": 0.613,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0021,
+     "prob": 0.547,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0057,
+     "prob": 0.075,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0066,
+     "prob": 0.17,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0055,
+     "prob": 0.215,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0319,
+     "prob": 0.163,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0034,
+     "prob": 0.398,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0003,
+     "prob": 0.465,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0178,
+     "prob": 0.797,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0836,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.121,
+     "prob": 0.015,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0013,
+     "prob": 0.835,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0004,
+     "prob": 0.325,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0001,
+     "prob": 0.4,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0005,
+     "prob": 0.605,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0135,
+     "prob": 0.025,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0163,
+     "prob": 0.015,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0164,
+     "prob": 0.048,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0329,
+     "prob": 0.135,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0029,
+     "prob": 0.405,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0032,
+     "prob": 0.27,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0167,
+     "prob": 0.812,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0523,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0118,
+     "prob": 0.958,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.014,
+     "prob": 0.015,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0007,
+     "prob": 0.295,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0012,
+     "prob": 0.662,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0054,
+     "prob": 0.362,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0083,
+     "prob": 0.338,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0084,
+     "prob": 0.282,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0198,
+     "prob": 0.323,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0026,
+     "prob": 0.693,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0021,
+     "prob": 0.728,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0022,
+     "prob": 0.53,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0991,
+     "prob": 0.022,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0193,
+     "prob": 0.03,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0052,
+     "prob": 0.225,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0033,
+     "prob": 0.357,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0065,
+     "prob": 0.285,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0113,
+     "prob": 0.21,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0104,
+     "prob": 0.18,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0145,
+     "prob": 0.305,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0015,
+     "prob": 0.575,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0024,
+     "prob": 0.752,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0049,
+     "prob": 0.608,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": -0.0092,
+     "prob": 0.34,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "tails",
+      "var_traits"
+     ],
+     "gain": 0.0055,
+     "prob": 0.677,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "tails",
+      "var_load"
+     ],
+     "gain": 0.0139,
+     "prob": 0.877,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "tails",
+      "carry_cross"
+     ],
+     "gain": 0.0017,
+     "prob": 0.517,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "tails",
+      "carry_own"
+     ],
+     "gain": 0.001,
+     "prob": 0.565,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "var_load"
+     ],
+     "gain": 0.001,
+     "prob": 0.557,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "carry_cross"
+     ],
+     "gain": -0.0007,
+     "prob": 0.512,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "carry_own"
+     ],
+     "gain": -0.0032,
+     "prob": 0.357,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_load",
+      "carry_cross"
+     ],
+     "gain": 0.0041,
+     "prob": 0.632,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_load",
+      "carry_own"
+     ],
+     "gain": -0.0009,
+     "prob": 0.438,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "carry_own"
+     ],
+     "gain": -0.0031,
+     "prob": 0.32,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0182,
+     "prob": 0.917,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": 0.0434,
+     "prob": 0.935,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0941,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0118,
+     "prob": 0.98,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "champion": [
+    "context",
+    "tails",
+    "load",
+    "level_rank1"
+   ],
+   "families": [
+    "context",
+    "heavy tails",
+    "load",
+    "personal level"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.145,
+    "skill": 0.1992,
+    "forecasts": 279
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1955,
+    "skill": 0.2853,
+    "forecasts": 264
+   },
+   "exam_new_people": {
+    "nats_gained": 0.206,
+    "skill": 0.3226,
+    "forecasts": 96
+   },
+   "exam_free_form": {
+    "nats_gained": 0.1548,
+    "skill": 0.2593,
+    "forecasts": 264
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.437,
+    "glucose peak": 0.232,
+    "time to peak": 0.185
+   },
+   "coverage_80": 0.788,
+   "coverage_50": 0.455,
+   "coverage_95": 0.947,
+   "tail_weight": [
+    3.0,
+    3.0,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00066,
+     "gain_max": 0.00098,
+     "gain_median": -6e-05
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00255,
+     "gain_max": 0.00275,
+     "gain_median": 6e-05
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.002,
+    "person-level pieces": 0.00255
+   },
+   "critic_leftover": -0.0882,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.1068,
+     "exam": 0.1746
+    },
+    "one shared trait": {
+     "select": 0.145,
+     "exam": 0.1955
+    },
+    "two shared traits": {
+     "select": 0.1375,
+     "exam": 0.1981
+    },
+    "one number per channel": {
+     "select": 0.1375,
+     "exam": 0.1984
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0182,
+     "prob": 0.955,
+     "accepted": true
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0547,
+     "prob": 0.92,
+     "accepted": true
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.037,
+     "prob": 0.998,
+     "accepted": true
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": 0.0007,
+     "prob": 0.723,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": 0.0066,
+     "prob": 0.902,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0205,
+     "prob": 1.0,
+     "accepted": true
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": 0.0014,
+     "prob": 0.555,
+     "accepted": false
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0054,
+     "prob": 0.733,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": -0.0066,
+     "prob": 0.25,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0268,
+     "prob": 0.995,
+     "accepted": true
+    },
+    "load curve": {
+     "piece": "load_curve",
+     "gain": -0.0361,
+     "prob": 0.105,
+     "accepted": false
+    },
+    "state-dependent response": {
+     "piece": "load_x_context",
+     "gain": -0.0246,
+     "prob": 0.205,
+     "accepted": false
+    },
+    "traits change response": {
+     "piece": "traits_x_load",
+     "gain": 0.0087,
+     "prob": 0.733,
+     "accepted": false
+    },
+    "personal gain": {
+     "piece": "personal_gain",
+     "gain": 0.011,
+     "prob": 0.858,
+     "accepted": false
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": -0.0118,
+     "prob": 0.255,
+     "accepted": false
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0184,
+     "prob": 0.943,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0547,
+     "prob": 0.92,
+     "accepted": true
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0007,
+     "prob": 0.83,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0007,
+     "prob": 0.723,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0026,
+     "prob": 0.887,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": -0.0064,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0115,
+     "prob": 0.062,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0112,
+     "prob": 0.083,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.023,
+     "prob": 0.302,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0037,
+     "prob": 0.328,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0203,
+     "prob": 0.02,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0143,
+     "prob": 0.94,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0241,
+     "prob": 0.98,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.037,
+     "prob": 0.998,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0001,
+     "prob": 0.425,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0066,
+     "prob": 0.902,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0336,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0254,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0256,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0014,
+     "prob": 0.555,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0054,
+     "prob": 0.733,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0066,
+     "prob": 0.25,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0223,
+     "prob": 0.988,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0128,
+     "prob": 0.89,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0037,
+     "prob": 0.018,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0058,
+     "prob": 0.995,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0076,
+     "prob": 0.895,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0036,
+     "prob": 0.647,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0041,
+     "prob": 0.7,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0013,
+     "prob": 0.52,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0037,
+     "prob": 0.31,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0138,
+     "prob": 0.068,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0268,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0182,
+     "prob": 0.955,
+     "accepted": true
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0057,
+     "prob": 0.018,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0028,
+     "prob": 0.838,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0121,
+     "prob": 0.948,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0074,
+     "prob": 0.765,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0081,
+     "prob": 0.823,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0259,
+     "prob": 0.095,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0094,
+     "prob": 0.04,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0231,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0361,
+     "prob": 0.105,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0246,
+     "prob": 0.205,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0087,
+     "prob": 0.733,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0042,
+     "prob": 0.158,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0015,
+     "prob": 0.632,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0205,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0137,
+     "prob": 0.925,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0137,
+     "prob": 0.948,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.011,
+     "prob": 0.858,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0092,
+     "prob": 0.318,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0027,
+     "prob": 0.395,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0177,
+     "prob": 0.007,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.062,
+     "prob": 0.022,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0272,
+     "prob": 0.198,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0033,
+     "prob": 0.557,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.007,
+     "prob": 0.015,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0012,
+     "prob": 0.417,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0068,
+     "prob": 0.065,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0068,
+     "prob": 0.05,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0097,
+     "prob": 0.835,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0127,
+     "prob": 0.215,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0021,
+     "prob": 0.435,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0163,
+     "prob": 0.003,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": -0.0118,
+     "prob": 0.255,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "traits_x_load"
+     ],
+     "gain": 0.0098,
+     "prob": 0.755,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "carry_cross"
+     ],
+     "gain": 0.0093,
+     "prob": 0.825,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "var_load"
+     ],
+     "gain": 0.0065,
+     "prob": 0.695,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "level_full"
+     ],
+     "gain": 0.0016,
+     "prob": 0.58,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "carry_cross"
+     ],
+     "gain": 0.0001,
+     "prob": 0.53,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "var_load"
+     ],
+     "gain": 0.0026,
+     "prob": 0.578,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "traits_x_load",
+      "level_full"
+     ],
+     "gain": -0.005,
+     "prob": 0.362,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "var_load"
+     ],
+     "gain": -0.0007,
+     "prob": 0.448,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "carry_cross",
+      "level_full"
+     ],
+     "gain": -0.0068,
+     "prob": 0.16,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add pair",
+     "pieces": [
+      "var_load",
+      "level_full"
+     ],
+     "gain": -0.0103,
+     "prob": 0.107,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.1228,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0123,
+     "prob": 0.892,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.109,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.032,
+     "prob": 0.943,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0319,
+     "prob": 0.988,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0382,
+     "prob": 1.0,
+     "accepted": false
+    }
+   ]
+  },
+  {
+   "champion": [
+    "tails",
+    "remainder"
+   ],
+   "families": [
+    "free-form remainder",
+    "heavy tails"
+   ],
+   "leaks_found": [],
+   "selection": {
+    "nats_gained": 0.1492,
+    "skill": 0.16,
+    "forecasts": 270
+   },
+   "exam_seen_people": {
+    "nats_gained": 0.1653,
+    "skill": 0.2348,
+    "forecasts": 252
+   },
+   "exam_new_people": {
+    "nats_gained": 0.1116,
+    "skill": 0.2109,
+    "forecasts": 108
+   },
+   "exam_free_form": {
+    "nats_gained": 0.1202,
+    "skill": 0.2243,
+    "forecasts": 252
+   },
+   "exam_skill_per_channel": {
+    "glucose rise (2 h mean)": 0.336,
+    "glucose peak": 0.275,
+    "time to peak": 0.046
+   },
+   "coverage_80": 0.75,
+   "coverage_50": 0.504,
+   "coverage_95": 0.956,
+   "tail_weight": [
+    4.0,
+    3.0,
+    null
+   ],
+   "noise_floor": {
+    "event": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00041,
+     "gain_max": 0.00097,
+     "gain_median": -0.00147
+    },
+    "person": {
+     "placebo_pieces": 16,
+     "gain_95": 0.00571,
+     "gain_max": 0.0147,
+     "gain_median": 0.00013
+    }
+   },
+   "rent_charged": {
+    "event-level pieces": 0.002,
+    "person-level pieces": 0.00571
+   },
+   "critic_leftover": -0.3844,
+   "personal_level_forms": {
+    "none": {
+     "select": 0.1492,
+     "exam": 0.1653
+    },
+    "one shared trait": {
+     "select": 0.1496,
+     "exam": 0.1711
+    },
+    "two shared traits": {
+     "select": 0.1476,
+     "exam": 0.1703
+    },
+    "one number per channel": {
+     "select": 0.1474,
+     "exam": 0.1684
+    }
+   },
+   "people": [
+    11,
+    4
+   ],
+   "events": 500,
+   "offers": {
+    "load": {
+     "piece": "load",
+     "gain": 0.0214,
+     "prob": 0.97,
+     "accepted": true
+    },
+    "context": {
+     "piece": "context",
+     "gain": 0.0295,
+     "prob": 0.95,
+     "accepted": true
+    },
+    "traits": {
+     "piece": "traits",
+     "gain": 0.0146,
+     "prob": 0.978,
+     "accepted": false
+    },
+    "carry-over": {
+     "piece": "carry_own",
+     "gain": 0.0074,
+     "prob": 0.948,
+     "accepted": false
+    },
+    "coupling": {
+     "piece": "carry_cross",
+     "gain": 0.005,
+     "prob": 0.748,
+     "accepted": false
+    },
+    "personal level": {
+     "piece": "level_rank1",
+     "gain": 0.0056,
+     "prob": 0.912,
+     "accepted": true
+    },
+    "noise by person": {
+     "piece": "var_person",
+     "gain": 0.0053,
+     "prob": 0.613,
+     "accepted": false
+    },
+    "noise by load": {
+     "piece": "var_load",
+     "gain": 0.0093,
+     "prob": 0.985,
+     "accepted": false
+    },
+    "noise by traits": {
+     "piece": "var_traits",
+     "gain": 0.0052,
+     "prob": 0.88,
+     "accepted": false
+    },
+    "heavy tails": {
+     "piece": "tails",
+     "gain": 0.0274,
+     "prob": 1.0,
+     "accepted": true
+    },
+    "load curve": {
+     "piece": "load_curve",
+     "gain": 0.0256,
+     "prob": 0.998,
+     "accepted": true
+    },
+    "state-dependent response": {
+     "piece": "load_x_context",
+     "gain": 0.0182,
+     "prob": 0.958,
+     "accepted": false
+    },
+    "traits change response": {
+     "piece": "traits_x_load",
+     "gain": 0.0247,
+     "prob": 0.99,
+     "accepted": false
+    },
+    "personal gain": {
+     "piece": "personal_gain",
+     "gain": 0.0094,
+     "prob": 0.98,
+     "accepted": false
+    },
+    "free-form remainder": {
+     "piece": "remainder",
+     "gain": 0.0603,
+     "prob": 0.995,
+     "accepted": true
+    }
+   },
+   "ledger": [
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0027,
+     "prob": 0.735,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0426,
+     "prob": 0.858,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0008,
+     "prob": 0.73,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0012,
+     "prob": 0.583,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0048,
+     "prob": 0.8,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0085,
+     "prob": 0.95,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0058,
+     "prob": 0.792,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0067,
+     "prob": 0.802,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0008,
+     "prob": 0.517,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0093,
+     "prob": 0.985,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.002,
+     "prob": 0.398,
+     "accepted": false
+    },
+    {
+     "round": 1,
+     "move": "add",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0274,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0214,
+     "prob": 0.97,
+     "accepted": true
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0481,
+     "prob": 0.853,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0012,
+     "prob": 0.767,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0021,
+     "prob": 0.647,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.005,
+     "prob": 0.748,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0109,
+     "prob": 0.9,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0055,
+     "prob": 0.728,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0069,
+     "prob": 0.785,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0153,
+     "prob": 0.172,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": 0.0018,
+     "prob": 0.73,
+     "accepted": false
+    },
+    {
+     "round": 2,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0028,
+     "prob": 0.29,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0075,
+     "prob": 0.198,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0559,
+     "prob": 0.88,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0055,
+     "prob": 0.17,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0012,
+     "prob": 0.367,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0153,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.005,
+     "prob": 0.125,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0033,
+     "prob": 0.375,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0056,
+     "prob": 0.912,
+     "accepted": true
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.0026,
+     "prob": 0.682,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0036,
+     "prob": 0.802,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.009,
+     "prob": 0.792,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0134,
+     "prob": 0.22,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0024,
+     "prob": 0.292,
+     "accepted": false
+    },
+    {
+     "round": 3,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0026,
+     "prob": 0.75,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": -0.0097,
+     "prob": 0.11,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0712,
+     "prob": 0.892,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0028,
+     "prob": 0.345,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.0065,
+     "prob": 0.0,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0089,
+     "prob": 0.043,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0003,
+     "prob": 0.495,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.0025,
+     "prob": 0.61,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.003,
+     "prob": 0.152,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.002,
+     "prob": 0.295,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0035,
+     "prob": 0.68,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0102,
+     "prob": 0.292,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0005,
+     "prob": 0.44,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0033,
+     "prob": 0.828,
+     "accepted": false
+    },
+    {
+     "round": 4,
+     "move": "add",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0603,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": 0.0256,
+     "prob": 0.998,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0287,
+     "prob": 0.81,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0182,
+     "prob": 0.958,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0146,
+     "prob": 0.978,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0247,
+     "prob": 0.99,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0074,
+     "prob": 0.948,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0064,
+     "prob": 0.18,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.002,
+     "prob": 0.152,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0014,
+     "prob": 0.212,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0255,
+     "prob": 1.0,
+     "accepted": true
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0094,
+     "prob": 0.98,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": 0.0053,
+     "prob": 0.613,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0164,
+     "prob": 0.128,
+     "accepted": false
+    },
+    {
+     "round": 5,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0052,
+     "prob": 0.88,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "context"
+     ],
+     "gain": 0.0295,
+     "prob": 0.95,
+     "accepted": true
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": 0.0039,
+     "prob": 0.72,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": 0.0088,
+     "prob": 0.995,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": 0.0018,
+     "prob": 0.67,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": 0.0001,
+     "prob": 0.568,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": 0.001,
+     "prob": 0.623,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": -0.0005,
+     "prob": 0.385,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": -0.0002,
+     "prob": 0.438,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "placebo test",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0178,
+     "prob": 0.995,
+     "accepted": true
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.007,
+     "prob": 0.948,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0021,
+     "prob": 0.435,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.009,
+     "prob": 0.195,
+     "accepted": false
+    },
+    {
+     "round": 6,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": -0.0028,
+     "prob": 0.29,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "load_x_context"
+     ],
+     "gain": -0.0321,
+     "prob": 0.128,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "traits"
+     ],
+     "gain": -0.025,
+     "prob": 0.075,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "traits_x_load"
+     ],
+     "gain": -0.0024,
+     "prob": 0.36,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "carry_own"
+     ],
+     "gain": -0.0039,
+     "prob": 0.223,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "carry_cross"
+     ],
+     "gain": -0.0026,
+     "prob": 0.21,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "level_rank2"
+     ],
+     "gain": 0.001,
+     "prob": 0.67,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "level_full"
+     ],
+     "gain": 0.0017,
+     "prob": 0.705,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "personal_gain"
+     ],
+     "gain": 0.0039,
+     "prob": 0.77,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "var_person"
+     ],
+     "gain": -0.0029,
+     "prob": 0.432,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "var_load"
+     ],
+     "gain": -0.0092,
+     "prob": 0.255,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add",
+     "pieces": [
+      "var_traits"
+     ],
+     "gain": 0.0009,
+     "prob": 0.627,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "level_full"
+     ],
+     "gain": 0.0042,
+     "prob": 0.752,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "level_rank2"
+     ],
+     "gain": 0.0037,
+     "prob": 0.725,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "var_traits"
+     ],
+     "gain": 0.0051,
+     "prob": 0.807,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "personal_gain",
+      "traits_x_load"
+     ],
+     "gain": 0.0046,
+     "prob": 0.647,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "level_full",
+      "level_rank2"
+     ],
+     "gain": 0.0017,
+     "prob": 0.725,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "level_full",
+      "var_traits"
+     ],
+     "gain": 0.0042,
+     "prob": 0.823,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "level_full",
+      "traits_x_load"
+     ],
+     "gain": -0.0031,
+     "prob": 0.247,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "level_rank2",
+      "var_traits"
+     ],
+     "gain": 0.0023,
+     "prob": 0.748,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "level_rank2",
+      "traits_x_load"
+     ],
+     "gain": -0.0033,
+     "prob": 0.285,
+     "accepted": false
+    },
+    {
+     "round": 7,
+     "move": "add pair",
+     "pieces": [
+      "var_traits",
+      "traits_x_load"
+     ],
+     "gain": 0.0003,
+     "prob": 0.55,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0613,
+     "prob": 0.998,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "level_rank1"
+     ],
+     "gain": 0.0028,
+     "prob": 0.693,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0672,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0464,
+     "prob": 0.932,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "load_curve"
+     ],
+     "gain": 0.034,
+     "prob": 0.86,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0733,
+     "prob": 1.0,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "load"
+     ],
+     "gain": 0.0093,
+     "prob": 0.67,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0529,
+     "prob": 0.995,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.0482,
+     "prob": 0.95,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "context"
+     ],
+     "gain": -0.0254,
+     "prob": 0.323,
+     "accepted": true
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "tails"
+     ],
+     "gain": 0.0566,
+     "prob": 0.998,
+     "accepted": false
+    },
+    {
+     "round": "prune",
+     "move": "remove",
+     "pieces": [
+      "remainder"
+     ],
+     "gain": 0.1218,
+     "prob": 1.0,
+     "accepted": false
+    }
+   ]
+  }
+ ],
+ "family_frequency": {
+  "carry-over": 0.0,
+  "context": 0.33,
+  "coupling": 0.0,
+  "free-form remainder": 0.67,
+  "heavy tails": 0.83,
+  "load": 0.5,
+  "load curve": 0.17,
+  "noise by load": 0.0,
+  "noise by person": 0.0,
+  "noise by traits": 0.0,
+  "personal gain": 0.33,
+  "personal level": 0.5,
+  "state-dependent response": 0.0,
+  "traits": 0.17,
+  "traits change response": 0.0
+ },
+ "converged_families": [
+  "free-form remainder",
+  "heavy tails"
+ ],
+ "mean": {
+  "selection_nats": 0.1472,
+  "exam_nats": 0.1612,
+  "exam_skill": 0.2444,
+  "exam_new_people_nats": 0.1509,
+  "exam_new_people_skill": 0.2247,
+  "free_form_nats": 0.1296,
+  "free_form_skill": 0.2274,
+  "coverage_80": 0.7917,
+  "coverage_50": 0.48,
+  "coverage_95": 0.947,
+  "critic_leftover": -0.2303,
+  "placebo_gain_95": 0.00122,
+  "placebo_gain_max": 0.00652,
+  "placebo_gain_95_person_level": 0.00613,
+  "placebo_gain_max_person_level": 0.01631
+ },
+ "mean_exam_skill_per_channel": {
+  "glucose rise (2 h mean)": 0.363,
+  "glucose peak": 0.278,
+  "time to peak": 0.03
+ },
+ "mean_personal_level_forms": {
+  "none": {
+   "select": 0.1376,
+   "exam": 0.1551
+  },
+  "one shared trait": {
+   "select": 0.1455,
+   "exam": 0.1615
+  },
+  "two shared traits": {
+   "select": 0.1413,
+   "exam": 0.1611
+  },
+  "one number per channel": {
+   "select": 0.1419,
+   "exam": 0.1632
+  }
+ }
+}

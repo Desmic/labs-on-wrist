@@ -1,0 +1,895 @@
+{
+ "size": {
+  "P": 33,
+  "T": 70,
+  "missing": 0.4
+ },
+ "worlds": {
+  "W0 nothing but noise": {
+   "planted": [],
+   "must_not_grow": [
+    "own memory",
+    "coupling",
+    "action",
+    "delayed action",
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.1971,
+     "axes_needed": 0,
+     "critic_leftover": -0.0584,
+     "coverage_80": 0.799,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 8.4
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.1666,
+     "axes_needed": 0,
+     "critic_leftover": -0.0583,
+     "coverage_80": 0.787,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 7.2
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.159,
+     "axes_needed": 0,
+     "critic_leftover": -0.0733,
+     "coverage_80": 0.779,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 9.1
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.157,
+     "axes_needed": 0,
+     "critic_leftover": -0.0556,
+     "coverage_80": 0.769,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 9.1
+    },
+    {
+     "champion": [
+      "sq",
+      "lag7"
+     ],
+     "families": [
+      "nonlinear",
+      "own memory"
+     ],
+     "selection_skill": 0.0047,
+     "exam_skill_seen_people": -0.0056,
+     "exam_skill_new_people": -0.0022,
+     "exam_skill_free_form": -0.2191,
+     "axes_needed": 2,
+     "critic_leftover": -0.0598,
+     "coverage_80": 0.782,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [
+      "own memory",
+      "nonlinear"
+     ],
+     "seconds": 11.0
+    },
+    {
+     "champion": [],
+     "families": [],
+     "selection_skill": 0.0,
+     "exam_skill_seen_people": 0.0,
+     "exam_skill_new_people": 0.0,
+     "exam_skill_free_form": -0.1862,
+     "axes_needed": 0,
+     "critic_leftover": -0.0624,
+     "coverage_80": 0.776,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 8.6
+    }
+   ]
+  },
+  "W1 separate streams": {
+   "planted": [
+    "own memory"
+   ],
+   "must_not_grow": [
+    "coupling",
+    "action",
+    "delayed action",
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.1911,
+     "exam_skill_seen_people": 0.2082,
+     "exam_skill_new_people": 0.254,
+     "exam_skill_free_form": 0.0745,
+     "axes_needed": 8,
+     "critic_leftover": -0.061,
+     "coverage_80": 0.773,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 10.5
+    },
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2268,
+     "exam_skill_seen_people": 0.2369,
+     "exam_skill_new_people": 0.2379,
+     "exam_skill_free_form": 0.0602,
+     "axes_needed": 8,
+     "critic_leftover": -0.0664,
+     "coverage_80": 0.782,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 10.0
+    },
+    {
+     "champion": [
+      "ar1"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.128,
+     "exam_skill_seen_people": 0.1329,
+     "exam_skill_new_people": 0.1398,
+     "exam_skill_free_form": -0.0177,
+     "axes_needed": 8,
+     "critic_leftover": -0.0572,
+     "coverage_80": 0.766,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 5.5
+    },
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2118,
+     "exam_skill_seen_people": 0.2193,
+     "exam_skill_new_people": 0.2258,
+     "exam_skill_free_form": 0.063,
+     "axes_needed": 8,
+     "critic_leftover": -0.0485,
+     "coverage_80": 0.757,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 8.9
+    },
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.2651,
+     "exam_skill_seen_people": 0.2548,
+     "exam_skill_new_people": 0.2766,
+     "exam_skill_free_form": 0.0666,
+     "axes_needed": 8,
+     "critic_leftover": -0.0495,
+     "coverage_80": 0.764,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 10.6
+    },
+    {
+     "champion": [
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "own memory"
+     ],
+     "selection_skill": 0.1951,
+     "exam_skill_seen_people": 0.1969,
+     "exam_skill_new_people": 0.1876,
+     "exam_skill_free_form": -0.0017,
+     "axes_needed": 8,
+     "critic_leftover": -0.0692,
+     "coverage_80": 0.77,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 9.7
+    }
+   ]
+  },
+  "W2 coupled, actions": {
+   "planted": [
+    "coupling",
+    "action"
+   ],
+   "must_not_grow": [
+    "state-dependent response",
+    "nonlinear",
+    "weekly rhythm",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1",
+      "ema14",
+      "ema3"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.4704,
+     "exam_skill_seen_people": 0.4246,
+     "exam_skill_new_people": 0.424,
+     "exam_skill_free_form": 0.3147,
+     "axes_needed": 4,
+     "critic_leftover": -0.0731,
+     "coverage_80": 0.746,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 17.4
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.3533,
+     "exam_skill_seen_people": 0.3764,
+     "exam_skill_new_people": 0.3719,
+     "exam_skill_free_form": 0.2497,
+     "axes_needed": 4,
+     "critic_leftover": -0.047,
+     "coverage_80": 0.765,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 11.2
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1",
+      "lag2"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.2602,
+     "exam_skill_seen_people": 0.3365,
+     "exam_skill_new_people": 0.2894,
+     "exam_skill_free_form": 0.211,
+     "axes_needed": 2,
+     "critic_leftover": -0.0625,
+     "coverage_80": 0.777,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 8.7
+    },
+    {
+     "champion": [
+      "act",
+      "cross1",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.408,
+     "exam_skill_seen_people": 0.413,
+     "exam_skill_new_people": 0.3607,
+     "exam_skill_free_form": 0.2882,
+     "axes_needed": 2,
+     "critic_leftover": -0.0511,
+     "coverage_80": 0.755,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 11.3
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.4084,
+     "exam_skill_seen_people": 0.3942,
+     "exam_skill_new_people": 0.4705,
+     "exam_skill_free_form": 0.2706,
+     "axes_needed": 2,
+     "critic_leftover": -0.0509,
+     "coverage_80": 0.758,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 10.5
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.4431,
+     "exam_skill_seen_people": 0.4025,
+     "exam_skill_new_people": 0.3853,
+     "exam_skill_free_form": 0.2647,
+     "axes_needed": 2,
+     "critic_leftover": -0.044,
+     "coverage_80": 0.776,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 10.6
+    }
+   ]
+  },
+  "W3 + slow, delay, weekly": {
+   "planted": [
+    "coupling",
+    "action",
+    "delayed action",
+    "weekly rhythm"
+   ],
+   "must_not_grow": [
+    "state-dependent response",
+    "nonlinear",
+    "personal slopes"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "act_lag2",
+      "act",
+      "ema3",
+      "week",
+      "ema14"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.628,
+     "exam_skill_seen_people": 0.7075,
+     "exam_skill_new_people": 0.634,
+     "exam_skill_free_form": 0.5231,
+     "axes_needed": 5,
+     "critic_leftover": -0.0313,
+     "coverage_80": 0.737,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 14.1
+    },
+    {
+     "champion": [
+      "cross1",
+      "week",
+      "act",
+      "ema3",
+      "act_lag2",
+      "cross_ema7",
+      "ema14"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.5621,
+     "exam_skill_seen_people": 0.6028,
+     "exam_skill_new_people": 0.6274,
+     "exam_skill_free_form": 0.4453,
+     "axes_needed": 5,
+     "critic_leftover": -0.0627,
+     "coverage_80": 0.72,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 17.2
+    },
+    {
+     "champion": [
+      "cross1",
+      "act_lag2",
+      "week",
+      "act",
+      "ema3",
+      "ar1",
+      "cross_ema7"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.4664,
+     "exam_skill_seen_people": 0.5185,
+     "exam_skill_new_people": 0.5594,
+     "exam_skill_free_form": 0.3981,
+     "axes_needed": 6,
+     "critic_leftover": -0.0568,
+     "coverage_80": 0.746,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 16.6
+    },
+    {
+     "champion": [
+      "ema3",
+      "act",
+      "act_lag2",
+      "week",
+      "cross1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.6315,
+     "exam_skill_seen_people": 0.6421,
+     "exam_skill_new_people": 0.6848,
+     "exam_skill_free_form": 0.5027,
+     "axes_needed": 5,
+     "critic_leftover": 0.006,
+     "coverage_80": 0.794,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 12.8
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "week",
+      "ema3",
+      "act_lag2",
+      "ema14",
+      "cross_ema7"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.7051,
+     "exam_skill_seen_people": 0.6808,
+     "exam_skill_new_people": 0.6279,
+     "exam_skill_free_form": 0.5203,
+     "axes_needed": 5,
+     "critic_leftover": -0.0431,
+     "coverage_80": 0.716,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 14.7
+    },
+    {
+     "champion": [
+      "ema3",
+      "act",
+      "act_lag2",
+      "week",
+      "cross1",
+      "cross_ema7",
+      "ema14"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "delayed action",
+      "own memory",
+      "weekly rhythm"
+     ],
+     "selection_skill": 0.5773,
+     "exam_skill_seen_people": 0.6398,
+     "exam_skill_new_people": 0.6194,
+     "exam_skill_free_form": 0.4898,
+     "axes_needed": 6,
+     "critic_leftover": -0.0552,
+     "coverage_80": 0.754,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 18.2
+    }
+   ]
+  },
+  "W4 + state-dependent, personal": {
+   "planted": [
+    "coupling",
+    "action",
+    "state-dependent response",
+    "personal slopes"
+   ],
+   "must_not_grow": [
+    "nonlinear",
+    "weekly rhythm"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes"
+     ],
+     "selection_skill": 0.3718,
+     "exam_skill_seen_people": 0.3846,
+     "exam_skill_new_people": 0.3649,
+     "exam_skill_free_form": 0.2805,
+     "axes_needed": 2,
+     "critic_leftover": -0.0532,
+     "coverage_80": 0.693,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [
+      "state-dependent response"
+     ],
+     "false_growth": [],
+     "seconds": 36.2
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory"
+     ],
+     "selection_skill": 0.2374,
+     "exam_skill_seen_people": 0.2601,
+     "exam_skill_new_people": 0.2844,
+     "exam_skill_free_form": 0.0907,
+     "axes_needed": 2,
+     "critic_leftover": -0.0325,
+     "coverage_80": 0.79,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [
+      "state-dependent response",
+      "personal slopes"
+     ],
+     "false_growth": [],
+     "seconds": 11.4
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes"
+     ],
+     "selection_skill": 0.2238,
+     "exam_skill_seen_people": 0.2478,
+     "exam_skill_new_people": 0.2801,
+     "exam_skill_free_form": 0.0732,
+     "axes_needed": 2,
+     "critic_leftover": -0.0537,
+     "coverage_80": 0.72,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [
+      "state-dependent response"
+     ],
+     "false_growth": [],
+     "seconds": 38.2
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "personal",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes"
+     ],
+     "selection_skill": 0.2913,
+     "exam_skill_seen_people": 0.3237,
+     "exam_skill_new_people": 0.3608,
+     "exam_skill_free_form": 0.1553,
+     "axes_needed": 2,
+     "critic_leftover": -0.0415,
+     "coverage_80": 0.713,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [
+      "state-dependent response"
+     ],
+     "false_growth": [],
+     "seconds": 36.8
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "inter",
+      "personal",
+      "ar1",
+      "lag7"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "personal slopes",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.4576,
+     "exam_skill_seen_people": 0.4709,
+     "exam_skill_new_people": 0.3416,
+     "exam_skill_free_form": 0.2868,
+     "axes_needed": 2,
+     "critic_leftover": -0.0403,
+     "coverage_80": 0.693,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [],
+     "false_growth": [],
+     "seconds": 46.6
+    },
+    {
+     "champion": [
+      "cross1",
+      "act",
+      "inter",
+      "ar1"
+     ],
+     "families": [
+      "action",
+      "coupling",
+      "own memory",
+      "state-dependent response"
+     ],
+     "selection_skill": 0.4414,
+     "exam_skill_seen_people": 0.313,
+     "exam_skill_new_people": 0.3671,
+     "exam_skill_free_form": 0.2054,
+     "axes_needed": 2,
+     "critic_leftover": -0.049,
+     "coverage_80": 0.753,
+     "leaks_found": [],
+     "people": [
+      25,
+      8
+     ],
+     "missed": [
+      "personal slopes"
+     ],
+     "false_growth": [],
+     "seconds": 12.5
+    }
+   ]
+  }
+ }
+}

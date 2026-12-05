@@ -1,0 +1,237 @@
+{
+ "volunteers": 40,
+ "noise_sd_per_reading": {
+  "HeartRate": 2.0,
+  "RespirationRate": 1.0,
+  "OxygenSaturation": 0.01,
+  "SkinTemperature": 0.1,
+  "SystolicArterialPressure": 5.0,
+  "DiastolicArterialPressure": 4.0
+ },
+ "responses": {
+  "rest_HeartRate": {
+   "mean": 79.73,
+   "sd": 9.47,
+   "min": 61.36,
+   "max": 93.57
+  },
+  "easy_hr_rise": {
+   "mean": 19.83,
+   "sd": 4.75,
+   "min": 11.97,
+   "max": 32.2
+  },
+  "hard_hr_rise": {
+   "mean": 62.73,
+   "sd": 18.5,
+   "min": 30.33,
+   "max": 97.49
+  },
+  "easy_hr_half_recovery_s": {
+   "mean": 117.75,
+   "sd": 5.12,
+   "min": 105.0,
+   "max": 130.0
+  },
+  "hard_hr_half_recovery_s": {
+   "mean": 127.62,
+   "sd": 12.14,
+   "min": 110.0,
+   "max": 175.0
+  },
+  "easy_rr_rise": {
+   "mean": 2.99,
+   "sd": 1.43,
+   "min": 1.05,
+   "max": 5.71
+  },
+  "hard_rr_rise": {
+   "mean": 6.81,
+   "sd": 3.23,
+   "min": 2.34,
+   "max": 12.96
+  },
+  "hard_spo2_fall": {
+   "mean": 0.04,
+   "sd": 0.01,
+   "min": 0.03,
+   "max": 0.06
+  },
+  "share_at_heart_rate_ceiling_in_hard_load": 0.2
+ },
+ "A_hidden_body": {
+  "lean_body_mass_kg": {
+   "rest_only": 0.12,
+   "rest_plus_easy_load": 0.539,
+   "rest_plus_both_loads": 0.563,
+   "questionnaire_only": 0.91,
+   "questionnaire_rest_both_loads": 0.797
+  },
+  "body_fat_fraction": {
+   "rest_only": -0.043,
+   "rest_plus_easy_load": 0.023,
+   "rest_plus_both_loads": 0.103,
+   "questionnaire_only": 0.304,
+   "questionnaire_rest_both_loads": 0.123
+  },
+  "blood_volume_mL": {
+   "rest_only": 0.115,
+   "rest_plus_easy_load": 0.636,
+   "rest_plus_both_loads": 0.596,
+   "questionnaire_only": 1.0,
+   "questionnaire_rest_both_loads": 1.0
+  },
+  "basal_metabolic_rate": {
+   "rest_only": 0.183,
+   "rest_plus_easy_load": 0.878,
+   "rest_plus_both_loads": 0.889,
+   "questionnaire_only": 0.989,
+   "questionnaire_rest_both_loads": 0.981
+  },
+  "total_lung_capacity_L": {
+   "rest_only": -0.057,
+   "rest_plus_easy_load": 0.72,
+   "rest_plus_both_loads": 0.862,
+   "questionnaire_only": 1.0,
+   "questionnaire_rest_both_loads": 1.0
+  },
+  "resting_stroke_volume_mL": {
+   "rest_only": 0.608,
+   "rest_plus_easy_load": 0.858,
+   "rest_plus_both_loads": 0.901,
+   "questionnaire_only": 0.063,
+   "questionnaire_rest_both_loads": 0.913
+  },
+  "resting_cardiac_output": {
+   "rest_only": 0.459,
+   "rest_plus_easy_load": 0.793,
+   "rest_plus_both_loads": 0.856,
+   "questionnaire_only": 0.589,
+   "questionnaire_rest_both_loads": 0.915
+  },
+  "resting_oxygen_use": {
+   "rest_only": 0.179,
+   "rest_plus_easy_load": 0.878,
+   "rest_plus_both_loads": 0.888,
+   "questionnaire_only": 0.982,
+   "questionnaire_rest_both_loads": 0.98
+  },
+  "age_yr": {
+   "rest_only": -0.022,
+   "rest_plus_easy_load": 0.025,
+   "rest_plus_both_loads": 0.024,
+   "questionnaire_only": null,
+   "questionnaire_rest_both_loads": null
+  },
+  "weight_kg": {
+   "rest_only": 0.114,
+   "rest_plus_easy_load": 0.636,
+   "rest_plus_both_loads": 0.596,
+   "questionnaire_only": null,
+   "questionnaire_rest_both_loads": null
+  }
+ },
+ "B_event_forecast": {
+  "hard_hr_rise": {
+   "questionnaire_and_rest": 0.87,
+   "plus_easy_load_response": 0.839,
+   "easy_load_response_alone": 0.732
+  },
+  "hard_hr_drop_1min": {
+   "questionnaire_and_rest": -0.04,
+   "plus_easy_load_response": -0.036,
+   "easy_load_response_alone": 0.016
+  },
+  "hard_hr_half_recovery_s": {
+   "questionnaire_and_rest": 0.351,
+   "plus_easy_load_response": 0.352,
+   "easy_load_response_alone": 0.334
+  },
+  "hard_hr_half_rise_s": {
+   "questionnaire_and_rest": 0.767,
+   "plus_easy_load_response": 0.711,
+   "easy_load_response_alone": 0.386
+  },
+  "hard_rr_rise": {
+   "questionnaire_and_rest": 0.935,
+   "plus_easy_load_response": 0.956,
+   "easy_load_response_alone": 0.859
+  },
+  "hard_spo2_fall": {
+   "questionnaire_and_rest": 0.934,
+   "plus_easy_load_response": 0.919,
+   "easy_load_response_alone": 0.698
+  },
+  "hard_skin_change": {
+   "questionnaire_and_rest": 0.828,
+   "plus_easy_load_response": 0.793,
+   "easy_load_response_alone": 0.692
+  },
+  "hard_sys_change": {
+   "questionnaire_and_rest": 0.284,
+   "plus_easy_load_response": 0.201,
+   "easy_load_response_alone": -0.009
+  },
+  "hard_dia_change": {
+   "questionnaire_and_rest": 0.785,
+   "plus_easy_load_response": 0.749,
+   "easy_load_response_alone": 0.59
+  }
+ },
+ "C_across_systems": {
+  "hard_rr_rise": {
+   "questionnaire_and_rest": 0.935,
+   "plus_heart_response": 0.925
+  },
+  "hard_spo2_fall": {
+   "questionnaire_and_rest": 0.934,
+   "plus_heart_response": 0.908
+  },
+  "hard_skin_change": {
+   "questionnaire_and_rest": 0.828,
+   "plus_heart_response": 0.796
+  },
+  "easy_rr_rise": {
+   "questionnaire_and_rest": 0.916,
+   "plus_heart_response": 0.907
+  },
+  "easy_spo2_fall": {
+   "questionnaire_and_rest": 0.976,
+   "plus_heart_response": 0.972
+  },
+  "hard_hr_rise": {
+   "questionnaire_and_rest": 0.87,
+   "plus_breathing_response": 0.864
+  },
+  "hard_hr_half_recovery_s": {
+   "questionnaire_and_rest": 0.351,
+   "plus_breathing_response": 0.352
+  }
+ },
+ "C_across_systems_no_questionnaire": {
+  "hard_rr_rise": {
+   "rest_only": 0.727,
+   "plus_heart_response": 0.914
+  },
+  "hard_spo2_fall": {
+   "rest_only": -0.033,
+   "plus_heart_response": 0.801
+  },
+  "hard_skin_change": {
+   "rest_only": 0.188,
+   "plus_heart_response": 0.59
+  },
+  "hard_hr_rise": {
+   "rest_only": 0.1,
+   "plus_breathing_response": 0.775
+  }
+ },
+ "D_axes": {
+  "rest_features": 6,
+  "axes_at_rest": 1,
+  "all_features": 24,
+  "axes_with_responses": 4,
+  "axes_questionnaire_plus_rest": 2,
+  "axes_questionnaire_rest_responses": 4
+ }
+}

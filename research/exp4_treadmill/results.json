@@ -1,0 +1,257 @@
+{
+ "counts": {
+  "tests_in_file": 992,
+  "tests_with_easy_window": 942,
+  "people_with_easy_window": 819,
+  "adults_first_test": 709,
+  "standard_protocol_share": 0.918
+ },
+ "describe": {
+  "peak_oxygen_use_ml_kg_min": [
+   46.0,
+   8.8
+  ],
+  "age": [
+   31.2,
+   9.2
+  ],
+  "share_male": 0.14,
+  "hr_end": [
+   135.2,
+   17.2
+  ],
+  "hr_warm": [
+   99.7,
+   17.3
+  ]
+ },
+ "primary": {
+  "skill": {
+   "1 questionnaire": 0.329,
+   "2 questionnaire + warm-up heart rate": 0.366,
+   "3 questionnaire + easy-part heart response": 0.376,
+   "4 easy-part heart response alone": 0.156,
+   "5 model 3 + easy-part breathing response": 0.372,
+   "control: questionnaire + load description": 0.366,
+   "control: model 3 + load description": 0.42
+  },
+  "gain_model3_over_model1": 0.047,
+  "gain_interval": [
+   0.019,
+   0.074
+  ],
+  "gain_model3_over_model2": 0.01,
+  "gain_3_over_2_interval": [
+   -0.006,
+   0.026
+  ],
+  "gain_with_load_description_on_both_sides": 0.054,
+  "gain_with_load_description_interval": [
+   0.027,
+   0.083
+  ],
+  "model4_minus_model1": -0.173,
+  "gain_from_breathing": -0.004,
+  "gain_from_breathing_interval": [
+   -0.009,
+   0.001
+  ]
+ },
+ "sensitivity": {
+  "boosted trees": {
+   "skill_1": 0.319,
+   "skill_3": 0.323,
+   "gain_interval": [
+    -0.033,
+    0.04
+   ]
+  },
+  "standard protocol only": {
+   "people": 651,
+   "skill_1": 0.327,
+   "skill_3": 0.379,
+   "gain_interval": [
+    0.021,
+    0.083
+   ]
+  },
+  "all ages": {
+   "people": 819,
+   "skill_1": 0.364,
+   "skill_3": 0.397,
+   "gain_interval": [
+    0.01,
+    0.053
+   ]
+  }
+ },
+ "between_tests": {
+  "people_with_two_tests": 82,
+  "same_protocol_pairs": 73,
+  "all pairs": {
+   "hr_end": {
+    "n": 82,
+    "icc": 0.783,
+    "interval": [
+     0.68,
+     0.854
+    ]
+   },
+   "hr_rise_per_kmh": {
+    "n": 82,
+    "icc": 0.462,
+    "interval": [
+     0.23,
+     0.647
+    ]
+   },
+   "hr_t_half": {
+    "n": 82,
+    "icc": 0.375,
+    "interval": [
+     0.112,
+     0.572
+    ]
+   },
+   "hr_warm": {
+    "n": 82,
+    "icc": 0.682,
+    "interval": [
+     0.555,
+     0.78
+    ]
+   },
+   "vo2_peak": {
+    "n": 82,
+    "icc": 0.541,
+    "interval": [
+     0.343,
+     0.687
+    ]
+   },
+   "ve_end": {
+    "n": 82,
+    "icc": 0.662,
+    "interval": [
+     0.503,
+     0.791
+    ]
+   },
+   "hr_end_minus_hr_warm": {
+    "difference": 0.101,
+    "interval": [
+     0.018,
+     0.2
+    ]
+   },
+   "change": {
+    "n": 82,
+    "corr_change_hr_end_with_change_peak_oxygen": 0.1,
+    "interval": [
+     -0.127,
+     0.325
+    ],
+    "corr_change_hr_warm_with_change_peak_oxygen": -0.114,
+    "interval_warm": [
+     -0.335,
+     0.107
+    ],
+    "sd_change_peak_oxygen": 8.35,
+    "sd_change_hr_end": 10.39,
+    "sd_change_weight_kg": 2.63
+   }
+  },
+  "same protocol": {
+   "hr_end": {
+    "n": 73,
+    "icc": 0.786,
+    "interval": [
+     0.652,
+     0.868
+    ]
+   },
+   "hr_rise_per_kmh": {
+    "n": 73,
+    "icc": 0.532,
+    "interval": [
+     0.282,
+     0.704
+    ]
+   },
+   "hr_t_half": {
+    "n": 73,
+    "icc": 0.349,
+    "interval": [
+     0.091,
+     0.554
+    ]
+   },
+   "hr_warm": {
+    "n": 73,
+    "icc": 0.708,
+    "interval": [
+     0.559,
+     0.816
+    ]
+   },
+   "vo2_peak": {
+    "n": 73,
+    "icc": 0.514,
+    "interval": [
+     0.295,
+     0.68
+    ]
+   },
+   "ve_end": {
+    "n": 73,
+    "icc": 0.788,
+    "interval": [
+     0.646,
+     0.864
+    ]
+   },
+   "hr_end_minus_hr_warm": {
+    "difference": 0.078,
+    "interval": [
+     -0.004,
+     0.187
+    ]
+   },
+   "change": {
+    "n": 73,
+    "corr_change_hr_end_with_change_peak_oxygen": 0.089,
+    "interval": [
+     -0.145,
+     0.323
+    ],
+    "corr_change_hr_warm_with_change_peak_oxygen": -0.102,
+    "interval_warm": [
+     -0.345,
+     0.155
+    ],
+    "sd_change_peak_oxygen": 8.56,
+    "sd_change_hr_end": 9.87,
+    "sd_change_weight_kg": 2.41
+   }
+  }
+ },
+ "across_systems": {
+  "target": "ventilation at the end of the easy part",
+  "skill": {
+   "questionnaire": 0.214,
+   "questionnaire + heart": 0.405,
+   "questionnaire + load": 0.361,
+   "questionnaire + load + heart": 0.472
+  },
+  "gain_beyond_questionnaire": 0.191,
+  "interval": [
+   0.137,
+   0.238
+  ],
+  "gain_beyond_questionnaire_and_load": 0.111,
+  "interval_with_load": [
+   0.07,
+   0.15
+  ]
+ }
+}

@@ -1,0 +1,779 @@
+{
+ "n_people": 8192,
+ "collapse_map": [
+  {
+   "lab": "HDL cholesterol",
+   "code": "LBDHDD",
+   "n": 7799,
+   "demographics": 0.097,
+   "plus_exam": 0.242,
+   "plus_motion_only": 0.134,
+   "plus_exam_and_motion": 0.249,
+   "motion_gain": 0.007,
+   "motion_gain_no_exam": 0.037
+  },
+  {
+   "lab": "Albumin",
+   "code": "LBXSAL",
+   "n": 7772,
+   "demographics": 0.182,
+   "plus_exam": 0.248,
+   "plus_motion_only": 0.212,
+   "plus_exam_and_motion": 0.266,
+   "motion_gain": 0.018,
+   "motion_gain_no_exam": 0.03
+  },
+  {
+   "lab": "Creatine kinase",
+   "code": "LBXSCK",
+   "n": 7763,
+   "demographics": 0.265,
+   "plus_exam": 0.281,
+   "plus_motion_only": 0.294,
+   "plus_exam_and_motion": 0.313,
+   "motion_gain": 0.033,
+   "motion_gain_no_exam": 0.029
+  },
+  {
+   "lab": "HbA1c",
+   "code": "LBXGH",
+   "n": 7922,
+   "demographics": 0.113,
+   "plus_exam": 0.201,
+   "plus_motion_only": 0.141,
+   "plus_exam_and_motion": 0.199,
+   "motion_gain": -0.002,
+   "motion_gain_no_exam": 0.028
+  },
+  {
+   "lab": "Fasting triglycerides",
+   "code": "LBXTR",
+   "n": 3819,
+   "demographics": 0.064,
+   "plus_exam": 0.184,
+   "plus_motion_only": 0.091,
+   "plus_exam_and_motion": 0.181,
+   "motion_gain": -0.004,
+   "motion_gain_no_exam": 0.027
+  },
+  {
+   "lab": "White cells",
+   "code": "LBXWBCSI",
+   "n": 7934,
+   "demographics": 0.024,
+   "plus_exam": 0.118,
+   "plus_motion_only": 0.049,
+   "plus_exam_and_motion": 0.12,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": 0.026
+  },
+  {
+   "lab": "Red cell width (RDW)",
+   "code": "LBXRDW",
+   "n": 7934,
+   "demographics": 0.076,
+   "plus_exam": 0.105,
+   "plus_motion_only": 0.1,
+   "plus_exam_and_motion": 0.112,
+   "motion_gain": 0.007,
+   "motion_gain_no_exam": 0.025
+  },
+  {
+   "lab": "Vitamin D",
+   "code": "LBXVIDMS",
+   "n": 7855,
+   "demographics": 0.189,
+   "plus_exam": 0.213,
+   "plus_motion_only": 0.214,
+   "plus_exam_and_motion": 0.232,
+   "motion_gain": 0.019,
+   "motion_gain_no_exam": 0.025
+  },
+  {
+   "lab": "Urine albumin",
+   "code": "URXUMA",
+   "n": 8074,
+   "demographics": 0.058,
+   "plus_exam": 0.133,
+   "plus_motion_only": 0.083,
+   "plus_exam_and_motion": 0.137,
+   "motion_gain": 0.004,
+   "motion_gain_no_exam": 0.025
+  },
+  {
+   "lab": "Fasting glucose",
+   "code": "LBXGLU",
+   "n": 3859,
+   "demographics": 0.066,
+   "plus_exam": 0.139,
+   "plus_motion_only": 0.085,
+   "plus_exam_and_motion": 0.151,
+   "motion_gain": 0.012,
+   "motion_gain_no_exam": 0.019
+  },
+  {
+   "lab": "Glucose (panel)",
+   "code": "LBXSGL",
+   "n": 7772,
+   "demographics": 0.073,
+   "plus_exam": 0.144,
+   "plus_motion_only": 0.09,
+   "plus_exam_and_motion": 0.154,
+   "motion_gain": 0.011,
+   "motion_gain_no_exam": 0.016
+  },
+  {
+   "lab": "Creatinine",
+   "code": "LBXSCR",
+   "n": 7772,
+   "demographics": 0.305,
+   "plus_exam": 0.315,
+   "plus_motion_only": 0.319,
+   "plus_exam_and_motion": 0.331,
+   "motion_gain": 0.016,
+   "motion_gain_no_exam": 0.014
+  },
+  {
+   "lab": "GGT",
+   "code": "LBXSGTSI",
+   "n": 7770,
+   "demographics": 0.076,
+   "plus_exam": 0.137,
+   "plus_motion_only": 0.087,
+   "plus_exam_and_motion": 0.136,
+   "motion_gain": -0.001,
+   "motion_gain_no_exam": 0.012
+  },
+  {
+   "lab": "Alkaline phosphatase",
+   "code": "LBXSAPSI",
+   "n": 7770,
+   "demographics": 0.057,
+   "plus_exam": 0.08,
+   "plus_motion_only": 0.069,
+   "plus_exam_and_motion": 0.092,
+   "motion_gain": 0.012,
+   "motion_gain_no_exam": 0.012
+  },
+  {
+   "lab": "Globulin",
+   "code": "LBXSGB",
+   "n": 7759,
+   "demographics": 0.142,
+   "plus_exam": 0.179,
+   "plus_motion_only": 0.153,
+   "plus_exam_and_motion": 0.179,
+   "motion_gain": 0.0,
+   "motion_gain_no_exam": 0.01
+  },
+  {
+   "lab": "Uric acid",
+   "code": "LBXSUA",
+   "n": 7769,
+   "demographics": 0.18,
+   "plus_exam": 0.275,
+   "plus_motion_only": 0.188,
+   "plus_exam_and_motion": 0.269,
+   "motion_gain": -0.006,
+   "motion_gain_no_exam": 0.008
+  },
+  {
+   "lab": "Fasting insulin",
+   "code": "LBXIN",
+   "n": 1839,
+   "demographics": -0.022,
+   "plus_exam": 0.324,
+   "plus_motion_only": -0.015,
+   "plus_exam_and_motion": 0.343,
+   "motion_gain": 0.019,
+   "motion_gain_no_exam": 0.007
+  },
+  {
+   "lab": "Triglycerides (panel)",
+   "code": "LBXSTR",
+   "n": 7765,
+   "demographics": 0.087,
+   "plus_exam": 0.217,
+   "plus_motion_only": 0.092,
+   "plus_exam_and_motion": 0.212,
+   "motion_gain": -0.005,
+   "motion_gain_no_exam": 0.005
+  },
+  {
+   "lab": "Red cells",
+   "code": "LBXRBCSI",
+   "n": 7934,
+   "demographics": 0.272,
+   "plus_exam": 0.311,
+   "plus_motion_only": 0.277,
+   "plus_exam_and_motion": 0.313,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": 0.005
+  },
+  {
+   "lab": "Bilirubin",
+   "code": "LBXSTB",
+   "n": 7764,
+   "demographics": 0.053,
+   "plus_exam": 0.078,
+   "plus_motion_only": 0.056,
+   "plus_exam_and_motion": 0.08,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": 0.003
+  },
+  {
+   "lab": "Testosterone",
+   "code": "LBXTST",
+   "n": 7719,
+   "demographics": 0.714,
+   "plus_exam": 0.764,
+   "plus_motion_only": 0.716,
+   "plus_exam_and_motion": 0.763,
+   "motion_gain": -0.001,
+   "motion_gain_no_exam": 0.002
+  },
+  {
+   "lab": "Urine creatinine",
+   "code": "URXUCR",
+   "n": 8074,
+   "demographics": 0.136,
+   "plus_exam": 0.162,
+   "plus_motion_only": 0.136,
+   "plus_exam_and_motion": 0.162,
+   "motion_gain": 0.0,
+   "motion_gain_no_exam": -0.0
+  },
+  {
+   "lab": "Eosinophil %",
+   "code": "LBXEOPCT",
+   "n": 7919,
+   "demographics": 0.002,
+   "plus_exam": 0.007,
+   "plus_motion_only": 0.001,
+   "plus_exam_and_motion": 0.006,
+   "motion_gain": -0.002,
+   "motion_gain_no_exam": -0.001
+  },
+  {
+   "lab": "Calcium",
+   "code": "LBXSCA",
+   "n": 7746,
+   "demographics": 0.04,
+   "plus_exam": 0.046,
+   "plus_motion_only": 0.037,
+   "plus_exam_and_motion": 0.057,
+   "motion_gain": 0.011,
+   "motion_gain_no_exam": -0.003
+  },
+  {
+   "lab": "Osmolality",
+   "code": "LBXSOSSI",
+   "n": 7771,
+   "demographics": 0.121,
+   "plus_exam": 0.113,
+   "plus_motion_only": 0.119,
+   "plus_exam_and_motion": 0.123,
+   "motion_gain": 0.011,
+   "motion_gain_no_exam": -0.003
+  },
+  {
+   "lab": "Urea nitrogen",
+   "code": "LBXSBU",
+   "n": 7771,
+   "demographics": 0.199,
+   "plus_exam": 0.211,
+   "plus_motion_only": 0.196,
+   "plus_exam_and_motion": 0.21,
+   "motion_gain": -0.001,
+   "motion_gain_no_exam": -0.003
+  },
+  {
+   "lab": "Lymphocyte %",
+   "code": "LBXLYPCT",
+   "n": 7919,
+   "demographics": 0.096,
+   "plus_exam": 0.109,
+   "plus_motion_only": 0.093,
+   "plus_exam_and_motion": 0.111,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": -0.003
+  },
+  {
+   "lab": "Haematocrit",
+   "code": "LBXHCT",
+   "n": 7934,
+   "demographics": 0.346,
+   "plus_exam": 0.359,
+   "plus_motion_only": 0.342,
+   "plus_exam_and_motion": 0.361,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": -0.004
+  },
+  {
+   "lab": "Haemoglobin",
+   "code": "LBXHGB",
+   "n": 7934,
+   "demographics": 0.381,
+   "plus_exam": 0.4,
+   "plus_motion_only": 0.377,
+   "plus_exam_and_motion": 0.4,
+   "motion_gain": -0.0,
+   "motion_gain_no_exam": -0.005
+  },
+  {
+   "lab": "Platelets",
+   "code": "LBXPLTSI",
+   "n": 7933,
+   "demographics": 0.083,
+   "plus_exam": 0.112,
+   "plus_motion_only": 0.078,
+   "plus_exam_and_motion": 0.107,
+   "motion_gain": -0.005,
+   "motion_gain_no_exam": -0.005
+  },
+  {
+   "lab": "MCH",
+   "code": "LBXMCHSI",
+   "n": 7934,
+   "demographics": 0.093,
+   "plus_exam": 0.118,
+   "plus_motion_only": 0.087,
+   "plus_exam_and_motion": 0.106,
+   "motion_gain": -0.012,
+   "motion_gain_no_exam": -0.006
+  },
+  {
+   "lab": "Chloride",
+   "code": "LBXSCLSI",
+   "n": 7771,
+   "demographics": 0.017,
+   "plus_exam": 0.025,
+   "plus_motion_only": 0.01,
+   "plus_exam_and_motion": 0.021,
+   "motion_gain": -0.004,
+   "motion_gain_no_exam": -0.007
+  },
+  {
+   "lab": "Monocyte %",
+   "code": "LBXMOPCT",
+   "n": 7919,
+   "demographics": 0.064,
+   "plus_exam": 0.066,
+   "plus_motion_only": 0.058,
+   "plus_exam_and_motion": 0.071,
+   "motion_gain": 0.006,
+   "motion_gain_no_exam": -0.007
+  },
+  {
+   "lab": "Red cell size (MCV)",
+   "code": "LBXMCVSI",
+   "n": 7934,
+   "demographics": 0.067,
+   "plus_exam": 0.097,
+   "plus_motion_only": 0.059,
+   "plus_exam_and_motion": 0.086,
+   "motion_gain": -0.011,
+   "motion_gain_no_exam": -0.008
+  },
+  {
+   "lab": "Platelet size",
+   "code": "LBXMPSI",
+   "n": 7933,
+   "demographics": 0.007,
+   "plus_exam": 0.003,
+   "plus_motion_only": -0.001,
+   "plus_exam_and_motion": 0.005,
+   "motion_gain": 0.002,
+   "motion_gain_no_exam": -0.009
+  },
+  {
+   "lab": "Basophil %",
+   "code": "LBXBAPCT",
+   "n": 7919,
+   "demographics": -0.008,
+   "plus_exam": -0.025,
+   "plus_motion_only": -0.017,
+   "plus_exam_and_motion": -0.02,
+   "motion_gain": 0.005,
+   "motion_gain_no_exam": -0.009
+  },
+  {
+   "lab": "Total cholesterol",
+   "code": "LBXTC",
+   "n": 7799,
+   "demographics": 0.082,
+   "plus_exam": 0.112,
+   "plus_motion_only": 0.073,
+   "plus_exam_and_motion": 0.109,
+   "motion_gain": -0.003,
+   "motion_gain_no_exam": -0.009
+  },
+  {
+   "lab": "Iron",
+   "code": "LBXSIR",
+   "n": 7750,
+   "demographics": 0.058,
+   "plus_exam": 0.08,
+   "plus_motion_only": 0.049,
+   "plus_exam_and_motion": 0.079,
+   "motion_gain": -0.002,
+   "motion_gain_no_exam": -0.009
+  },
+  {
+   "lab": "LDH",
+   "code": "LBXSLDSI",
+   "n": 7766,
+   "demographics": 0.08,
+   "plus_exam": 0.093,
+   "plus_motion_only": 0.071,
+   "plus_exam_and_motion": 0.096,
+   "motion_gain": 0.003,
+   "motion_gain_no_exam": -0.009
+  },
+  {
+   "lab": "MCHC",
+   "code": "LBXMC",
+   "n": 7934,
+   "demographics": 0.111,
+   "plus_exam": 0.122,
+   "plus_motion_only": 0.101,
+   "plus_exam_and_motion": 0.115,
+   "motion_gain": -0.007,
+   "motion_gain_no_exam": -0.01
+  },
+  {
+   "lab": "Neutrophil %",
+   "code": "LBXNEPCT",
+   "n": 7919,
+   "demographics": 0.06,
+   "plus_exam": 0.072,
+   "plus_motion_only": 0.05,
+   "plus_exam_and_motion": 0.077,
+   "motion_gain": 0.006,
+   "motion_gain_no_exam": -0.01
+  },
+  {
+   "lab": "Sodium",
+   "code": "LBXSNASI",
+   "n": 7771,
+   "demographics": 0.015,
+   "plus_exam": 0.001,
+   "plus_motion_only": 0.005,
+   "plus_exam_and_motion": 0.006,
+   "motion_gain": 0.005,
+   "motion_gain_no_exam": -0.01
+  },
+  {
+   "lab": "AST",
+   "code": "LBXSASSI",
+   "n": 7766,
+   "demographics": 0.044,
+   "plus_exam": 0.056,
+   "plus_motion_only": 0.033,
+   "plus_exam_and_motion": 0.052,
+   "motion_gain": -0.004,
+   "motion_gain_no_exam": -0.011
+  },
+  {
+   "lab": "Bicarbonate",
+   "code": "LBXSC3SI",
+   "n": 7771,
+   "demographics": 0.058,
+   "plus_exam": 0.073,
+   "plus_motion_only": 0.048,
+   "plus_exam_and_motion": 0.069,
+   "motion_gain": -0.004,
+   "motion_gain_no_exam": -0.011
+  },
+  {
+   "lab": "Cholesterol (panel)",
+   "code": "LBXSCH",
+   "n": 7769,
+   "demographics": 0.082,
+   "plus_exam": 0.11,
+   "plus_motion_only": 0.07,
+   "plus_exam_and_motion": 0.098,
+   "motion_gain": -0.012,
+   "motion_gain_no_exam": -0.012
+  },
+  {
+   "lab": "Total protein",
+   "code": "LBXSTP",
+   "n": 7759,
+   "demographics": 0.106,
+   "plus_exam": 0.106,
+   "plus_motion_only": 0.093,
+   "plus_exam_and_motion": 0.106,
+   "motion_gain": -0.0,
+   "motion_gain_no_exam": -0.013
+  },
+  {
+   "lab": "ALT",
+   "code": "LBXSATSI",
+   "n": 7767,
+   "demographics": 0.134,
+   "plus_exam": 0.194,
+   "plus_motion_only": 0.119,
+   "plus_exam_and_motion": 0.185,
+   "motion_gain": -0.009,
+   "motion_gain_no_exam": -0.014
+  },
+  {
+   "lab": "Estradiol",
+   "code": "LBXEST",
+   "n": 3843,
+   "demographics": 0.488,
+   "plus_exam": 0.501,
+   "plus_motion_only": 0.473,
+   "plus_exam_and_motion": 0.494,
+   "motion_gain": -0.007,
+   "motion_gain_no_exam": -0.015
+  },
+  {
+   "lab": "Potassium",
+   "code": "LBXSKSI",
+   "n": 7769,
+   "demographics": 0.056,
+   "plus_exam": 0.051,
+   "plus_motion_only": 0.041,
+   "plus_exam_and_motion": 0.048,
+   "motion_gain": -0.003,
+   "motion_gain_no_exam": -0.015
+  },
+  {
+   "lab": "Phosphorus",
+   "code": "LBXSPH",
+   "n": 7771,
+   "demographics": 0.032,
+   "plus_exam": 0.037,
+   "plus_motion_only": 0.015,
+   "plus_exam_and_motion": 0.037,
+   "motion_gain": -0.001,
+   "motion_gain_no_exam": -0.016
+  },
+  {
+   "lab": "LDL cholesterol",
+   "code": "LBDLDL",
+   "n": 3746,
+   "demographics": 0.058,
+   "plus_exam": 0.052,
+   "plus_motion_only": 0.033,
+   "plus_exam_and_motion": 0.046,
+   "motion_gain": -0.006,
+   "motion_gain_no_exam": -0.025
+  },
+  {
+   "lab": "Vitamin B12",
+   "code": "LBDB12",
+   "n": 3960,
+   "demographics": 0.007,
+   "plus_exam": 0.001,
+   "plus_motion_only": -0.022,
+   "plus_exam_and_motion": -0.018,
+   "motion_gain": -0.019,
+   "motion_gain_no_exam": -0.029
+  },
+  {
+   "lab": "SHBG",
+   "code": "LBXSHBG",
+   "n": 3464,
+   "demographics": 0.169,
+   "plus_exam": 0.245,
+   "plus_motion_only": 0.137,
+   "plus_exam_and_motion": 0.237,
+   "motion_gain": -0.008,
+   "motion_gain_no_exam": -0.032
+  }
+ ],
+ "redundancy": [
+  {
+   "lab": "MCH",
+   "from_other_labs": 0.998
+  },
+  {
+   "lab": "Haematocrit",
+   "from_other_labs": 0.998
+  },
+  {
+   "lab": "Haemoglobin",
+   "from_other_labs": 0.997
+  },
+  {
+   "lab": "Red cell size (MCV)",
+   "from_other_labs": 0.997
+  },
+  {
+   "lab": "Total protein",
+   "from_other_labs": 0.997
+  },
+  {
+   "lab": "Globulin",
+   "from_other_labs": 0.996
+  },
+  {
+   "lab": "Red cells",
+   "from_other_labs": 0.995
+  },
+  {
+   "lab": "Neutrophil %",
+   "from_other_labs": 0.994
+  },
+  {
+   "lab": "Lymphocyte %",
+   "from_other_labs": 0.992
+  },
+  {
+   "lab": "Albumin",
+   "from_other_labs": 0.988
+  },
+  {
+   "lab": "Osmolality",
+   "from_other_labs": 0.988
+  },
+  {
+   "lab": "Sodium",
+   "from_other_labs": 0.984
+  },
+  {
+   "lab": "MCHC",
+   "from_other_labs": 0.98
+  },
+  {
+   "lab": "Total cholesterol",
+   "from_other_labs": 0.969
+  },
+  {
+   "lab": "Cholesterol (panel)",
+   "from_other_labs": 0.968
+  },
+  {
+   "lab": "Urea nitrogen",
+   "from_other_labs": 0.878
+  },
+  {
+   "lab": "Glucose (panel)",
+   "from_other_labs": 0.828
+  },
+  {
+   "lab": "Monocyte %",
+   "from_other_labs": 0.809
+  },
+  {
+   "lab": "Eosinophil %",
+   "from_other_labs": 0.782
+  },
+  {
+   "lab": "Testosterone",
+   "from_other_labs": 0.77
+  },
+  {
+   "lab": "AST",
+   "from_other_labs": 0.742
+  },
+  {
+   "lab": "ALT",
+   "from_other_labs": 0.726
+  },
+  {
+   "lab": "Chloride",
+   "from_other_labs": 0.716
+  },
+  {
+   "lab": "HbA1c",
+   "from_other_labs": 0.694
+  },
+  {
+   "lab": "Creatinine",
+   "from_other_labs": 0.625
+  },
+  {
+   "lab": "Triglycerides (panel)",
+   "from_other_labs": 0.568
+  },
+  {
+   "lab": "Bicarbonate",
+   "from_other_labs": 0.554
+  },
+  {
+   "lab": "HDL cholesterol",
+   "from_other_labs": 0.542
+  },
+  {
+   "lab": "Red cell width (RDW)",
+   "from_other_labs": 0.497
+  },
+  {
+   "lab": "Urine creatinine",
+   "from_other_labs": 0.496
+  },
+  {
+   "lab": "GGT",
+   "from_other_labs": 0.463
+  },
+  {
+   "lab": "Creatine kinase",
+   "from_other_labs": 0.459
+  },
+  {
+   "lab": "Platelets",
+   "from_other_labs": 0.421
+  },
+  {
+   "lab": "Urine albumin",
+   "from_other_labs": 0.416
+  },
+  {
+   "lab": "Uric acid",
+   "from_other_labs": 0.41
+  },
+  {
+   "lab": "White cells",
+   "from_other_labs": 0.41
+  },
+  {
+   "lab": "Calcium",
+   "from_other_labs": 0.377
+  },
+  {
+   "lab": "LDH",
+   "from_other_labs": 0.358
+  },
+  {
+   "lab": "Iron",
+   "from_other_labs": 0.352
+  },
+  {
+   "lab": "Bilirubin",
+   "from_other_labs": 0.282
+  },
+  {
+   "lab": "Platelet size",
+   "from_other_labs": 0.247
+  },
+  {
+   "lab": "Vitamin D",
+   "from_other_labs": 0.22
+  },
+  {
+   "lab": "Alkaline phosphatase",
+   "from_other_labs": 0.215
+  },
+  {
+   "lab": "Potassium",
+   "from_other_labs": 0.184
+  },
+  {
+   "lab": "Phosphorus",
+   "from_other_labs": 0.177
+  },
+  {
+   "lab": "Basophil %",
+   "from_other_labs": 0.06
+  }
+ ],
+ "panel_size": 46,
+ "panel_complete_cases": 7551,
+ "components_for_50pct": 8,
+ "components_for_80pct": 20,
+ "components_for_90pct": 26
+}
