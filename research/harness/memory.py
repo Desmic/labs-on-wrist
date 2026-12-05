@@ -14,6 +14,10 @@ Rules
   - Outcomes are filled in from the run's results file, never by hand. Failures are kept.
   - The memory may lower or raise how much evidence a piece needs in a new world (see priors),
     but it never lets a piece skip the test.
+
+Two kinds of attempt are kept. A "family" attempt predicts whether a piece of the model will be grown
+in a world. A "quantity" attempt predicts a number (a range) that an experiment will measure. A
+proposal is a change suggested by a diagnosis and not yet tried (see improve.py).
 """
 import datetime
 import json
@@ -48,13 +52,50 @@ def predict(mem, root_cause, family, world, rationale, expect_grown, harness="v1
                        "predicted_on": datetime.date.today().isoformat()}})
 
 
+def predict_value(mem, root_cause, quantity, world, rationale, low=None, high=None, harness="experiment"):
+    """Register, before the data is opened, the range a measured quantity is expected to fall in."""
+    entry(mem, root_cause)["attempts"].append({
+        "quantity": quantity, "rationale": rationale,
+        "predicted": {"low": low, "high": high}, "observed": None, "prediction_held": None,
+        "provenance": {"world": world, "harness": harness,
+                       "predicted_on": datetime.date.today().isoformat()}})
+
+
+def record_value(mem, world, quantity, value, interval=None, note=None):
+    """Fill in a measured quantity. Held means the measured value lies inside the predicted range."""
+    done = 0
+    for e in mem["entries"]:
+        for a in e["attempts"]:
+            if a.get("quantity") != quantity or a["provenance"]["world"] != world or a["observed"] is not None:
+                continue
+            lo, hi = a["predicted"]["low"], a["predicted"]["high"]
+            a["observed"] = {"value": value, "interval": interval, "note": note}
+            a["prediction_held"] = None if value is None else bool((lo is None or value >= lo) and (hi is None or value <= hi))
+            a["provenance"]["recorded_on"] = datetime.date.today().isoformat()
+            done += 1
+    return done
+
+
+def propose(mem, root_cause, evidence, change, world, harness="v1"):
+    """A change suggested by a diagnosis. It stays open until an attempt with a prediction is registered."""
+    e = entry(mem, root_cause)
+    for p in e.setdefault("proposals", []):
+        if p["change"] == change and p["world"] == world:
+            p["evidence"] = evidence
+            return p
+    p = {"change": change, "evidence": evidence, "world": world, "harness": harness, "status": "open",
+         "proposed_on": datetime.date.today().isoformat()}
+    e["proposals"].append(p)
+    return p
+
+
 def record(mem, world, results, note=None):
     """Fill in outcomes for a world from a results file written by run_events.py or run_lifesnaps.py."""
     freq = results["family_frequency"]
     runs = results["runs"]
     for e in mem["entries"]:
         for a in e["attempts"]:
-            if a["provenance"]["world"] != world or a["observed"] is not None:
+            if "family" not in a or a["provenance"]["world"] != world or a["observed"] is not None:
                 continue
             fam = a["family"]
             offers = [r["offers"][fam] for r in runs if fam in r.get("offers", {})]
@@ -72,7 +113,7 @@ def priors(mem, exclude_world=None, base=0.90, easier=0.80, harder=0.95):
     seen = {}
     for e in mem["entries"]:
         for a in e["attempts"]:
-            if a["observed"] is None or a["provenance"]["world"] == exclude_world:
+            if "family" not in a or a["observed"] is None or a["provenance"]["world"] == exclude_world:
                 continue
             seen.setdefault(a["family"], []).append(a["observed"]["grown"])
     out = {}
@@ -94,11 +135,18 @@ def report(mem):
             if a["prediction_held"] is not None:
                 judged += 1
                 held += a["prediction_held"]
+            if "quantity" in a:
+                rows.append({"root_cause": e["root_cause"], "quantity": a["quantity"], "world": a["provenance"]["world"],
+                             "predicted_range": [a["predicted"]["low"], a["predicted"]["high"]],
+                             "observed": o["value"] if o else None, "held": a["prediction_held"]})
+                continue
             rows.append({"root_cause": e["root_cause"], "family": a["family"], "world": a["provenance"]["world"],
                          "predicted_grown": a["predicted"]["grown"] if a["predicted"] else None,
                          "grown_in_share_of_runs": o["grown_in_share_of_runs"] if o else None,
                          "held": a["prediction_held"]})
-    return {"attempts": rows, "predictions_judged": judged, "predictions_held": held}
+    open_props = [{"root_cause": e["root_cause"], **p} for e in mem["entries"] for p in e.get("proposals", [])
+                  if p["status"] == "open"]
+    return {"attempts": rows, "predictions_judged": judged, "predictions_held": held, "open_proposals": open_props}
 
 
 if __name__ == "__main__":

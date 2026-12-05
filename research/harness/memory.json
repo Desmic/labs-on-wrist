@@ -703,6 +703,470 @@
      }
     }
    ]
+  },
+  {
+   "root_cause": "A short standard load reveals hidden capacity that rest and a questionnaire do not",
+   "attempts": [
+    {
+     "quantity": "skill of questionnaire only for peak oxygen use",
+     "rationale": "age, sex, height and weight explain part of fitness in athletes",
+     "predicted": {
+      "low": 0.25,
+      "high": 0.45
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "gain in skill from easy-part heart response over questionnaire",
+     "rationale": "Simulation 1 found the easy load carried the hidden quantity; fitter people run the same speed at a lower heart rate",
+     "predicted": {
+      "low": 0.05,
+      "high": 0.2
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "skill of easy-part heart response alone minus questionnaire only",
+     "rationale": "the response without body size should do worse than the questionnaire",
+     "predicted": {
+      "low": null,
+      "high": 0.0
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Strength of response is a stable personal trait when measured between visits",
+   "attempts": [
+    {
+     "quantity": "repeatability of easy-part heart response between a person's tests",
+     "rationale": "CGMacros and LifeSnaps found no personal slopes within weeks; between visits the trait should show",
+     "predicted": {
+      "low": 0.5,
+      "high": null
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "repeatability of easy-part response minus repeatability of warm-up heart rate",
+     "rationale": "a response to a fixed load should be at least as stable as a resting level taken before a maximal test",
+     "predicted": {
+      "low": 0.0,
+      "high": null
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "correlation of change in easy-part response with change in peak oxygen use",
+     "rationale": "getting fitter lowers heart rate at a fixed speed",
+     "predicted": {
+      "low": -0.5,
+      "high": -0.2
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Responses of different body systems to one load are linked within a person",
+   "attempts": [
+    {
+     "quantity": "gain in skill for breathing response from heart response beyond questionnaire",
+     "rationale": "Pulse found no link beyond body size; real people vary in fitness, which moves both",
+     "predicted": {
+      "low": 0.03,
+      "high": null
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "treadmill tests (Malaga)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "correlation of heart rate rise: steady cycling with sprints",
+     "rationale": "two physical loads should share a fitness trait",
+     "predicted": {
+      "low": 0.3,
+      "high": 0.6
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "correlation of heart rate rise: mental stress with steady cycling",
+     "rationale": "mental and physical loads act through different routes",
+     "predicted": {
+      "low": null,
+      "high": 0.3
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "correlation of heart rate rise: mental stress with sprints",
+     "rationale": "mental and physical loads act through different routes",
+     "predicted": {
+      "low": null,
+      "high": 0.3
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "pairs of sessions (of 3) where skin conductance rise correlates between 0.3 and 0.6",
+     "rationale": "sweat response has a strong personal component",
+     "predicted": {
+      "low": 2,
+      "high": 3
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "share of response variance explained by the first shared direction",
+     "rationale": "one or two shared traits, the first moderate",
+     "predicted": {
+      "low": 0.25,
+      "high": 0.4
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "number of shared directions above chance",
+     "rationale": "one or two",
+     "predicted": {
+      "low": 1,
+      "high": 2
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Levels repeat across days more than responses do",
+   "attempts": [
+    {
+     "quantity": "correlation of resting heart rate across sessions (median of pairs)",
+     "rationale": "resting level is the most repeatable wearable quantity (LifeSnaps: 0.66 between people)",
+     "predicted": {
+      "low": 0.6,
+      "high": null
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Skin conductance carries information that heart rate does not",
+   "attempts": [
+    {
+     "quantity": "share of skin conductance rise explained by heart rate rise, same session (median)",
+     "rationale": "different branches of the nervous system",
+     "predicted": {
+      "low": null,
+      "high": 0.2
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Self-report tracks body signals only weakly",
+   "attempts": [
+    {
+     "quantity": "median within-person correlation of self-rated stress with heart rate across phases",
+     "rationale": "Exam 3 found mood barely readable from signals; a strong acute stressor should do better",
+     "predicted": {
+      "low": 0.2,
+      "high": 0.5
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "stress and exercise sessions (E4)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "A public dataset supports a chronological seizure-risk pilot",
+   "attempts": [
+    {
+     "quantity": "go at the stated criteria (1 yes, 0 no)",
+     "rationale": "raw signals are present in most sessions; the clock match is the likely failure; about 60% go",
+     "predicted": {
+      "low": 1,
+      "high": 1
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "My Seizure Gauge (one participant)",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "A person has their own level of response to an identical load",
+   "attempts": [
+    {
+     "quantity": "share of standard-breakfast glucose rise variance between people",
+     "rationale": "CGMacros grew a personal level in 6 of 6 runs; identical meals remove logging error",
+     "predicted": {
+      "low": 0.4,
+      "high": 0.6
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "BIG IDEAs standard breakfasts",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "family": "personal level",
+     "rationale": "grown in 6 of 6 runs on CGMacros",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "BIG IDEAs meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "State before a load changes the response",
+   "attempts": [
+    {
+     "family": "context",
+     "rationale": "grown in 6 of 6 runs on CGMacros",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "BIG IDEAs meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Raw wrist signals before a meal add to its forecast",
+   "attempts": [
+    {
+     "family": "wrist signals",
+     "rationale": "heart rate before the meal added little on CGMacros beyond glucose state",
+     "predicted": {
+      "grown": false
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "BIG IDEAs meals",
+      "harness": "v1",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ]
+  },
+  {
+   "root_cause": "Forecast errors on real meals have heavier tails than a bell curve",
+   "attempts": [
+    {
+     "family": "heavy tails",
+     "rationale": "intervals are honest when the invented noise is bell-shaped and too wide on real meals, so the size of the spread is right and its shape is wrong",
+     "predicted": {
+      "grown": true
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals round 3",
+      "harness": "v1",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "coverage of 80% intervals on the exam with the grown model",
+     "rationale": "a fitted tail weight should bring intervals to their nominal width",
+     "predicted": {
+      "low": 0.78,
+      "high": 0.82
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals round 3",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    },
+    {
+     "quantity": "exam gain in nats over round 2 (0.249)",
+     "rationale": "a better error shape should pay in log score",
+     "predicted": {
+      "low": 0.01,
+      "high": null
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals round 3",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ],
+   "proposals": [
+    {
+     "change": "offer a piece that gives the forecast heavier tails, with the weight of the tails fitted on calibration events",
+     "evidence": {
+      "coverage_80 on CGMacros, rounds 1 and 2": [
+       0.854,
+       0.849
+      ],
+      "coverage_80 on invented worlds with bell-curve noise": [
+       0.802,
+       0.811,
+       0.804
+      ]
+     },
+     "world": "CGMacros meals",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "The fixed rent is above the gain a meaningless piece can show by luck",
+   "attempts": [
+    {
+     "quantity": "95th percentile of placebo-piece gains on CGMacros selection events, in nats",
+     "rationale": "ridge shrinks useless columns, so placebo gains should sit at or below zero",
+     "predicted": {
+      "low": null,
+      "high": 0.002
+     },
+     "observed": null,
+     "prediction_held": null,
+     "provenance": {
+      "world": "CGMacros meals round 3",
+      "harness": "experiment",
+      "predicted_on": "2026-12-05"
+     }
+    }
+   ],
+   "proposals": [
+    {
+     "change": "measure the noise floor in every run from placebo pieces and charge the larger of rent and floor",
+     "evidence": {
+      "rent": 0.002,
+      "measured noise floor": null
+     },
+     "world": "all event worlds",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
   }
  ]
 }
