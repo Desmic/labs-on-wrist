@@ -178,33 +178,43 @@ Datasets that need an application and are worth starting when convenient: AI-REA
 
 ## Round 1 results
 
-5 December 2026. Specs and predictions for this round were committed before any of the data was opened: [`research/specs/EXPERIMENTS_ROUND1.md`](../research/specs/EXPERIMENTS_ROUND1.md). Two experiments and one harness round are done. Two experiments wait on large downloads. Where this section and earlier tables disagree, this section is current.
+5 December 2026. Specs and predictions for this round were committed before any of the data was opened: [`research/specs/EXPERIMENTS_ROUND1.md`](../research/specs/EXPERIMENTS_ROUND1.md). All four experiments and one harness round are done. Where this section and earlier tables disagree, this section is current.
 
 | Work | Verdict | What it changes | Details |
 | --- | --- | --- | --- |
 | Experiment 4: a light load and fitness, 709 adults | A small gain (+0.047 skill, interval 0.019 to 0.074), at the edge of the bar set in advance | Heart rate under a fixed light load enters the picture of the person as a stable level (repeats 0.78). "A load is worth a sensor" stays confirmed in simulation only | [`research/exp4_treadmill`](../research/exp4_treadmill/README.md) |
 | Experiment 5: three kinds of load on the wrist, 36 adults | Could not be answered: the wristband detected beats in about 10% of exercise time | Phase 1 reads the response in a still recovery after the load, with a chest strap as reference | [`research/exp5_loads`](../research/exp5_loads/README.md) |
-| Harness round 3: error shape and noise floor | Heavy-tails hypothesis refuted (grown in 1 of 6 runs); noise floor rule adopted | Person-level pieces pay a measured floor more than ten times the rent. Intervals are too wide because responses become less variable later in the study | [`research/harness`](../research/harness/README.md) |
-| Experiment 6: seizure data audit | Waiting on a 3.3 GB download | | |
-| Experiment 7: second meal world | Waiting on a 4.7 GB download | | |
+| Experiment 6: seizure data audit, 8 participants listed, 1 read in full | Counts pass (185 covered days, 17 eligible lead seizures); the seizure-time clock is not documented in the release, so not a go yet | Seizure risk is a realistic first clinical forecast on public data once one question about the clock is answered | [`research/exp6_seizure_audit`](../research/exp6_seizure_audit/README.md) |
+| Experiment 7: second meal world, 15 adults | For an identical breakfast the person is 0.62 of the variance in glucose rise (interval 0.10 to 0.83); for free meals 0.05 | The clearest support so far for the working hypothesis. State before the meal and the meal are confirmed on a second dataset | [`research/exp7_meals2`](../research/exp7_meals2/README.md) |
+| Harness round 3: error shape and noise floor | Heavy-tails hypothesis refuted on the first meal dataset (grown in 1 of 6 runs); noise floor rule adopted | Person-level pieces pay a measured floor more than ten times the rent. Intervals there are too wide because responses become less variable later in the study | [`research/harness`](../research/harness/README.md) |
 
-**Predictions.** Twenty were judged this round and nine held. The record before this round was 11 of 14. All are in [`research/harness/memory.json`](../research/harness/memory.json).
+**Predictions.** Twenty-four were judged this round and ten held. The record before this round was 11 of 14. All are in [`research/harness/memory.json`](../research/harness/memory.json).
 
 **Standings after this round.**
 
 | Part of the picture | Standing | Evidence |
 | --- | --- | --- |
+| State before a meal, and the meal itself, in the meal model | Confirmed | Grown on both meal datasets |
+| A person's own response to an identical load | Confirmed on one dataset | Standard breakfast: 0.62 of the variance in glucose rise lies between people (interval 0.10 to 0.83), against 0.05 for free meals |
 | Heart rate under a fixed light load, as a personal level | Confirmed on one dataset | Repeats 0.78 between a person's tests |
 | Links between body systems under one load | Confirmed on one dataset | The heart's response adds 0.19 skill for the breathing response beyond the questionnaire; absent in Pulse |
-| Personal strength of response (slope, timing) | Not supported | Repeats 0.46 and 0.38 between tests, against 0.78 for the level; no personal slopes in three earlier datasets |
+| Personal level in the meal model | Confirmed on one dataset | 6 of 6 runs on the first meal dataset, 3 of 6 on the second |
+| Questionnaire traits in the meal model | Confirmed on one dataset | Clear the person-level noise floor in 5 of 6 runs on the first dataset; 2 of 6 on the second, which has two traits |
 | A short load reveals hidden capacity | On probation | Strong in simulation; +0.047 skill for fitness in real people |
-| Questionnaire traits in the meal model | Confirmed on one dataset | Clear the person-level noise floor in 5 of 6 runs |
-| Heavy-tailed errors | Not supported | Grown in 1 of 6 runs; intervals too wide at every level |
+| Heavy-tailed errors | On probation | 1 of 6 runs on the first meal dataset, 4 of 6 on the second, where the piece is grown wrongly in one invented run in nine |
+| Personal strength of response (slope, timing) | Not supported | Repeats 0.46 and 0.38 between tests, against 0.78 for the level; no personal slopes in three earlier datasets |
 | Traits shared across kinds of load | Untested | The one dataset that could test it has no usable heart signal during exercise |
 
-**The harness now improves by a fixed loop** (`research/harness/improve.py`): diagnose, propose, predict, check on invented worlds, run, record. It follows "Regularized Recursive Self-Improvement" (arXiv 2609.24972) for how a change is accepted and "Self-Improvement Memory Enables Continual Recursive Self-Improvement" (arXiv 2611.18856) for what is remembered. Open proposals after round 3: let the spread follow time in study; require a gain on two halves of the selection events; test carry-over again on a second meal dataset.
+**The harness now improves by a fixed loop** (`research/harness/improve.py`): diagnose, propose, predict, check on invented worlds, run, record. It follows "Regularized Recursive Self-Improvement" (arXiv 2609.24972) for how a change is accepted and "Self-Improvement Memory Enables Continual Recursive Self-Improvement" (arXiv 2611.18856) for what is remembered. Open proposals after round 3: let the spread follow time in study; require a gain on two halves of the selection events; test carry-over again (it was grown in 0 of 6 runs on the second meal dataset).
 
-**Next.** Decide where the two large datasets go; harness round 4 on the two open proposals; find a dataset with a chest ECG during exercise (candidates to check: PPG-DaLiA, WESAD); Pulse with about twenty loads per volunteer; add a fixed still recovery to the Phase 1 daily load.
+**Next.**
+
+1. Settle the seizure clock: the release points to a describing article (Epilepsia, DOI 10.1111/epi.18466). If it documents the seizure files and the clock alignment, the audit becomes a go; otherwise ask the dataset's authors.
+2. Decide the first clinical forecast. If it is seizure risk, write the pilot spec: chronological, per person, sensor by sensor, predictions first.
+3. Harness round 4 on the two open proposals.
+4. Find a dataset with a chest ECG during exercise (candidates to check: PPG-DaLiA, WESAD).
+5. Pulse with about twenty loads per volunteer.
+6. Phase 1 protocol: keep each daily load identical from day to day and end it with a fixed still recovery.
 
 ## Decision log
 

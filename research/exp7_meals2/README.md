@@ -57,7 +57,7 @@ Event harness, six runs, 15 people and 500 meals.
 - Participant 15's food log is dated two weeks before their glucose record, with no overlap. Excluded, not shifted.
 - Of 45 standard breakfasts, 11 were dropped because another food-log line with 15 g of carbohydrate or more started within two hours, and 4 for missing glucose readings.
 - One food log has no header row and fewer columns; one heart-rate file uses a different timestamp format.
-- Clock check: by the wristband's clock, mean heart rate is lowest between 03:00 and 05:00 in all 16 people, so wristband and glucose sensor share local time.
+- Clock check: by the wristband's clock, mean heart rate is lowest between 03:00 and 05:00 in 14 of 16 people, so for them wristband and glucose sensor share local time. In the other two it is lowest at 07:00 and 08:00. One of them is participant 15, already excluded. For the other the wristband clock may be a few hours off; this is unknown and affects only the heart-rate inputs of one person.
 
 ## Limits
 
