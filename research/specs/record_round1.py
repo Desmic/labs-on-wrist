@@ -55,6 +55,32 @@ if os.path.exists(p3):
     rec(W, "exam gain in nats over round 2 (0.249)", round(r["mean"]["exam_nats"] - 0.249, 4))
     rec(W, "95th percentile of placebo-piece gains on CGMacros selection events, in nats", r["mean"]["placebo_gain_95"], None,
         "largest single placebo gain %.5f" % r["mean"]["placebo_gain_max"])
+p6 = os.path.join(HERE, "..", "exp6_seizure_audit", "results_1869.json")
+if os.path.exists(p6):
+    r = R("exp6_seizure_audit", "results_1869.json")
+    c = r["criteria"]
+    go = int(c["at_least_60_covered_days"] and c["at_least_10_eligible_lead_seizures"] and c["clock_match_documented_in_release"])
+    rec("My Seizure Gauge (one participant)", "go at the stated criteria (1 yes, 0 no)", go, None,
+        "counts pass (%d covered days, %d eligible lead seizures); the seizure-time file is bare numbers and its clock is not documented in the release"
+        % (r["at_70_percent"]["covered_days"], r["at_70_percent"]["eligible_lead_seizures"]))
+
+p7 = os.path.join(HERE, "..", "exp7_meals2", "results.json")
+p7h = os.path.join(HERE, "..", "harness", "results_events_bigideas.json")
+if os.path.exists(p7) and os.path.exists(p7h):
+    r, h = R("exp7_meals2", "results.json"), R("harness", "results_events_bigideas.json")
+    rec("BIG IDEAs standard breakfasts", "share of standard-breakfast glucose rise variance between people",
+        r["primary"]["between_person_share"], r["primary"]["interval"],
+        "%d people, %d breakfasts; for all meals the share is %.2f" % (r["primary"]["people"], r["primary"]["meals"],
+                                                                      r["secondary"]["all meals, rise"]["between_person_share"]))
+    for e in mem["entries"]:
+        for a in e["attempts"]:
+            if a.get("family") == "wrist signals" and a["provenance"]["world"] == "BIG IDEAs meals" and a["observed"] is None:
+                nw = R("harness", "results_events_bigideas_no_wrist.json")["mean_exam_skill_per_channel"]
+                w = h["mean_exam_skill_per_channel"]
+                a["observed"] = {"exam skill with heart rate before the meal": {k: w[k] for k in nw}, "without": nw,
+                                 "note": "the two sets of runs grew different models, so the comparison cannot isolate the wristband input"}
+                a["prediction_held"] = None
+    M.record(mem, "BIG IDEAs meals", h)
 M.save(mem)
 rep = M.report(mem)
 print(rep["predictions_held"], "of", rep["predictions_judged"], "predictions held")

@@ -123,7 +123,7 @@ def priors(mem, exclude_world=None, base=0.90, easier=0.80, harder=0.95):
     seen = {}
     for e in mem["entries"]:
         for a in e["attempts"]:
-            if "family" not in a or a["observed"] is None or a["provenance"]["world"] == exclude_world:
+            if "family" not in a or a["observed"] is None or "grown" not in a["observed"] or a["provenance"]["world"] == exclude_world:
                 continue
             seen.setdefault(a["family"], []).append(a["observed"]["grown"])
     out = {}
@@ -152,7 +152,7 @@ def report(mem):
                 continue
             rows.append({"root_cause": e["root_cause"], "family": a["family"], "world": a["provenance"]["world"],
                          "predicted_grown": a["predicted"]["grown"] if a["predicted"] else None,
-                         "grown_in_share_of_runs": o["grown_in_share_of_runs"] if o else None,
+                         "grown_in_share_of_runs": o.get("grown_in_share_of_runs") if o else None,
                          "held": a["prediction_held"]})
     open_props = [{"root_cause": e["root_cause"], **p} for e in mem["entries"] for p in e.get("proposals", [])
                   if p["status"] == "open"]

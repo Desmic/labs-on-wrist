@@ -1,0 +1,114 @@
+{
+ "counts": {
+  "people": 15,
+  "usable_meals": 500,
+  "usable_standard_breakfasts": 30,
+  "people_with_two_or_more_standard_breakfasts": 9,
+  "standard_breakfasts_per_person_median": 3.0,
+  "meals_with_heart_rate_before": 409
+ },
+ "standard_breakfast": {
+  "carbs_median": 56.5,
+  "carbs_quartiles": [
+   56.5,
+   56.5
+  ],
+  "rise_mean_sd": [
+   26.1,
+   20.0
+  ],
+  "peak_mean_sd": [
+   58.1,
+   26.6
+  ]
+ },
+ "primary": {
+  "between_person_share": 0.621,
+  "interval": [
+   0.096,
+   0.833
+  ],
+  "people": 9,
+  "meals": 29
+ },
+ "secondary": {
+  "standard breakfast, peak": {
+   "between_person_share": 0.547,
+   "interval": [
+    0.0,
+    0.796
+   ],
+   "people": 9,
+   "meals": 29
+  },
+  "standard breakfast, baseline before the meal": {
+   "between_person_share": 0.527,
+   "interval": [
+    0.1,
+    0.792
+   ],
+   "people": 9,
+   "meals": 29
+  },
+  "all breakfasts, rise": {
+   "between_person_share": 0.134,
+   "interval": [
+    0.004,
+    0.306
+   ],
+   "people": 15,
+   "meals": 139
+  },
+  "all meals, rise": {
+   "between_person_share": 0.048,
+   "interval": [
+    0.0,
+    0.108
+   ],
+   "people": 15,
+   "meals": 500
+  }
+ },
+ "what_goes_with_a_persons_mean_rise": {
+  "people": 9,
+  "corr_with_mean_baseline": 0.117,
+  "corr_with_hba1c": 0.017
+ },
+ "within_person_across_days": {
+  "meals": 25,
+  "corr_rise_with_baseline": -0.294,
+  "corr_rise_with_trend_before": 0.036,
+  "corr_rise_with_heart_rate_before": null,
+  "meals_with_heart_rate": 18
+ },
+ "sensitivity_lines_within_30_minutes_merged": {
+  "usable_standard_breakfasts": 32,
+  "rise": {
+   "between_person_share": 0.693,
+   "interval": [
+    0.244,
+    0.859
+   ],
+   "people": 10,
+   "meals": 31
+  },
+  "peak": {
+   "between_person_share": 0.635,
+   "interval": [
+    0.175,
+    0.848
+   ],
+   "people": 10,
+   "meals": 31
+  },
+  "all meals, rise": {
+   "between_person_share": 0.048,
+   "interval": [
+    0.0,
+    0.108
+   ],
+   "people": 15,
+   "meals": 478
+  }
+ }
+}

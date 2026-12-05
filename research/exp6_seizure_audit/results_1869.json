@@ -1,0 +1,102 @@
+{
+ "archive": {
+  "session_files": 182,
+  "unreadable": 0,
+  "sessions_with_heart_rate": 182,
+  "files_in_a_session": {
+   "ACC.csv": 182,
+   "BVP.csv": 182,
+   "EDA.csv": 182,
+   "HR.csv": 182,
+   "IBI.csv": 182,
+   "TEMP.csv": 182,
+   "info.txt": 182,
+   "tags.csv": 182
+  },
+  "channels": {
+   "HR": {
+    "sessions": 182,
+    "rate_hz": [
+     1.0
+    ],
+    "recorded_days_total": 188.3
+   },
+   "BVP": {
+    "sessions": 182,
+    "rate_hz": [
+     64.0
+    ],
+    "recorded_days_total": 186.6
+   },
+   "EDA": {
+    "sessions": 182,
+    "rate_hz": [
+     4.0
+    ],
+    "recorded_days_total": 188.4
+   },
+   "TEMP": {
+    "sessions": 182,
+    "rate_hz": [
+     4.0
+    ],
+    "recorded_days_total": 188.4
+   },
+   "ACC": {
+    "sessions": 182,
+    "rate_hz": [
+     32.0
+    ],
+    "recorded_days_total": 194.1
+   }
+  },
+  "span_days": 200.9,
+  "recorded_share_of_span": 0.937,
+  "median_session_hours": 24.0,
+  "share_of_recorded_time_with_detected_beats": 0.504,
+  "sessions_with_button_tags": 152
+ },
+ "clock": {
+  "wristband": "documented",
+  "wristband_documentation": ".csv files in this archive are in the following format:\nThe first row is the initial time of the session expressed as unix timestamp in UTC.\nThe second row is the sample rate expressed in Hz.\n\nTEMP.csv\nData from temperature sensor expressed degrees on the Celsius (\u00b0C) scale.\n\nEDA.csv\nData from the electrodermal activity sensor expressed as microsiemens (\u03bcS).\n\nBVP.csv\nData from photoplethysmograph.\n\nACC.csv\nData from 3-axis accelerometer sensor. The accelerometer is configured to measure acceleration in the range [-2g, 2g]. Therefore the unit in this file is 1/64g.\nData from x, y, and z axis are respectively in first, second, and third column.\n\nIBI.csv\nTime between individuals heart beats extracted from the BVP signal.\nNo sample rate is needed for this file.\nThe first column is the time (respect to the initial time) of the detected inter-beat interval expressed in seconds (s).\nThe second ",
+  "seizure_file": {
+   "lines": 26,
+   "values": 26,
+   "digits": [
+    10
+   ],
+   "header_or_text": false,
+   "documented_in_release": false
+  },
+  "file_name_start_minus_first_row_seconds": {
+   "median": 10.0,
+   "max_abs": 10.0
+  }
+ },
+ "seizures": {
+  "labelled": 26,
+  "inside_recording_span": 24,
+  "while_wristband_recording_within_5_minutes": 20,
+  "lead": 20,
+  "median_recorded_share_of_24h_before_lead": 0.998
+ },
+ "at_70_percent": {
+  "covered_days": 185,
+  "eligible_lead_seizures": 17
+ },
+ "at_50_percent": {
+  "covered_days": 188,
+  "eligible_lead_seizures": 17
+ },
+ "at_90_percent": {
+  "covered_days": 180,
+  "eligible_lead_seizures": 15
+ },
+ "criteria": {
+  "at_least_60_covered_days": true,
+  "at_least_10_eligible_lead_seizures": true,
+  "at_least_5": true,
+  "at_least_20": false,
+  "clock_match_documented_in_release": false
+ }
+}

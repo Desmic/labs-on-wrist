@@ -117,6 +117,29 @@ def cgmacros(root):
                        "traits": d[traits].to_numpy(float)}}
 
 
+def bigideas(root, wrist=True):
+    """The second meal world: 16 adults, Dexcom G6 and a wristband. Same channels and blocks as cgmacros,
+    with what this dataset has: two questionnaire traits, and no activity measure before the meal."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "exp7_meals2"))
+    from exp7_meals2 import load
+    d = load(root)
+    d = d[d.carbs.notna()].sort_values(["pid", "minute"]).reset_index(drop=True)
+    d["heart_change"] = d["hr_post"] - d["hr_pre"]
+    load_cols = ["carbs", "protein", "fat", "fiber", "calories"]
+    context = ["base", "slope30", "mean3h", "sd3h", "hour_sin", "hour_cos", "since_meal"] + (["hr_pre"] if wrist else [])
+    if not wrist:                                       # glucose channels only, state before the meal without the wristband
+        return {"person": d["pid"].to_numpy(), "order": d["minute"].to_numpy(),
+                "Y": d[["rise", "peak", "t_peak"]].to_numpy(float),
+                "channels": ["glucose rise (2 h mean)", "glucose peak", "time to peak"],
+                "blocks": {"load": d[load_cols].to_numpy(float), "context": d[context].to_numpy(float),
+                           "traits": d[["a1c", "male"]].to_numpy(float)}}
+    return {"person": d["pid"].to_numpy(), "order": d["minute"].to_numpy(),
+            "Y": d[["rise", "peak", "t_peak", "heart_change"]].to_numpy(float),
+            "channels": ["glucose rise (2 h mean)", "glucose peak", "time to peak", "heart rate change"],
+            "blocks": {"load": d[load_cols].to_numpy(float), "context": d[context].to_numpy(float),
+                       "traits": d[["a1c", "male"]].to_numpy(float)}}
+
+
 def pulse(folder, seed=0):
     """Exercise loads as events, read at wearable noise levels. Channels span heart, breathing and oxygen."""
     rng = np.random.default_rng(seed)

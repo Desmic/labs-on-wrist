@@ -1091,12 +1091,17 @@
       "low": 1,
       "high": 1
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0,
+      "interval": null,
+      "note": "counts pass (185 covered days, 17 eligible lead seizures); the seizure-time file is bare numbers and its clock is not documented in the release"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "My Seizure Gauge (one participant)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -1111,12 +1116,20 @@
       "low": 0.4,
       "high": 0.6
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.621,
+      "interval": [
+       0.096,
+       0.833
+      ],
+      "note": "9 people, 29 breakfasts; for all meals the share is 0.05"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "BIG IDEAs standard breakfasts",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -1125,12 +1138,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.5,
+      "grown": false,
+      "mean_gain_when_offered": 0.0236,
+      "people": 15,
+      "note": null
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "BIG IDEAs meals",
       "harness": "v1",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -1144,12 +1164,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.83,
+      "grown": true,
+      "mean_gain_when_offered": 0.0986,
+      "people": 15,
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "BIG IDEAs meals",
       "harness": "v1",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -1163,7 +1190,19 @@
      "predicted": {
       "grown": false
      },
-     "observed": null,
+     "observed": {
+      "exam skill with heart rate before the meal": {
+       "glucose rise (2 h mean)": 0.402,
+       "glucose peak": 0.262,
+       "time to peak": 0.071
+      },
+      "without": {
+       "glucose rise (2 h mean)": 0.363,
+       "glucose peak": 0.278,
+       "time to peak": 0.03
+      },
+      "note": "the two sets of runs grew different models, so the comparison cannot isolate the wristband input"
+     },
      "prediction_held": null,
      "provenance": {
       "world": "BIG IDEAs meals",

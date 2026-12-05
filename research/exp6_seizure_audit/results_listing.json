@@ -1,0 +1,67 @@
+{
+ "note": "From the archives' file listings and seizure-time files, read remotely without downloading the recordings. Counts only.",
+ "participants": {
+  "1869": {
+   "session_files": 182,
+   "span_days_of_session_starts": 199.3,
+   "labelled_seizures": 26,
+   "labelled_seizures_inside_span_of_sessions": 24,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1110": {
+   "session_files": 146,
+   "span_days_of_session_starts": 472.6,
+   "labelled_seizures": 31,
+   "labelled_seizures_inside_span_of_sessions": 31,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1876": {
+   "session_files": 204,
+   "span_days_of_session_starts": 234.6,
+   "labelled_seizures": 44,
+   "labelled_seizures_inside_span_of_sessions": 44,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1904": {
+   "session_files": 220,
+   "span_days_of_session_starts": 366.6,
+   "labelled_seizures": 31,
+   "labelled_seizures_inside_span_of_sessions": 27,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1927": {
+   "session_files": 323,
+   "span_days_of_session_starts": 352.1,
+   "labelled_seizures": 11,
+   "labelled_seizures_inside_span_of_sessions": 11,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1965": {
+   "session_files": 366,
+   "span_days_of_session_starts": 362.6,
+   "labelled_seizures": 241,
+   "labelled_seizures_inside_span_of_sessions": 241,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "1988": {
+   "session_files": 290,
+   "span_days_of_session_starts": 361.2,
+   "labelled_seizures": 197,
+   "labelled_seizures_inside_span_of_sessions": 197,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  },
+  "2002": {
+   "session_files": 339,
+   "span_days_of_session_starts": 361.6,
+   "labelled_seizures": 56,
+   "labelled_seizures_inside_span_of_sessions": 56,
+   "seizure_file_format": "one 10-digit number per line, no header"
+  }
+ },
+ "totals": {
+  "participants": 8,
+  "session_files": 2070,
+  "labelled_seizures": 637,
+  "inside_span": 631
+ }
+}

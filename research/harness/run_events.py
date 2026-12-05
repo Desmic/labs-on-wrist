@@ -15,9 +15,9 @@ from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from events import FAMILIES, PIECES, EventArena, summary
-from worlds_events import KNOWN, cgmacros, make, pulse
+from worlds_events import KNOWN, bigideas, cgmacros, make, pulse
 
-SIZES = {"full": dict(P=60, E=40), "cgmacros": dict(P=44, E=33), "pulse": dict(P=32, E=8)}
+SIZES = {"full": dict(P=60, E=40), "cgmacros": dict(P=44, E=33), "pulse": dict(P=32, E=8), "bigideas": dict(P=15, E=33)}
 
 
 def known(out_path, seeds, size, prior=None):
@@ -108,5 +108,7 @@ if __name__ == "__main__":
         known(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 4, sys.argv[4] if len(sys.argv) > 4 else "full")
     elif mode == "cgmacros":
         real(cgmacros(sys.argv[2]), sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 6)
+    elif mode == "bigideas":
+        real(bigideas(sys.argv[2]), sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 6)
     elif mode == "pulse":
         real(pulse(sys.argv[2]), sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 6)
