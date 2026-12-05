@@ -1389,8 +1389,10 @@
      },
      "world": "CGMacros meals round 3",
      "harness": "v1",
-     "status": "open",
-     "proposed_on": "2026-12-05"
+     "status": "dropped",
+     "proposed_on": "2026-12-05",
+     "note": "Second meal dataset (BIG IDEAs, 15 people): carry-over was grown in 0 of 6 runs. Not adopted.",
+     "closed_on": "2026-12-05"
     }
    ]
   },
@@ -1419,6 +1421,24 @@
       ]
      },
      "world": "CGMacros meals round 3",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "Heavy tails and unmodelled differences in noise between people look alike in small datasets",
+   "attempts": [],
+   "proposals": [
+    {
+     "change": "offer heavy tails only after the noise-by-person and noise-by-traits pieces have been offered, and test on an invented world that has both",
+     "evidence": {
+      "heavy tails grown on the second meal dataset": "4 of 6 runs",
+      "grown wrongly on bell-curve invented worlds at that size": "4 of 35 runs",
+      "grown on the first meal dataset": "1 of 6 runs"
+     },
+     "world": "BIG IDEAs meals",
      "harness": "v1",
      "status": "open",
      "proposed_on": "2026-12-05"
