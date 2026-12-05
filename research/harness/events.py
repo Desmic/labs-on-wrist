@@ -22,6 +22,8 @@ import json
 import warnings
 
 import numpy as np
+from scipy.special import gammaln
+from scipy.stats import t as student_t
 from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.linear_model import Ridge, RidgeCV
 from sklearn.model_selection import GroupKFold
@@ -29,7 +31,10 @@ from sklearn.model_selection import GroupKFold
 warnings.filterwarnings("ignore")
 ALPHAS = np.logspace(-1, 4, 11)
 MIN_GAIN = 0.002        # rent, in nats per forecast on the selection events
-MIN_PROB = 0.90         # noise floor: share of people-resamples in which the gain is positive
+MIN_PROB = 0.90         # share of people-resamples in which the gain must be positive
+N_PLACEBO = 16          # meaningless pieces of each class offered at the start of a run to measure the noise floor
+PERSON_CLASS = {"traits"}   # pieces whose columns are constant within a person; they get their own floor
+TAIL_GRID = (2.5, 3.0, 4.0, 5.0, 7.0, 10.0, 15.0, 30.0)
 N_BOOT = 400
 LOG2PI = float(np.log(2 * np.pi))
 
@@ -51,10 +56,17 @@ PIECES = {
     "var_load":        ("noise by load", [], "spread"),
     # round 2, proposed after the critic found structure left on CGMacros (see memory.json)
     "var_traits":      ("noise by traits", [], "spread"),
+    # round 3, proposed after intervals were found too wide on CGMacros and honest on bell-curve worlds
+    "tails":           ("heavy tails", [], "spread"),
     "remainder":       ("free-form remainder", [], "remainder"),
 }
 FAMILIES = sorted({v[0] for v in PIECES.values()})
 LEVEL_ORDER = ["level_rank1", "level_rank2", "level_full"]
+
+
+def t_logpdf(x, scale, nu):
+    return (gammaln((nu + 1) / 2) - gammaln(nu / 2) - 0.5 * np.log(nu * np.pi) - np.log(scale)
+            - (nu + 1) / 2 * np.log1p((x / scale) ** 2 / nu))
 
 
 def products(a, b):
@@ -101,6 +113,8 @@ class EventArena:
         self.rng = rng
         self.ledger = []
         self.cache = {}
+        self.extra = None                            # a placebo block, only while the noise floor is measured
+        self.floor = self.noise_floor(np.random.default_rng(seed + 1000))
 
     # ------------------------------------------------------------ causal memory of own responses
     def carry(self, Z, half=3.0):
@@ -150,6 +164,8 @@ class EventArena:
         for j in range(self.R):
             rows = fit & self.obs[:, j] & self.A
             X = self.linear(comps, j)
+            if self.extra is not None:
+                X = np.column_stack([X, self.extra])
             if X.shape[1]:
                 mu[:, j] = RidgeCV(alphas=ALPHAS).fit(X[rows], self.Z[rows, j]).predict(X)
             else:
@@ -227,7 +243,7 @@ class EventArena:
     def forecast(self, comps, placebo=False):
         """Means from all learning events. Spreads from a second fit that never saw the calibration events."""
         key = (tuple(sorted(comps)), placebo)
-        if key in self.cache:
+        if self.extra is None and key in self.cache:
             return self.cache[key]
         mean_comps = [c for c in comps if PIECES[c][2] != "spread"]
         mu = self.mean_model(mean_comps, self.L, placebo)
@@ -254,15 +270,66 @@ class EventArena:
             mult *= ((num + 6.0) / (den + 6.0))[self.pidx][:, None]
         scale = np.where(calA, q / mult, 0.0).sum() / max(calA.sum(), 1)   # keep the average spread honest
         sigma = base[None, :] * np.sqrt(mult * scale)
-        self.cache[key] = (mu, sigma)
-        return mu, sigma
+        nu = np.full(self.R, np.inf)
+        if "tails" in comps:
+            # per channel: the weight of the tails and a matching scale, by likelihood on calibration events
+            factor = np.ones(self.R)
+            for j in range(self.R):
+                u = (r[:, j] / sigma[:, j])[calA[:, j]]
+                if len(u) < 30:
+                    continue
+                best = (-0.5 * (LOG2PI + u ** 2)).mean()       # the bell curve as it stands
+                for v in TAIL_GRID:
+                    for c in np.exp(np.linspace(-0.9, 0.2, 23)):
+                        ll = t_logpdf(u, c, v).mean()
+                        if ll > best + 1e-9:
+                            best, nu[j], factor[j] = ll, v, c
+            sigma = sigma * factor[None, :]
+        if self.extra is None:
+            self.cache[key] = (mu, sigma, nu)
+        return mu, sigma, nu
+
+    def noise_floor(self, rng):
+        """How much can a meaningless piece gain by luck? Real columns with their rows shuffled are offered
+        to the empty model and scored on the selection events, as any piece would be. After the regularised
+        self-improvement paper: the acceptance threshold comes from measurement, not from a chosen number.
+        Two classes are measured apart. Event-level placebos shuffle rows. Person-level placebos give each
+        person another person's traits: they stay constant within a person, so where people differ in level
+        they can gain by luck far more than an event-level column can."""
+        base = self.forecast([])
+        out = {}
+        for cls in ("event", "person"):
+            blocks = [b for k, b in self.B.items() if b.shape[1] and ((k == "traits") == (cls == "person"))]
+            gains = []
+            for i in range(N_PLACEBO if blocks else 0):
+                b = blocks[i % len(blocks)]
+                if cls == "person":
+                    self.extra = b[np.searchsorted(self.pidx, np.arange(self.P))][rng.permutation(self.P)][self.pidx]
+                else:
+                    self.extra = b[rng.permutation(self.n)]
+                fc = self.forecast([])
+                self.extra = None
+                gains.append(self.compare(fc, base, self.S, self.groupA, boot=False)[0])
+            g = np.array(gains) if gains else np.zeros(1)
+            out[cls] = {"placebo_pieces": len(gains), "gain_95": round(float(np.percentile(g, 95)), 5),
+                        "gain_max": round(float(g.max()), 5), "gain_median": round(float(np.median(g)), 5)}
+        return out
+
+    def rent(self, *names):
+        """What a piece must gain: the fixed rent, or the measured noise floor of its class if that is higher."""
+        cls = "person" if any(n in PERSON_CLASS for n in names) else "event"
+        return max(MIN_GAIN, self.floor[cls]["gain_95"])
 
     # ------------------------------------------------------------ scoring
     def per_person(self, fc, mask, people):
-        mu, sigma = fc
+        mu, sigma, nu = fc
         use = mask[:, None] & self.obs & people[self.pidx][:, None]
         err = self.Z0 - mu
-        nll = np.where(use, 0.5 * (LOG2PI + 2 * np.log(sigma) + (err / sigma) ** 2), 0.0).sum(1)
+        point = 0.5 * (LOG2PI + 2 * np.log(sigma) + (err / sigma) ** 2)
+        heavy = np.isfinite(nu)
+        if heavy.any():
+            point[:, heavy] = -t_logpdf(err[:, heavy], sigma[:, heavy], nu[heavy][None, :])
+        nll = np.where(use, point, 0.0).sum(1)
         out = np.zeros((4, self.P))
         np.add.at(out[0], self.pidx, nll)
         np.add.at(out[1], self.pidx, use.sum(1))
@@ -270,11 +337,13 @@ class EventArena:
         np.add.at(out[3], self.pidx, np.where(use, self.Z0 ** 2, 0.0).sum(1))
         return out
 
-    def compare(self, new, old, mask, people):
+    def compare(self, new, old, mask, people, boot=True):
         """Gain of new over old in nats per forecast, and how often it is positive when people are resampled."""
         a, b = self.per_person(new, mask, people), self.per_person(old, mask, people)
         idx = np.where(a[1] > 0)[0]
         gain = float((b[0, idx].sum() - a[0, idx].sum()) / a[1, idx].sum())
+        if not boot:
+            return gain, None
         d = self.rng.integers(0, len(idx), (N_BOOT, len(idx)))
         g = (b[0, idx][d].sum(1) - a[0, idx][d].sum(1)) / a[1, idx][d].sum(1)
         return gain, float((g > 0).mean())
@@ -301,12 +370,12 @@ class EventArena:
                     continue
                 cand = self.forecast(champion + [name])
                 gain, prob = self.compare(cand, cur, self.S, A)
-                ok = gain >= MIN_GAIN and prob >= self.need(name)
+                ok = gain >= self.rent(name) and prob >= self.need(name)
                 if ok and kind == "gain":
                     g2, p2 = self.compare(cand, self.forecast(champion + [name], placebo=True), self.S, A)
                     self.ledger.append({"round": rnd, "move": "placebo test", "pieces": [name], "gain": round(g2, 4),
-                                        "prob": round(p2, 3), "accepted": bool(g2 >= MIN_GAIN and p2 >= MIN_PROB)})
-                    ok = g2 >= MIN_GAIN and p2 >= MIN_PROB
+                                        "prob": round(p2, 3), "accepted": bool(g2 >= self.rent(name) and p2 >= MIN_PROB)})
+                    ok = g2 >= self.rent(name) and p2 >= MIN_PROB
                 trials.append((gain, prob, ok, [name]))
                 self.ledger.append({"round": rnd, "move": "add", "pieces": [name], "gain": round(gain, 4),
                                     "prob": round(prob, 3), "accepted": False})
@@ -314,7 +383,7 @@ class EventArena:
             if not admissible and "remainder" not in champion:
                 # no named piece pays: only now is the free-form remainder offered
                 gain, prob = self.compare(self.forecast(champion + ["remainder"]), cur, self.S, A)
-                ok = gain >= MIN_GAIN and prob >= self.need("remainder")
+                ok = gain >= self.rent("remainder") and prob >= self.need("remainder")
                 self.ledger.append({"round": rnd, "move": "add", "pieces": ["remainder"], "gain": round(gain, 4),
                                     "prob": round(prob, 3), "accepted": False})
                 if ok:
@@ -325,7 +394,7 @@ class EventArena:
                     for k in range(i + 1, len(near)):
                         pair = near[i][3] + near[k][3]
                         gain, prob = self.compare(self.forecast(champion + pair), cur, self.S, A)
-                        ok = gain >= 2 * MIN_GAIN and prob >= max(MIN_PROB, 0.95)
+                        ok = gain >= 2 * self.rent(*pair) and prob >= max(MIN_PROB, 0.95)
                         self.ledger.append({"round": rnd, "move": "add pair", "pieces": pair, "gain": round(gain, 4),
                                             "prob": round(prob, 3), "accepted": False})
                         if ok:
@@ -348,7 +417,7 @@ class EventArena:
                     continue
                 rest = [c for c in champion if c != name]
                 gain, prob = self.compare(self.forecast(champion), self.forecast(rest), self.S, A)
-                keep = gain >= MIN_GAIN and prob >= MIN_PROB
+                keep = gain >= self.rent(name) and prob >= MIN_PROB
                 self.ledger.append({"round": "prune", "move": "remove", "pieces": [name], "gain": round(gain, 4),
                                     "prob": round(prob, 3), "accepted": not keep})
                 if not keep:
@@ -365,7 +434,7 @@ class EventArena:
 
     def critic(self, champion):
         """Can a flexible model predict the champion's standardised errors from everything on the bench?"""
-        mu, sigma = self.forecast(champion)
+        mu, sigma, _ = self.forecast(champion)
         num = den = 0.0
         for j in range(self.R):
             rows = (self.L | self.S) & self.obs[:, j] & self.A
@@ -389,12 +458,14 @@ class EventArena:
             mu[:, j] = fit(self.L & self.obs[:, j] & self.A).predict(X)
             cal = self.C & self.obs[:, j] & self.A
             sig[:, j] = max(np.sqrt(np.mean((self.Z[cal, j] - fit(self.L1 & self.obs[:, j] & self.A).predict(X[cal])) ** 2)), 1e-3)
-        return mu, sig
+        return mu, sig, np.full(self.R, np.inf)
 
-    def coverage(self, fc, people):
-        mu, sigma = fc
+    def coverage(self, fc, people, level=0.80):
+        mu, sigma, nu = fc
         use = self.E[:, None] & self.obs & people[self.pidx][:, None]
-        return round(float((np.abs(self.Z0 - mu)[use] <= 1.2816 * sigma[use]).mean()), 3) if use.any() else None
+        width = np.where(np.isfinite(nu), student_t.ppf(0.5 + level / 2, np.where(np.isfinite(nu), nu, 5.0)), 1.2816 if level == 0.80 else
+                         float(student_t.ppf(0.5 + level / 2, 1e9)))
+        return round(float((np.abs(self.Z0 - mu) <= width[None, :] * sigma)[use].mean()), 3) if use.any() else None
 
     def level_table(self, champion):
         """Same champion with the personal level forced to each form: how many shared traits are enough?"""
@@ -424,7 +495,12 @@ class EventArena:
                 "exam_new_people": self.scores(fc, self.E, Bp) if Bp.any() else None,
                 "exam_free_form": self.scores(free, self.E, A),
                 "exam_skill_per_channel": per,
-                "coverage_80": self.coverage(fc, A),
+                "coverage_80": self.coverage(fc, A), "coverage_50": self.coverage(fc, A, 0.50),
+                "coverage_95": self.coverage(fc, A, 0.95),
+                "tail_weight": [None if not np.isfinite(v) else float(v) for v in fc[2]],
+                "noise_floor": self.floor,
+                "rent_charged": {"event-level pieces": round(float(self.rent("load")), 5),
+                                 "person-level pieces": round(float(self.rent("traits")), 5)},
                 "critic_leftover": self.critic(champion),
                 "personal_level_forms": self.level_table(champion),
                 "people": [int(A.sum()), int(Bp.sum())], "events": int(self.n),

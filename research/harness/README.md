@@ -62,6 +62,40 @@ python3 -I run_events.py pulse /path/to/volunteers_events results_events_pulse.j
 python3 -I memory.py                      # the record, with predictions judged
 ```
 
+## Round 3: the harness improves itself by a fixed loop
+
+`improve.py` holds the loop. It follows two Google Research papers: "Regularized Recursive Self-Improvement" (arXiv 2609.24972) for how a change is accepted, and "Self-Improvement Memory Enables Continual Recursive Self-Improvement" (arXiv 2611.18856) for what is remembered between rounds.
+
+1. **Diagnose.** A finished run is read for symptoms: intervals too wide or narrow, structure left for the critic, a gap between selection and exam, a gap between seen and new people, a noise floor above the rent, a free-form model that wins, a piece that depends on who is hidden.
+2. **Propose.** Each symptom becomes a root-cause hypothesis and a proposed change, stored in the memory as open.
+3. **Predict.** What the change will do is written with numbers and committed before the run.
+4. **Check.** Invented worlds must show that the change finds what is planted and nothing else.
+5. **Run.** Several runs on the real world, each hiding different people.
+6. **Record.** Outcomes go into the memory from the results file. A failed prediction stays on record.
+
+| Idea in the papers | Where it is in the harness | State |
+| --- | --- | --- |
+| Separate data to propose, to select and to test | learn, select and exam periods; a quarter of people hidden | since v0 |
+| Leakage screening | future values are scrambled; no feature may move | since v0 |
+| Evidence ledger | every offer, with gain, probability and decision | since v0 |
+| Small edits; pruning | one piece per round, pairs only on a stall; a prune pass at the end | since v0 |
+| Cost-aware acceptance | rent per piece | since v0; the rent is flat, not scaled by piece size |
+| Noise floor measured, not chosen | placebo pieces offered in every run; a piece pays the larger of rent and floor, by class | new in round 3 |
+| Memory grouped by root cause, with predictions before outcomes | `memory.json`: family predictions, numeric predictions, open proposals | numeric predictions and proposals new in round 3 |
+| Memory carried to the next benchmark | the same memory across LifeSnaps, CGMacros, Pulse and the round 1 experiments | since v1 |
+| Replay of recorded history to score search strategies | not built; the memory-as-prior test is the nearest thing, and it did not help | open |
+| Annealed edit budget | not adopted: the set of moves is small and fixed | not needed yet |
+
+Two additions in round 3:
+
+- **Heavy tails.** A piece that keeps the forecast's centre and spread and fits the weight of its tails (Student t) on calibration events, per channel.
+- **Two noise floors.** Event-level placebos are real columns with rows shuffled. Person-level placebos give each person another person's traits. In invented worlds where people differ in level, a person-level placebo gains 0.01 to 0.05 nats by luck, five to twenty-five times the rent, so pieces built from questionnaire traits now pay that floor.
+
+```bash
+python3 -I improve.py results_events_cgmacros_round3.json "CGMacros meals"   # diagnose and propose
+python3 -I ../specs/record_round1.py                                          # fill in predictions
+```
+
 ## Add a piece or a species
 
 A piece is one entry in `COMPONENTS` in `harness.py`: a family name, any prerequisites, and a function that returns features for one stream from the cache. The cache only holds data from before the day being forecast, and the leak check tests every piece. A species is one function in `species.py` that returns forecasts for everyone from group A's learning days.
@@ -72,5 +106,6 @@ Before trusting a new piece, rerun `run_known.py`. The harness itself was correc
 
 - The loop can only find pieces someone has written. The critic says whether something is missing, not what.
 - The forecast is one step ahead on daily values. Responses to a known event, such as a meal or a standard load, need a second kind of world.
-- Skill is measured on squared error. Uncertainty is checked afterwards (80% intervals) and is not yet part of what the loop optimises.
+- In v0, skill is measured on squared error. In v1 the loop optimises the log score, and interval coverage is checked on the exam at 50%, 80% and 95%.
+- Heavy tails and unmodelled differences in noise between people look alike when a person has few calibration events. At the size of the meals dataset the heavy-tails piece was grown in 3 of 5 runs of the invented world where people differ in noise and no heavy tails were planted.
 - The invented worlds are simple and their effects are strong. Passing them is necessary, not sufficient.

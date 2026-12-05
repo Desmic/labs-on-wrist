@@ -89,6 +89,16 @@ def propose(mem, root_cause, evidence, change, world, harness="v1"):
     return p
 
 
+def close(mem, root_cause, status, note, change=None):
+    """Close open proposals under a root cause: adopted, refuted or dropped, with the reason."""
+    for e in mem["entries"]:
+        if e["root_cause"] != root_cause:
+            continue
+        for p in e.get("proposals", []):
+            if p["status"] == "open" and (change is None or p["change"] == change):
+                p["status"], p["note"], p["closed_on"] = status, note, datetime.date.today().isoformat()
+
+
 def record(mem, world, results, note=None):
     """Fill in outcomes for a world from a results file written by run_events.py or run_lifesnaps.py."""
     freq = results["family_frequency"]

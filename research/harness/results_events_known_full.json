@@ -20,6 +20,7 @@
     "noise by person",
     "noise by load",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -54,6 +55,32 @@
       "r3": 0.0
      },
      "coverage_80": 0.801,
+     "coverage_50": 0.482,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00018,
+       "gain_max": 0.00022,
+       "gain_median": -0.00031
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 4e-05,
+       "gain_max": 7e-05,
+       "gain_median": -0.0001
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0507,
      "personal_level_forms": {
       "none": {
@@ -80,7 +107,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 3.3
+     "seconds": 2.6
     },
     {
      "champion": [],
@@ -113,6 +140,32 @@
       "r3": 0.0
      },
      "coverage_80": 0.81,
+     "coverage_50": 0.505,
+     "coverage_95": 0.955,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00082,
+       "gain_max": 0.0016,
+       "gain_median": 2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00037,
+       "gain_max": 0.00043,
+       "gain_median": -0.00015
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0656,
      "personal_level_forms": {
       "none": {
@@ -139,7 +192,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 4.0
+     "seconds": 2.5
     },
     {
      "champion": [],
@@ -172,6 +225,32 @@
       "r3": 0.0
      },
      "coverage_80": 0.779,
+     "coverage_50": 0.492,
+     "coverage_95": 0.947,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.0002,
+       "gain_max": 0.00069,
+       "gain_median": -0.0003
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 6e-05,
+       "gain_max": 0.00014,
+       "gain_median": -0.0001
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0433,
      "personal_level_forms": {
       "none": {
@@ -198,7 +277,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 3.9
+     "seconds": 2.8
     },
     {
      "champion": [],
@@ -231,6 +310,32 @@
       "r3": 0.0
      },
      "coverage_80": 0.789,
+     "coverage_50": 0.494,
+     "coverage_95": 0.943,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00054,
+       "gain_max": 0.00094,
+       "gain_median": 3e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": -6e-05,
+       "gain_max": 0.00014,
+       "gain_median": -0.00099
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0549,
      "personal_level_forms": {
       "none": {
@@ -257,7 +362,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 3.4
+     "seconds": 2.8
     }
    ]
   },
@@ -278,6 +383,7 @@
     "noise by person",
     "noise by load",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -316,6 +422,32 @@
       "r3": 0.213
      },
      "coverage_80": 0.807,
+     "coverage_50": 0.482,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00013,
+       "gain_max": 0.00026,
+       "gain_median": -8e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.0003,
+       "gain_max": 0.00039,
+       "gain_median": -6e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.053,
      "personal_level_forms": {
       "none": {
@@ -342,7 +474,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 13.1
+     "seconds": 9.1
     },
     {
      "champion": [
@@ -379,6 +511,32 @@
       "r3": 0.148
      },
      "coverage_80": 0.809,
+     "coverage_50": 0.504,
+     "coverage_95": 0.956,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00035,
+       "gain_max": 0.00048,
+       "gain_median": -0.00021
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00056,
+       "gain_max": 0.00074,
+       "gain_median": -0.00016
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0618,
      "personal_level_forms": {
       "none": {
@@ -405,7 +563,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 12.8
+     "seconds": 9.3
     },
     {
      "champion": [
@@ -442,6 +600,32 @@
       "r3": 0.408
      },
      "coverage_80": 0.782,
+     "coverage_50": 0.49,
+     "coverage_95": 0.948,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00024,
+       "gain_max": 0.00055,
+       "gain_median": -0.00028
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00023,
+       "gain_max": 0.0003,
+       "gain_median": -0.00024
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0465,
      "personal_level_forms": {
       "none": {
@@ -468,7 +652,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 13.6
+     "seconds": 8.8
     },
     {
      "champion": [
@@ -505,6 +689,32 @@
       "r3": 0.261
      },
      "coverage_80": 0.789,
+     "coverage_50": 0.493,
+     "coverage_95": 0.945,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00031,
+       "gain_max": 0.00053,
+       "gain_median": -6e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 9e-05,
+       "gain_max": 0.00043,
+       "gain_median": -0.00047
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0522,
      "personal_level_forms": {
       "none": {
@@ -531,7 +741,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 13.4
+     "seconds": 8.8
     }
    ]
   },
@@ -552,6 +762,7 @@
     "personal gain",
     "noise by person",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -598,6 +809,32 @@
       "r3": 0.401
      },
      "coverage_80": 0.805,
+     "coverage_50": 0.504,
+     "coverage_95": 0.953,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00034,
+       "gain_max": 0.00035,
+       "gain_median": -0.00019
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00023,
+       "gain_max": 0.00034,
+       "gain_median": -3e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0636,
      "personal_level_forms": {
       "none": {
@@ -624,7 +861,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 21.3
+     "seconds": 15.1
     },
     {
      "champion": [
@@ -669,6 +906,32 @@
       "r3": 0.427
      },
      "coverage_80": 0.813,
+     "coverage_50": 0.529,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00128,
+       "gain_max": 0.00182,
+       "gain_median": -0.00011
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00019,
+       "gain_max": 0.00062,
+       "gain_median": -0.0003
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0547,
      "personal_level_forms": {
       "none": {
@@ -695,7 +958,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 22.5
+     "seconds": 17.3
     },
     {
      "champion": [
@@ -740,6 +1003,32 @@
       "r3": 0.551
      },
      "coverage_80": 0.786,
+     "coverage_50": 0.491,
+     "coverage_95": 0.944,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00025,
+       "gain_max": 0.00031,
+       "gain_median": -1e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.0,
+       "gain_max": 0.00011,
+       "gain_median": -0.0005
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0511,
      "personal_level_forms": {
       "none": {
@@ -766,7 +1055,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 22.0
+     "seconds": 14.2
     },
     {
      "champion": [
@@ -811,6 +1100,32 @@
       "r3": 0.414
      },
      "coverage_80": 0.805,
+     "coverage_50": 0.517,
+     "coverage_95": 0.946,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00016,
+       "gain_max": 0.00047,
+       "gain_median": -0.0004
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00021,
+       "gain_max": 0.00032,
+       "gain_median": -0.00012
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0414,
      "personal_level_forms": {
       "none": {
@@ -837,7 +1152,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 20.3
+     "seconds": 13.0
     }
    ]
   },
@@ -857,6 +1172,7 @@
     "personal gain",
     "noise by load",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -899,6 +1215,32 @@
       "r3": 0.571
      },
      "coverage_80": 0.805,
+     "coverage_50": 0.509,
+     "coverage_95": 0.945,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00047,
+       "gain_max": 0.00122,
+       "gain_median": -0.0002
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01704,
+       "gain_max": 0.02112,
+       "gain_median": 0.00905
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01704
+     },
      "critic_leftover": -0.0501,
      "personal_level_forms": {
       "none": {
@@ -925,7 +1267,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 15.9
+     "seconds": 5.5
     },
     {
      "champion": [
@@ -966,6 +1308,32 @@
       "r3": 0.482
      },
      "coverage_80": 0.812,
+     "coverage_50": 0.51,
+     "coverage_95": 0.948,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00016,
+       "gain_max": 0.00017,
+       "gain_median": -8e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01422,
+       "gain_max": 0.02028,
+       "gain_median": 0.00795
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01422
+     },
      "critic_leftover": -0.0441,
      "personal_level_forms": {
       "none": {
@@ -992,7 +1360,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 6.8
+     "seconds": 5.5
     },
     {
      "champion": [
@@ -1033,6 +1401,32 @@
       "r3": 0.661
      },
      "coverage_80": 0.815,
+     "coverage_50": 0.509,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00025,
+       "gain_max": 0.00032,
+       "gain_median": -3e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01652,
+       "gain_max": 0.02103,
+       "gain_median": 0.0081
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01652
+     },
      "critic_leftover": -0.0319,
      "personal_level_forms": {
       "none": {
@@ -1059,7 +1453,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 14.9
+     "seconds": 5.7
     },
     {
      "champion": [
@@ -1100,6 +1494,32 @@
       "r3": 0.345
      },
      "coverage_80": 0.807,
+     "coverage_50": 0.525,
+     "coverage_95": 0.939,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00018,
+       "gain_max": 0.00022,
+       "gain_median": -3e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01362,
+       "gain_max": 0.01392,
+       "gain_median": 0.00697
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01362
+     },
      "critic_leftover": -0.0541,
      "personal_level_forms": {
       "none": {
@@ -1126,7 +1546,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 5.4
+     "seconds": 4.2
     }
    ]
   },
@@ -1145,6 +1565,7 @@
     "noise by person",
     "noise by load",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -1187,6 +1608,32 @@
       "r3": 0.539
      },
      "coverage_80": 0.802,
+     "coverage_50": 0.494,
+     "coverage_95": 0.948,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00019,
+       "gain_max": 0.00033,
+       "gain_median": -0.00016
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01462,
+       "gain_max": 0.02937,
+       "gain_median": 0.00341
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01462
+     },
      "critic_leftover": -0.0571,
      "personal_level_forms": {
       "none": {
@@ -1213,7 +1660,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 54.0
+     "seconds": 40.1
     },
     {
      "champion": [
@@ -1254,6 +1701,32 @@
       "r3": 0.467
      },
      "coverage_80": 0.818,
+     "coverage_50": 0.515,
+     "coverage_95": 0.948,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00023,
+       "gain_max": 0.0004,
+       "gain_median": -7e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.02408,
+       "gain_max": 0.02684,
+       "gain_median": 0.00355
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.02408
+     },
      "critic_leftover": -0.0352,
      "personal_level_forms": {
       "none": {
@@ -1280,7 +1753,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 54.2
+     "seconds": 39.4
     },
     {
      "champion": [
@@ -1323,6 +1796,32 @@
       "r3": 0.623
      },
      "coverage_80": 0.831,
+     "coverage_50": 0.527,
+     "coverage_95": 0.963,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00054,
+       "gain_max": 0.00074,
+       "gain_median": 4e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.05309,
+       "gain_max": 0.07653,
+       "gain_median": 0.00785
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.05309
+     },
      "critic_leftover": -0.0649,
      "personal_level_forms": {
       "none": {
@@ -1351,7 +1850,7 @@
       "personal level"
      ],
      "false_growth": [],
-     "seconds": 75.9
+     "seconds": 52.0
     },
     {
      "champion": [
@@ -1392,6 +1891,32 @@
       "r3": 0.509
      },
      "coverage_80": 0.802,
+     "coverage_50": 0.496,
+     "coverage_95": 0.952,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00077,
+       "gain_max": 0.00083,
+       "gain_median": 2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01433,
+       "gain_max": 0.02613,
+       "gain_median": 0.00529
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01433
+     },
      "critic_leftover": -0.0639,
      "personal_level_forms": {
       "none": {
@@ -1418,7 +1943,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 60.5
+     "seconds": 37.7
     }
    ]
   },
@@ -1437,6 +1962,7 @@
     "noise by person",
     "noise by load",
     "noise by traits",
+    "heavy tails",
     "free-form remainder"
    ],
    "runs": [
@@ -1479,6 +2005,32 @@
       "r3": 0.326
      },
      "coverage_80": 0.8,
+     "coverage_50": 0.475,
+     "coverage_95": 0.953,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00028,
+       "gain_max": 0.0003,
+       "gain_median": -0.00011
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 6e-05,
+       "gain_max": 7e-05,
+       "gain_median": -1e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0553,
      "personal_level_forms": {
       "none": {
@@ -1505,7 +2057,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 15.0
+     "seconds": 10.1
     },
     {
      "champion": [
@@ -1546,6 +2098,32 @@
       "r3": 0.291
      },
      "coverage_80": 0.808,
+     "coverage_50": 0.506,
+     "coverage_95": 0.956,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00036,
+       "gain_max": 0.00086,
+       "gain_median": -4e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 5e-05,
+       "gain_max": 6e-05,
+       "gain_median": -1e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0605,
      "personal_level_forms": {
       "none": {
@@ -1572,7 +2150,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 17.9
+     "seconds": 11.6
     },
     {
      "champion": [
@@ -1613,6 +2191,32 @@
       "r3": 0.581
      },
      "coverage_80": 0.794,
+     "coverage_50": 0.499,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00019,
+       "gain_max": 0.0002,
+       "gain_median": 2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 3e-05,
+       "gain_max": 4e-05,
+       "gain_median": -0.0
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0457,
      "personal_level_forms": {
       "none": {
@@ -1639,7 +2243,7 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 21.7
+     "seconds": 14.8
     },
     {
      "champion": [
@@ -1680,6 +2284,32 @@
       "r3": 0.422
      },
      "coverage_80": 0.776,
+     "coverage_50": 0.487,
+     "coverage_95": 0.945,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00014,
+       "gain_max": 0.00028,
+       "gain_median": -0.00012
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": -1e-05,
+       "gain_max": 2e-05,
+       "gain_median": -5e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
      "critic_leftover": -0.0488,
      "personal_level_forms": {
       "none": {
@@ -1706,17 +2336,804 @@
      "events": 2400,
      "missed": [],
      "false_growth": [],
-     "seconds": 16.1
+     "seconds": 12.0
+    }
+   ]
+  },
+  "E6 dose, heavy-tailed noise": {
+   "planted": [
+    "load",
+    "heavy tails"
+   ],
+   "must_not_grow": [
+    "load curve",
+    "context",
+    "state-dependent response",
+    "traits",
+    "traits change response",
+    "carry-over",
+    "coupling",
+    "personal level",
+    "personal gain",
+    "noise by person",
+    "noise by load",
+    "noise by traits",
+    "free-form remainder"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "load",
+      "tails"
+     ],
+     "families": [
+      "heavy tails",
+      "load"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.3088,
+      "skill": 0.2442,
+      "forecasts": 1727
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.4854,
+      "skill": 0.2162,
+      "forecasts": 1720
+     },
+     "exam_new_people": {
+      "nats_gained": 0.4801,
+      "skill": 0.2732,
+      "forecasts": 576
+     },
+     "exam_free_form": {
+      "nats_gained": 0.0612,
+      "skill": 0.1743,
+      "forecasts": 1720
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.327,
+      "r1": 0.287,
+      "r2": 0.146,
+      "r3": 0.238
+     },
+     "coverage_80": 0.822,
+     "coverage_50": 0.525,
+     "coverage_95": 0.948,
+     "tail_weight": [
+      4.0,
+      3.0,
+      5.0,
+      2.5
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00041,
+       "gain_max": 0.00074,
+       "gain_median": 2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00048,
+       "gain_max": 0.00069,
+       "gain_median": 3e-05
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
+     "critic_leftover": -0.0541,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.3088,
+       "exam": 0.4854
+      },
+      "one shared trait": {
+       "select": 0.3039,
+       "exam": 0.4715
+      },
+      "two shared traits": {
+       "select": 0.2943,
+       "exam": 0.4632
+      },
+      "one number per channel": {
+       "select": 0.2783,
+       "exam": 0.4452
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 5.2
+    },
+    {
+     "champion": [
+      "load",
+      "tails"
+     ],
+     "families": [
+      "heavy tails",
+      "load"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.3722,
+      "skill": 0.2279,
+      "forecasts": 1717
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.3245,
+      "skill": 0.2776,
+      "forecasts": 1710
+     },
+     "exam_new_people": {
+      "nats_gained": 0.296,
+      "skill": 0.2254,
+      "forecasts": 577
+     },
+     "exam_free_form": {
+      "nats_gained": 0.1187,
+      "skill": 0.2182,
+      "forecasts": 1710
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.425,
+      "r1": 0.325,
+      "r2": 0.187,
+      "r3": 0.195
+     },
+     "coverage_80": 0.804,
+     "coverage_50": 0.488,
+     "coverage_95": 0.956,
+     "tail_weight": [
+      2.5,
+      2.5,
+      3.0,
+      2.5
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 7e-05,
+       "gain_max": 0.00022,
+       "gain_median": -0.0001
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00085,
+       "gain_max": 0.00141,
+       "gain_median": -0.00017
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
+     "critic_leftover": -0.0696,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.3722,
+       "exam": 0.3245
+      },
+      "one shared trait": {
+       "select": 0.3642,
+       "exam": 0.3118
+      },
+      "two shared traits": {
+       "select": 0.3511,
+       "exam": 0.3088
+      },
+      "one number per channel": {
+       "select": 0.3311,
+       "exam": 0.2955
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 5.1
+    },
+    {
+     "champion": [
+      "load",
+      "tails"
+     ],
+     "families": [
+      "heavy tails",
+      "load"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.2791,
+      "skill": 0.2273,
+      "forecasts": 1710
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.323,
+      "skill": 0.2449,
+      "forecasts": 1712
+     },
+     "exam_new_people": {
+      "nats_gained": 0.4053,
+      "skill": 0.272,
+      "forecasts": 564
+     },
+     "exam_free_form": {
+      "nats_gained": 0.0948,
+      "skill": 0.1793,
+      "forecasts": 1712
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.225,
+      "r1": 0.095,
+      "r2": 0.294,
+      "r3": 0.391
+     },
+     "coverage_80": 0.807,
+     "coverage_50": 0.528,
+     "coverage_95": 0.949,
+     "tail_weight": [
+      3.0,
+      4.0,
+      4.0,
+      3.0
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00123,
+       "gain_max": 0.00163,
+       "gain_median": 7e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00024,
+       "gain_max": 0.00033,
+       "gain_median": 0.0
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
+     "critic_leftover": -0.0622,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.2791,
+       "exam": 0.323
+      },
+      "one shared trait": {
+       "select": 0.2768,
+       "exam": 0.3165
+      },
+      "two shared traits": {
+       "select": 0.2711,
+       "exam": 0.3098
+      },
+      "one number per channel": {
+       "select": 0.2595,
+       "exam": 0.2987
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 5.3
+    },
+    {
+     "champion": [
+      "tails",
+      "load"
+     ],
+     "families": [
+      "heavy tails",
+      "load"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.3922,
+      "skill": 0.2257,
+      "forecasts": 1708
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.299,
+      "skill": 0.2626,
+      "forecasts": 1694
+     },
+     "exam_new_people": {
+      "nats_gained": 0.307,
+      "skill": 0.2506,
+      "forecasts": 569
+     },
+     "exam_free_form": {
+      "nats_gained": 0.101,
+      "skill": 0.1891,
+      "forecasts": 1694
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.283,
+      "r1": 0.258,
+      "r2": 0.281,
+      "r3": 0.204
+     },
+     "coverage_80": 0.785,
+     "coverage_50": 0.457,
+     "coverage_95": 0.947,
+     "tail_weight": [
+      3.0,
+      3.0,
+      4.0,
+      2.5
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00057,
+       "gain_max": 0.00081,
+       "gain_median": -2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.0002,
+       "gain_max": 0.00065,
+       "gain_median": -0.00052
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.002
+     },
+     "critic_leftover": -0.0608,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.3922,
+       "exam": 0.299
+      },
+      "one shared trait": {
+       "select": 0.3773,
+       "exam": 0.298
+      },
+      "two shared traits": {
+       "select": 0.3625,
+       "exam": 0.2859
+      },
+      "one number per channel": {
+       "select": 0.3507,
+       "exam": 0.268
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 9.1
+    }
+   ]
+  },
+  "E7 a questionnaire trait sets the level": {
+   "planted": [
+    "load"
+   ],
+   "must_not_grow": [
+    "load curve",
+    "context",
+    "state-dependent response",
+    "traits change response",
+    "carry-over",
+    "coupling",
+    "personal gain",
+    "noise by person",
+    "noise by load",
+    "noise by traits",
+    "heavy tails",
+    "free-form remainder"
+   ],
+   "runs": [
+    {
+     "champion": [
+      "load",
+      "traits"
+     ],
+     "families": [
+      "load",
+      "traits"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.2541,
+      "skill": 0.3981,
+      "forecasts": 1708
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.2647,
+      "skill": 0.4066,
+      "forecasts": 1688
+     },
+     "exam_new_people": {
+      "nats_gained": 0.3109,
+      "skill": 0.4543,
+      "forecasts": 567
+     },
+     "exam_free_form": {
+      "nats_gained": 0.2097,
+      "skill": 0.3391,
+      "forecasts": 1688
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.447,
+      "r1": 0.402,
+      "r2": 0.445,
+      "r3": 0.339
+     },
+     "coverage_80": 0.799,
+     "coverage_50": 0.48,
+     "coverage_95": 0.953,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00058,
+       "gain_max": 0.00072,
+       "gain_median": -3e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00918,
+       "gain_max": 0.00943,
+       "gain_median": 0.00189
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.00918
+     },
+     "critic_leftover": -0.0523,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.2541,
+       "exam": 0.2647
+      },
+      "one shared trait": {
+       "select": 0.2463,
+       "exam": 0.2608
+      },
+      "two shared traits": {
+       "select": 0.2409,
+       "exam": 0.2562
+      },
+      "one number per channel": {
+       "select": 0.2365,
+       "exam": 0.2514
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 9.8
+    },
+    {
+     "champion": [
+      "traits",
+      "load"
+     ],
+     "families": [
+      "load",
+      "traits"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.3069,
+      "skill": 0.4595,
+      "forecasts": 1722
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.265,
+      "skill": 0.4106,
+      "forecasts": 1715
+     },
+     "exam_new_people": {
+      "nats_gained": 0.2792,
+      "skill": 0.4272,
+      "forecasts": 573
+     },
+     "exam_free_form": {
+      "nats_gained": 0.2241,
+      "skill": 0.3627,
+      "forecasts": 1715
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.429,
+      "r1": 0.413,
+      "r2": 0.357,
+      "r3": 0.44
+     },
+     "coverage_80": 0.809,
+     "coverage_50": 0.503,
+     "coverage_95": 0.952,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.0005,
+       "gain_max": 0.00063,
+       "gain_median": -2e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01373,
+       "gain_max": 0.01469,
+       "gain_median": 0.00187
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01373
+     },
+     "critic_leftover": -0.0505,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.3069,
+       "exam": 0.265
+      },
+      "one shared trait": {
+       "select": 0.3012,
+       "exam": 0.26
+      },
+      "two shared traits": {
+       "select": 0.2967,
+       "exam": 0.2527
+      },
+      "one number per channel": {
+       "select": 0.2907,
+       "exam": 0.2453
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 4.0
+    },
+    {
+     "champion": [
+      "traits",
+      "load"
+     ],
+     "families": [
+      "load",
+      "traits"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.3056,
+      "skill": 0.4533,
+      "forecasts": 1704
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.2788,
+      "skill": 0.4222,
+      "forecasts": 1706
+     },
+     "exam_new_people": {
+      "nats_gained": 0.2816,
+      "skill": 0.4281,
+      "forecasts": 570
+     },
+     "exam_free_form": {
+      "nats_gained": 0.233,
+      "skill": 0.3665,
+      "forecasts": 1706
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.397,
+      "r1": 0.405,
+      "r2": 0.334,
+      "r3": 0.548
+     },
+     "coverage_80": 0.789,
+     "coverage_50": 0.492,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00056,
+       "gain_max": 0.00071,
+       "gain_median": -0.00017
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.01722,
+       "gain_max": 0.01818,
+       "gain_median": 0.00376
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.01722
+     },
+     "critic_leftover": -0.0555,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.3056,
+       "exam": 0.2788
+      },
+      "one shared trait": {
+       "select": 0.298,
+       "exam": 0.2705
+      },
+      "two shared traits": {
+       "select": 0.2893,
+       "exam": 0.2668
+      },
+      "one number per channel": {
+       "select": 0.2796,
+       "exam": 0.2568
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 4.0
+    },
+    {
+     "champion": [
+      "traits",
+      "load"
+     ],
+     "families": [
+      "load",
+      "traits"
+     ],
+     "leaks_found": [],
+     "selection": {
+      "nats_gained": 0.2861,
+      "skill": 0.4371,
+      "forecasts": 1708
+     },
+     "exam_seen_people": {
+      "nats_gained": 0.301,
+      "skill": 0.4523,
+      "forecasts": 1716
+     },
+     "exam_new_people": {
+      "nats_gained": 0.3054,
+      "skill": 0.4534,
+      "forecasts": 569
+     },
+     "exam_free_form": {
+      "nats_gained": 0.2425,
+      "skill": 0.3814,
+      "forecasts": 1716
+     },
+     "exam_skill_per_channel": {
+      "r0": 0.451,
+      "r1": 0.437,
+      "r2": 0.458,
+      "r3": 0.461
+     },
+     "coverage_80": 0.797,
+     "coverage_50": 0.502,
+     "coverage_95": 0.95,
+     "tail_weight": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "noise_floor": {
+      "event": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00031,
+       "gain_max": 0.00057,
+       "gain_median": 1e-05
+      },
+      "person": {
+       "placebo_pieces": 16,
+       "gain_95": 0.00929,
+       "gain_max": 0.01126,
+       "gain_median": 0.00545
+      }
+     },
+     "rent_charged": {
+      "event-level pieces": 0.002,
+      "person-level pieces": 0.00929
+     },
+     "critic_leftover": -0.0535,
+     "personal_level_forms": {
+      "none": {
+       "select": 0.2861,
+       "exam": 0.301
+      },
+      "one shared trait": {
+       "select": 0.2741,
+       "exam": 0.2878
+      },
+      "two shared traits": {
+       "select": 0.2658,
+       "exam": 0.2789
+      },
+      "one number per channel": {
+       "select": 0.2492,
+       "exam": 0.2719
+      }
+     },
+     "people": [
+      45,
+      15
+     ],
+     "events": 2400,
+     "missed": [],
+     "false_growth": [],
+     "seconds": 4.0
     }
    ]
   }
  },
  "missed_of_planted": [
   1,
-  60
+  72
  ],
  "false_of_unplanted": [
   0,
-  256
- ]
+  380
+ ],
+ "coverage_80_bell_curve_worlds": 0.801,
+ "noise_floor": {
+  "event": {
+   "mean_gain_95": 0.0004,
+   "largest_gain": 0.00182,
+   "runs_where_floor_exceeded_rent": 0,
+   "runs": 32
+  },
+  "person": {
+   "mean_gain_95": 0.00691,
+   "largest_gain": 0.07653,
+   "runs_where_floor_exceeded_rent": 12,
+   "runs": 32
+  }
+ }
 }

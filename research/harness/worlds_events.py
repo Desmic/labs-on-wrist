@@ -13,7 +13,7 @@ import numpy as np
 
 ALL = ["load", "load curve", "context", "state-dependent response", "traits", "traits change response",
        "carry-over", "coupling", "personal level", "personal gain", "noise by person", "noise by load",
-       "noise by traits", "free-form remainder"]
+       "noise by traits", "heavy tails", "free-form remainder"]
 
 
 def never(*allowed):
@@ -40,6 +40,13 @@ KNOWN = {
         (dict(dose=True, carry=True, traits_x_load=True),
          ["load", "carry-over", "traits change response"],
          never("load", "carry-over", "traits change response", "personal gain", "personal level")),
+    # round 3
+    "E6 dose, heavy-tailed noise":
+        (dict(dose=True, heavy=True), ["load", "heavy tails"], never("load", "heavy tails")),
+    # a questionnaire trait sets the level. The trait piece and the personal level piece can both express it,
+    # so neither is required by name; run_events.py reports whether at least one was grown.
+    "E7 a questionnaire trait sets the level":
+        (dict(dose=True, trait_level=True), ["load"], never("load", "traits", "personal level")),
 }
 
 
@@ -67,6 +74,8 @@ def make(knobs, seed, P=60, E=40, R=4, noise=0.7):
         Y += 0.5 * c1[:, None] * rng.uniform(0.6, 1.0, R)
     if knobs.get("state_dep"):
         Y += 0.5 * (c1 * (dose - 1))[:, None] * b
+    if knobs.get("trait_level"):
+        Y += 0.6 * q[person, 0][:, None] * (rng.uniform(0.6, 1.0, R) * rng.choice([-1, 1], R))
     if knobs.get("offset") == "separate":
         Y += rng.normal(0, 0.8, (P, R))[person]
     if knobs.get("offset") == "shared":
@@ -77,6 +86,8 @@ def make(knobs, seed, P=60, E=40, R=4, noise=0.7):
     if knobs.get("noisy_people"):
         sd = sd * np.exp(rng.normal(0, 0.45, P))[person]
     eps = rng.normal(size=(n, R)) * sd[:, None]
+    if knobs.get("heavy"):                             # same spread, fatter tails (Student t, 3 degrees of freedom)
+        eps = rng.standard_t(3, size=(n, R)) / np.sqrt(3.0) * sd[:, None]
     if knobs.get("carry"):                             # part of each response is a rebound from the last one
         Y = Y + eps
         for i in range(n):

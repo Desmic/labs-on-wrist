@@ -34,12 +34,19 @@ def known(out_path, seeds, size, prior=None):
             print(name[:2], seed, s["champion"], "missed", s["missed"], "false", s["false_growth"],
                   "exam", s["exam_seen_people"]["nats_gained"], "new", s["exam_new_people"]["nats_gained"],
                   "free", s["exam_free_form"]["nats_gained"], "cover", s["coverage_80"],
-                  "critic", s["critic_leftover"], s["seconds"], flush=True)
+                  "critic", s["critic_leftover"], "floor", s["noise_floor"]["event"]["gain_95"], s["noise_floor"]["person"]["gain_95"], s["seconds"], flush=True)
         out["worlds"][name] = {"planted": must, "must_not_grow": never, "runs": runs}
     def tot(key, field):
         return [sum(len(r[key]) for w in out["worlds"].values() for r in w["runs"]),
                 sum(len(w[field]) * len(w["runs"]) for w in out["worlds"].values())]
     out["missed_of_planted"], out["false_of_unplanted"] = tot("missed", "planted"), tot("false_growth", "must_not_grow")
+    every = [r for w in out["worlds"].values() for r in w["runs"]]
+    bell = [r for k, w in out["worlds"].items() if "heavy" not in k for r in w["runs"]]
+    out["coverage_80_bell_curve_worlds"] = round(sum(r["coverage_80"] for r in bell) / len(bell), 3)
+    out["noise_floor"] = {c: {"mean_gain_95": round(sum(r["noise_floor"][c]["gain_95"] for r in every) / len(every), 5),
+                              "largest_gain": round(max(r["noise_floor"][c]["gain_max"] for r in every), 5),
+                              "runs_where_floor_exceeded_rent": sum(r["noise_floor"][c]["gain_95"] > 0.002 for r in every),
+                              "runs": len(every)} for c in ("event", "person")}
     print("missed of planted", out["missed_of_planted"], " false of unplanted", out["false_of_unplanted"])
     if out_path:
         json.dump(out, open(out_path, "w"), indent=1)
@@ -77,7 +84,13 @@ def real(world, out_path, runs):
                    "exam_new_people_skill": mean(lambda r: r["exam_new_people"]["skill"]),
                    "free_form_nats": mean(lambda r: r["exam_free_form"]["nats_gained"]),
                    "free_form_skill": mean(lambda r: r["exam_free_form"]["skill"]),
-                   "coverage_80": mean(lambda r: r["coverage_80"]), "critic_leftover": mean(lambda r: r["critic_leftover"])}
+                   "coverage_80": mean(lambda r: r["coverage_80"]), "coverage_50": mean(lambda r: r["coverage_50"]),
+                   "coverage_95": mean(lambda r: r["coverage_95"]),
+                   "critic_leftover": mean(lambda r: r["critic_leftover"]),
+                   "placebo_gain_95": round(sum(r["noise_floor"]["event"]["gain_95"] for r in out["runs"]) / runs, 5),
+                   "placebo_gain_max": round(max(r["noise_floor"]["event"]["gain_max"] for r in out["runs"]), 5),
+                   "placebo_gain_95_person_level": round(sum(r["noise_floor"]["person"]["gain_95"] for r in out["runs"]) / runs, 5),
+                   "placebo_gain_max_person_level": round(max(r["noise_floor"]["person"]["gain_max"] for r in out["runs"]), 5)}
     out["mean_exam_skill_per_channel"] = {c: round(sum((r["exam_skill_per_channel"][c] or 0) for r in out["runs"]) / runs, 3)
                                           for c in world["channels"]}
     forms = out["runs"][0]["personal_level_forms"]

@@ -714,12 +714,17 @@
       "low": 0.25,
       "high": 0.45
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.329,
+      "interval": null,
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -729,12 +734,20 @@
       "low": 0.05,
       "high": 0.2
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.047,
+      "interval": [
+       0.019,
+       0.074
+      ],
+      "note": "most of the gain is already in heart rate while walking; the response adds 0.010 beyond it"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -744,12 +757,17 @@
       "low": null,
       "high": 0.0
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": -0.173,
+      "interval": null,
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -764,12 +782,20 @@
       "low": 0.5,
       "high": null
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.783,
+      "interval": [
+       0.68,
+       0.854
+      ],
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -779,12 +805,20 @@
       "low": 0.0,
       "high": null
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.101,
+      "interval": [
+       0.018,
+       0.2
+      ],
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -794,12 +828,20 @@
       "low": -0.5,
       "high": -0.2
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.1,
+      "interval": [
+       -0.127,
+       0.325
+      ],
+      "note": "peak oxygen use itself repeats only 0.54 between a person's tests"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -814,12 +856,20 @@
       "low": 0.03,
       "high": null
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.191,
+      "interval": [
+       0.137,
+       0.238
+      ],
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "treadmill tests (Malaga)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -829,12 +879,20 @@
       "low": 0.3,
       "high": 0.6
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": -0.13,
+      "interval": [
+       -0.484,
+       0.242
+      ],
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -844,12 +902,20 @@
       "low": null,
       "high": 0.3
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.415,
+      "interval": [
+       0.072,
+       0.688
+      ],
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -859,12 +925,20 @@
       "low": null,
       "high": 0.3
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.165,
+      "interval": [
+       -0.238,
+       0.537
+      ],
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -874,12 +948,17 @@
       "low": 2,
       "high": 3
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 1,
+      "interval": null,
+      "note": null
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -889,12 +968,17 @@
       "low": 0.25,
       "high": 0.4
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.24,
+      "interval": null,
+      "note": "not above chance (0.267)"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -904,12 +988,17 @@
       "low": 1,
       "high": 2
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0,
+      "interval": null,
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -924,12 +1013,17 @@
       "low": 0.6,
       "high": null
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.139,
+      "interval": null,
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -944,12 +1038,17 @@
       "low": null,
       "high": 0.2
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.081,
+      "interval": null,
+      "note": "the wristband detected beats in about 11% of cycling time and 8% of sprint time, and the reference check failed; heart results during exercise are not interpretable"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -964,12 +1063,20 @@
       "low": 0.2,
       "high": 0.5
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.385,
+      "interval": [
+       0.018,
+       0.604
+      ],
+      "note": null
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "stress and exercise sessions (E4)",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ]
@@ -1075,12 +1182,19 @@
      "predicted": {
       "grown": true
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "grown_in_share_of_runs": 0.17,
+      "grown": false,
+      "mean_gain_when_offered": 0.0105,
+      "people": 44,
+      "note": null
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "CGMacros meals round 3",
       "harness": "v1",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -1090,12 +1204,17 @@
       "low": 0.78,
       "high": 0.82
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.8447,
+      "interval": null,
+      "note": null
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "CGMacros meals round 3",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     },
     {
@@ -1105,12 +1224,17 @@
       "low": 0.01,
       "high": null
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": -0.0068,
+      "interval": null,
+      "note": null
+     },
+     "prediction_held": false,
      "provenance": {
       "world": "CGMacros meals round 3",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ],
@@ -1130,8 +1254,10 @@
      },
      "world": "CGMacros meals",
      "harness": "v1",
-     "status": "open",
-     "proposed_on": "2026-12-05"
+     "status": "refuted",
+     "proposed_on": "2026-12-05",
+     "note": "Round 3: the heavy-tails piece was grown in 1 of 6 runs. Intervals were too wide at every level (50%: 0.55, 80%: 0.84, 95%: 0.96), which is a spread that is too large, not a wrong shape. The piece gained 0.01 nats when offered first and nothing once noise-by-traits was in the model: what looked like heavy tails was people differing in noise. The same confusion shows in the invented world where people differ in noise (grown in 3 of 5 runs at this size, none planted).",
+     "closed_on": "2026-12-05"
     }
    ]
   },
@@ -1145,12 +1271,17 @@
       "low": null,
       "high": 0.002
      },
-     "observed": null,
-     "prediction_held": null,
+     "observed": {
+      "value": 0.00103,
+      "interval": null,
+      "note": "largest single placebo gain 0.00357"
+     },
+     "prediction_held": true,
      "provenance": {
       "world": "CGMacros meals round 3",
       "harness": "experiment",
-      "predicted_on": "2026-12-05"
+      "predicted_on": "2026-12-05",
+      "recorded_on": "2026-12-05"
      }
     }
    ],
@@ -1162,6 +1293,93 @@
       "measured noise floor": null
      },
      "world": "all event worlds",
+     "harness": "v1",
+     "status": "adopted",
+     "proposed_on": "2026-12-05",
+     "note": "Round 3: event-level placebos stay below the rent (95th percentile 0.0010 nats on meals). Person-level placebos do not: 0.025 nats on meals, 0.01 to 0.05 in invented worlds where people differ in level. The floor is now measured per class in every run. Questionnaire traits still clear it on meals (gain 0.05 to 0.10, grown in 5 of 6 runs).",
+     "closed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "Forecast errors have heavier tails than a bell curve",
+   "attempts": []
+  },
+  {
+   "root_cause": "Pieces are being fitted to the selection events",
+   "attempts": [],
+   "proposals": [
+    {
+     "change": "raise the rent, or require the gain on two separate halves of the selection events",
+     "evidence": {
+      "selection_nats": 0.3059,
+      "exam_nats": 0.2422
+     },
+     "world": "CGMacros meals round 3",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "The rent is below the gain a meaningless person-level piece shows by luck",
+   "attempts": [],
+   "proposals": [
+    {
+     "change": "charge the measured floor (done within a run from round 3) and re-examine earlier acceptances of such pieces",
+     "evidence": {
+      "placebo_gain_95_person_level": 0.02512,
+      "rent": 0.002
+     },
+     "world": "CGMacros meals round 3",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "The evidence for 'carry-over' depends on which people are hidden",
+   "attempts": [],
+   "proposals": [
+    {
+     "change": "do not adopt; test it again when a second dataset of the same kind is available",
+     "evidence": {
+      "grown_in_share_of_runs": 0.5
+     },
+     "world": "CGMacros meals round 3",
+     "harness": "v1",
+     "status": "open",
+     "proposed_on": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "root_cause": "Errors are smaller in the exam period than in the calibration period",
+   "attempts": [],
+   "proposals": [
+    {
+     "change": "compare outcome variance and error size across the learn, select and exam periods; if they fall with time, offer a piece that lets the spread follow time in study",
+     "evidence": {
+      "coverage_50": 0.5493,
+      "coverage_80": 0.8447,
+      "coverage_95": 0.9612,
+      "outcome variance by period (learn, select, exam)": [
+       1.0,
+       0.946,
+       0.876
+      ],
+      "squared error in units of forecast spread (select, exam)": [
+       0.856,
+       0.901
+      ],
+      "same on the invented world E3 (select, exam)": [
+       1.07,
+       1.071
+      ]
+     },
+     "world": "CGMacros meals round 3",
      "harness": "v1",
      "status": "open",
      "proposed_on": "2026-12-05"
