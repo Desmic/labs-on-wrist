@@ -34,6 +34,7 @@ This site is about epilepsy, so it avoids flashing, strobing and fast luminance 
 - `docs/DECISIONS.md`: art direction, stack, colour tokens and safety decisions.
 - `docs/CLAIMS.md`: every factual claim on the site and its source.
 - `docs/WORLD_MODEL_DESIGN_V0.md`: research design for a personal health world model, with a first simulation in `research/sim0/`.
+- `docs/ARCHITECTURE_AND_DATA_MODEL_V1.md`: what is decided as of 5 December 2026: the data model, the architecture, how it may change, and the next experiments.
 
 ## Deploy
 
