@@ -176,6 +176,36 @@ The single available volunteer is not needed for any of these. A two-week daily 
 
 Datasets that need an application and are worth starting when convenient: AI-READI (over 1,000 people with glucose sensors, watches and clinic values) and SeizeIT2 (wearable recordings with labelled seizures).
 
+## Round 1 results
+
+5 December 2026. Specs and predictions for this round were committed before any of the data was opened: [`research/specs/EXPERIMENTS_ROUND1.md`](../research/specs/EXPERIMENTS_ROUND1.md). Two experiments and one harness round are done. Two experiments wait on large downloads. Where this section and earlier tables disagree, this section is current.
+
+| Work | Verdict | What it changes | Details |
+| --- | --- | --- | --- |
+| Experiment 4: a light load and fitness, 709 adults | A small gain (+0.047 skill, interval 0.019 to 0.074), at the edge of the bar set in advance | Heart rate under a fixed light load enters the picture of the person as a stable level (repeats 0.78). "A load is worth a sensor" stays confirmed in simulation only | [`research/exp4_treadmill`](../research/exp4_treadmill/README.md) |
+| Experiment 5: three kinds of load on the wrist, 36 adults | Could not be answered: the wristband detected beats in about 10% of exercise time | Phase 1 reads the response in a still recovery after the load, with a chest strap as reference | [`research/exp5_loads`](../research/exp5_loads/README.md) |
+| Harness round 3: error shape and noise floor | Heavy-tails hypothesis refuted (grown in 1 of 6 runs); noise floor rule adopted | Person-level pieces pay a measured floor more than ten times the rent. Intervals are too wide because responses become less variable later in the study | [`research/harness`](../research/harness/README.md) |
+| Experiment 6: seizure data audit | Waiting on a 3.3 GB download | | |
+| Experiment 7: second meal world | Waiting on a 4.7 GB download | | |
+
+**Predictions.** Twenty were judged this round and nine held. The record before this round was 11 of 14. All are in [`research/harness/memory.json`](../research/harness/memory.json).
+
+**Standings after this round.**
+
+| Part of the picture | Standing | Evidence |
+| --- | --- | --- |
+| Heart rate under a fixed light load, as a personal level | Confirmed on one dataset | Repeats 0.78 between a person's tests |
+| Links between body systems under one load | Confirmed on one dataset | The heart's response adds 0.19 skill for the breathing response beyond the questionnaire; absent in Pulse |
+| Personal strength of response (slope, timing) | Not supported | Repeats 0.46 and 0.38 between tests, against 0.78 for the level; no personal slopes in three earlier datasets |
+| A short load reveals hidden capacity | On probation | Strong in simulation; +0.047 skill for fitness in real people |
+| Questionnaire traits in the meal model | Confirmed on one dataset | Clear the person-level noise floor in 5 of 6 runs |
+| Heavy-tailed errors | Not supported | Grown in 1 of 6 runs; intervals too wide at every level |
+| Traits shared across kinds of load | Untested | The one dataset that could test it has no usable heart signal during exercise |
+
+**The harness now improves by a fixed loop** (`research/harness/improve.py`): diagnose, propose, predict, check on invented worlds, run, record. It follows "Regularized Recursive Self-Improvement" (arXiv 2609.24972) for how a change is accepted and "Self-Improvement Memory Enables Continual Recursive Self-Improvement" (arXiv 2611.18856) for what is remembered. Open proposals after round 3: let the spread follow time in study; require a gain on two halves of the selection events; test carry-over again on a second meal dataset.
+
+**Next.** Decide where the two large datasets go; harness round 4 on the two open proposals; find a dataset with a chest ECG during exercise (candidates to check: PPG-DaLiA, WESAD); Pulse with about twenty loads per volunteer; add a fixed still recovery to the Phase 1 daily load.
+
 ## Decision log
 
 Each line is one of four classes: a decision, something observed in our own runs, something reported by others and not reproduced here, or a hypothesis. A later entry that contradicts an earlier one names it instead of rewriting it. Decisions without a named owner were taken in drafting this document and stand until the founder changes them.
